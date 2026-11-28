@@ -1,0 +1,28 @@
+{
+  "commit": "fff94667ee4f60ad41ee9c7153eac7802547079f",
+  "modo": "upload",
+  "python": "3.14.4",
+  "documentos": 50,
+  "regras_avaliadas": 750,
+  "status_identicos": 750,
+  "status_divergentes": 0,
+  "decisoes_identicas": 50,
+  "decisoes_divergentes": 0,
+  "equivalencia_total": true,
+  "distribuicao_status_python": {
+    "aprovado": 708,
+    "nao_conforme": 22,
+    "nao_encontrado": 18,
+    "nao_verificavel": 2
+  },
+  "distribuicao_status_typescript": {
+    "aprovado": 708,
+    "nao_conforme": 22,
+    "nao_encontrado": 18,
+    "nao_verificavel": 2
+  },
+  "divergencias_oraculo_gabarito": 0,
+  "detalhe_divergencias_status": [],
+  "detalhe_divergencias_decisao": [],
+  "detalhe_divergencias_oraculo_gabarito": []
+}

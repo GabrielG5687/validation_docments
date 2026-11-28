@@ -1,0 +1,119 @@
+{
+  "commit": "fff94667ee4f60ad41ee9c7153eac7802547079f",
+  "backend_versao": "1.2.2",
+  "documentos": 50,
+  "planos": 25,
+  "diarios": 25,
+  "controles": 14,
+  "documentos_com_erro": 36,
+  "regras": 750,
+  "campos": 850,
+  "metricas_regra_a_regra": {
+    "geral": {
+      "VP": 42,
+      "FP": 708,
+      "FN": 0,
+      "VN": 0,
+      "precisao": 0.056,
+      "revocacao": 1.0,
+      "f1": 0.10606060606060606,
+      "acuracia": 0.056
+    },
+    "Plano de Curso": {
+      "VP": 23,
+      "FP": 352,
+      "FN": 0,
+      "VN": 0,
+      "precisao": 0.06133333333333333,
+      "revocacao": 1.0,
+      "f1": 0.11557788944723618,
+      "acuracia": 0.06133333333333333
+    },
+    "Diário de Turma": {
+      "VP": 19,
+      "FP": 356,
+      "FN": 0,
+      "VN": 0,
+      "precisao": 0.050666666666666665,
+      "revocacao": 1.0,
+      "f1": 0.09644670050761421,
+      "acuracia": 0.050666666666666665
+    }
+  },
+  "status_regras_obtidos": {
+    "nao_encontrado": 750
+  },
+  "status_regra_exato_igual_oraculo": 18,
+  "status_regra_exato_diferente_oraculo": 732,
+  "deteccao_por_classe": {
+    "regra": {
+      "sim": 15,
+      "parcial": 17
+    },
+    "ia": {
+      "parcial": 7
+    },
+    "limitacao": {
+      "sinalizado": 3
+    }
+  },
+  "deteccao_exata_regra": 15,
+  "deteccao_parcial_regra": 17,
+  "deteccao_exata_ia": 0,
+  "deteccao_parcial_ia": 7,
+  "ocorrencias_com_regra": 39,
+  "ocorrencias_com_regra_deteccao_exata": 15,
+  "ocorrencias_com_regra_deteccao_parcial": 24,
+  "documentos_com_erro_coberto": 33,
+  "documentos_com_erro_e_ao_menos_uma_deteccao_exata": 15,
+  "decisao_esperada_obtida": {
+    "reprovado": {
+      "inconclusivo": 19
+    },
+    "aprovado": {
+      "inconclusivo": 17
+    },
+    "inconclusivo": {
+      "inconclusivo": 14
+    }
+  },
+  "decisao_exata": 14,
+  "decisao_acuracia": 0.28,
+  "controles_aprovados": 0,
+  "controles_total": 14,
+  "documentos_com_erro_sinalizados": 36,
+  "documentos_com_erro_total": 36,
+  "documentos_com_erro_retenidos_sem_erro_extracao": 36,
+  "extracao": {
+    "total": 850,
+    "correto": 0,
+    "ausente_ok": 18,
+    "nao_extraido": 832,
+    "divergente": 0,
+    "inventado": 0,
+    "acuracia": 0.021176470588235293,
+    "campos_preenchidos_esperados": 832,
+    "campos_brancos_esperados": 18,
+    "valores_confirmados": 0,
+    "candidatos_registrados": 0,
+    "evidencias_geradas": 0
+  },
+  "paginas_processadas": 200,
+  "diagnosticos_texto": {
+    "ok": 50
+  },
+  "tempo_local_segundos": {
+    "n": 50,
+    "media": 0.01266,
+    "mediana": 0.0115,
+    "minimo": 0.005,
+    "maximo": 0.085,
+    "soma": 0.633
+  },
+  "tentativas_rede_bloqueadas": 0,
+  "ia_status": "nao_configurada",
+  "equivalencia_oraculo": true,
+  "status_identicos_oraculo": 750,
+  "decisoes_identicas_oraculo": 50,
+  "divergencias_oraculo_gabarito": 0
+}

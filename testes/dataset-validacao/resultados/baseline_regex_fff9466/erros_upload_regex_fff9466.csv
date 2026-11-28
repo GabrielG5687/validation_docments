@@ -1,0 +1,43 @@
+arquivo,erro,descricao,classe,regra_alvo,status_esperado,status_obtido,detectado
+pdfs/planos/P01_Plano_de_Curso_FACET-SNP-235_2025.1_01_.pdf,EP01,Ementa em branco,regra,RP01,nao_encontrado,nao_encontrado,sim
+pdfs/planos/P01_Plano_de_Curso_FACET-SNP-235_2025.1_01_.pdf,EP13,Carga horária do docente diferente da carga horária da disciplina,regra,RP13,nao_conforme,nao_encontrado,parcial
+pdfs/planos/P02_Plano_de_Curso_FACET-SNP-259_2025.1_01_.pdf,EP14,Cronograma de aulas incompleto (apenas 4 aulas),ia,RP14,nao_conforme,nao_encontrado,parcial
+pdfs/planos/P04_Plano_de_Curso_FACET-SNP-290_2024.1_01_.pdf,EP06,Procedimentos de avaliação em branco,regra,RP06,nao_encontrado,nao_encontrado,sim
+pdfs/planos/P05_Plano_de_Curso_FACET-SNP-219_2024.2_01_.pdf,EP13,Carga horária do docente diferente da carga horária da disciplina,regra,RP13,nao_conforme,nao_encontrado,parcial
+pdfs/planos/P06_Plano_de_Curso_FACET-SNP-229_2025.2_01_.pdf,EP03,Horário de atendimento em branco,regra,RP03,nao_encontrado,nao_encontrado,sim
+pdfs/planos/P06_Plano_de_Curso_FACET-SNP-229_2025.2_01_.pdf,EP09,Ano/semestre inexistente (semestre 3),regra,RP09,nao_conforme,nao_encontrado,parcial
+pdfs/planos/P07_Plano_de_Curso_FACET-SNP-325_2025.2_02_.pdf,EP15,Data de avaliação impossível (dia 31 em mês de 30 dias),regra,RP12,nao_verificavel,nao_encontrado,parcial
+pdfs/planos/P08_Plano_de_Curso_FACET-SNP-302_2025.1_02_.pdf,EP07,Referências básicas sem nenhum item,regra,RP07,nao_encontrado,nao_encontrado,sim
+pdfs/planos/P10_Plano_de_Curso_FACET-SNP-306_2025.2_01_.pdf,EP05,Metodologia em branco,regra,RP05,nao_encontrado,nao_encontrado,sim
+pdfs/planos/P12_Plano_de_Curso_FACET-SNP-292_2025.1_01_.pdf,EP08,Código da disciplina fora do padrão FACET-SNP-000,regra,RP08,nao_conforme,nao_encontrado,parcial
+pdfs/planos/P12_Plano_de_Curso_FACET-SNP-292_2025.1_01_.pdf,EP11,Matrícula do docente com quantidade errada de dígitos,regra,RP11,nao_conforme,nao_encontrado,parcial
+pdfs/planos/P13_Plano_de_Curso_FACET-SNP-331_2024.2_01_.pdf,EP01,Ementa em branco,regra,RP01,nao_encontrado,nao_encontrado,sim
+pdfs/planos/P15_Plano_de_Curso_FACET-SNP-223_2024.1_01_.pdf,EP03,Horário de atendimento em branco,regra,RP03,nao_encontrado,nao_encontrado,sim
+pdfs/planos/P16_Plano_de_Curso_FACET-SNP-249_2024.1_01_.pdf,EP04,Pré-requisitos em branco (deveria constar 'Não possui' ou a lista),regra,RP04,nao_encontrado,nao_encontrado,sim
+pdfs/planos/P17_Plano_de_Curso_FACET-SNP-246_2024.1_01_.pdf,EP11,Matrícula do docente com quantidade errada de dígitos,regra,RP11,nao_conforme,nao_encontrado,parcial
+pdfs/planos/P18_Plano_de_Curso_FACET-SNP-233_2024.2_02_.pdf,EP12,Nenhuma avaliação cadastrada,regra,RP12,nao_encontrado,nao_encontrado,sim
+pdfs/planos/P19_Plano_de_Curso_FACET-SNP-332_2024.1_01_.pdf,EP10,Código de horário inválido,regra,RP10,nao_conforme,nao_encontrado,parcial
+pdfs/planos/P20_Plano_de_Curso_FACET-SNP-206_2024.2_01_.pdf,EP09,Ano/semestre inexistente (semestre 3),regra,RP09,nao_conforme,nao_encontrado,parcial
+pdfs/planos/P23_Plano_de_Curso_FACET-SNP-204_2024.1_02_.pdf,EP08,Código da disciplina fora do padrão FACET-SNP-000,regra,RP08,nao_conforme,nao_encontrado,parcial
+pdfs/planos/P25_Plano_de_Curso_FACET-SNP-245_2025.2_02_.pdf,EP02,Docente e matrícula do docente em branco,regra,RP02,nao_encontrado,nao_encontrado,sim
+pdfs/diarios/D01_diario_FACET-SNP-296_2024.1_02_.pdf,ED14,Resultado incoerente: aluno com média acima de 7 e faltas dentro do limite marcado como REP,limitacao,-,aprovado,decisão inconclusivo,sinalizado
+pdfs/diarios/D04_diario_FACET-SNP-317_2024.1_02_.pdf,ED09,Faltas não lançadas: alunos sem marcação na frequência e sem total de faltas,ia,RD13,nao_conforme,nao_encontrado,parcial
+pdfs/diarios/D05_diario_FACET-SNP-248_2025.2_01_.pdf,ED09,Faltas não lançadas: alunos sem marcação na frequência e sem total de faltas,ia,RD13,nao_conforme,nao_encontrado,parcial
+pdfs/diarios/D05_diario_FACET-SNP-248_2025.2_01_.pdf,ED10,Nota de avaliação não lançada para alunos,ia,RD14,nao_conforme,nao_encontrado,parcial
+pdfs/diarios/D06_diario_FACET-SNP-205_2024.2_02_.pdf,ED03,Turma com status ABERTA (diário não consolidado),regra,RD02,nao_conforme,nao_encontrado,parcial
+pdfs/diarios/D08_diario_FACET-SNP-281_2024.1_01_.pdf,ED10,Nota de avaliação não lançada para alunos,ia,RD14,nao_conforme,nao_encontrado,parcial
+pdfs/diarios/D09_diario_FACET-SNP-338_2025.1_02_.pdf,ED06,Quantidade de créditos fora do intervalo permitido (1 a 8),regra,RD05,nao_conforme,nao_encontrado,parcial
+pdfs/diarios/D10_diario_FACET-SNP-252_2024.1_01_.pdf,ED03,Turma com status ABERTA (diário não consolidado),regra,RD02,nao_conforme,nao_encontrado,parcial
+pdfs/diarios/D10_diario_FACET-SNP-252_2024.1_01_.pdf,ED05,Carga horária incompatível com os créditos (créditos x 15),regra,RD06,nao_conforme,nao_encontrado,parcial
+pdfs/diarios/D11_diario_FACET-SNP-266_2025.2_02_.pdf,ED02,Código de verificação fora do formato (maiúsculas e hífen),regra,RD11,nao_conforme,nao_encontrado,parcial
+pdfs/diarios/D12_diario_FACET-SNP-310_2024.2_01_.pdf,ED13,Total de faltas diverge da soma da lista de frequência,limitacao,-,aprovado,decisão inconclusivo,sinalizado
+pdfs/diarios/D13_diario_FACET-SNP-220_2025.2_01_.pdf,ED08,Docente em branco (o nome ainda aparece como usuário na tabela Versões),regra,RD09,nao_encontrado,nao_encontrado,sim
+pdfs/diarios/D15_diario_FACET-SNP-329_2025.1_01_.pdf,ED05,Carga horária incompatível com os créditos (créditos x 15),regra,RD06,nao_conforme,nao_encontrado,parcial
+pdfs/diarios/D16_diario_FACET-SNP-270_2024.2_02_.pdf,ED01,Código de verificação ausente,regra,RD11,nao_encontrado,nao_encontrado,sim
+pdfs/diarios/D19_diario_FACET-SNP-226_2024.2_02_.pdf,ED04,Data de emissão inexistente,regra,RD01,nao_verificavel,nao_encontrado,parcial
+pdfs/diarios/D20_diario_FACET-SNP-277_2025.2_01_.pdf,ED12,Tabela Versões do documento sem nenhum registro,regra,RD12,nao_encontrado,nao_encontrado,sim
+pdfs/diarios/D21_diario_FACET-SNP-228_2025.2_02_.pdf,ED07,Nome da disciplina em branco,regra,RD03,nao_encontrado,nao_encontrado,sim
+pdfs/diarios/D21_diario_FACET-SNP-228_2025.2_02_.pdf,ED11,Aulas do conteúdo programado sem descrição,ia,RD15,nao_conforme,nao_encontrado,parcial
+pdfs/diarios/D22_diario_FACET-SNP-311_2025.2_01_.pdf,ED07,Nome da disciplina em branco,regra,RD03,nao_encontrado,nao_encontrado,sim
+pdfs/diarios/D24_diario_FACET-SNP-216_2025.2_01_.pdf,ED11,Aulas do conteúdo programado sem descrição,ia,RD15,nao_conforme,nao_encontrado,parcial
+pdfs/diarios/D25_diario_FACET-SNP-318_2025.2_02_.pdf,ED15,Média final calculada errada para um aluno,limitacao,-,aprovado,decisão inconclusivo,sinalizado

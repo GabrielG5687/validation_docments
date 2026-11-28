@@ -1,0 +1,4227 @@
+{
+  "modo": "upload",
+  "api": "local://regex-backend-1.2.2@fff9466",
+  "repeticao": "1",
+  "inicio": "2026-11-28T13:46:13.792Z",
+  "fim": "2026-11-28T13:46:15.380Z",
+  "templates": {
+    "Plano de Curso - SIGAA (testes)": "template-local-1@fff9466",
+    "Diário de Turma - SIGAA (testes)": "template-local-2@fff9466"
+  },
+  "documentos": {
+    "pdfs/planos/P01_Plano_de_Curso_FACET-SNP-235_2025.1_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.085,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RP01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ementa"
+        },
+        "RP02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RP03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario_atendimento"
+        },
+        "RP04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: pre_requisitos"
+        },
+        "RP05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: metodologia"
+        },
+        "RP06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: procedimentos_avaliacao"
+        },
+        "RP07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: referencia_basica"
+        },
+        "RP08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RP09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RP10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RP11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RP12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_avaliacao"
+        },
+        "RP13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, carga_horaria_docente"
+        },
+        "RP14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_cronograma"
+        },
+        "RP15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_aula"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 2,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/planos/P02_Plano_de_Curso_FACET-SNP-259_2025.1_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.01,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RP01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ementa"
+        },
+        "RP02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RP03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario_atendimento"
+        },
+        "RP04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: pre_requisitos"
+        },
+        "RP05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: metodologia"
+        },
+        "RP06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: procedimentos_avaliacao"
+        },
+        "RP07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: referencia_basica"
+        },
+        "RP08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RP09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RP10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RP11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RP12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_avaliacao"
+        },
+        "RP13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, carga_horaria_docente"
+        },
+        "RP14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_cronograma"
+        },
+        "RP15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_aula"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 2,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/planos/P03_Plano_de_Curso_FACET-SNP-284_2024.1_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.008,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RP01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ementa"
+        },
+        "RP02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RP03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario_atendimento"
+        },
+        "RP04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: pre_requisitos"
+        },
+        "RP05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: metodologia"
+        },
+        "RP06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: procedimentos_avaliacao"
+        },
+        "RP07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: referencia_basica"
+        },
+        "RP08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RP09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RP10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RP11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RP12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_avaliacao"
+        },
+        "RP13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, carga_horaria_docente"
+        },
+        "RP14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_cronograma"
+        },
+        "RP15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_aula"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 2,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/planos/P04_Plano_de_Curso_FACET-SNP-290_2024.1_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.009,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RP01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ementa"
+        },
+        "RP02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RP03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario_atendimento"
+        },
+        "RP04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: pre_requisitos"
+        },
+        "RP05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: metodologia"
+        },
+        "RP06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: procedimentos_avaliacao"
+        },
+        "RP07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: referencia_basica"
+        },
+        "RP08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RP09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RP10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RP11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RP12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_avaliacao"
+        },
+        "RP13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, carga_horaria_docente"
+        },
+        "RP14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_cronograma"
+        },
+        "RP15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_aula"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 2,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/planos/P05_Plano_de_Curso_FACET-SNP-219_2024.2_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.009,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RP01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ementa"
+        },
+        "RP02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RP03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario_atendimento"
+        },
+        "RP04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: pre_requisitos"
+        },
+        "RP05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: metodologia"
+        },
+        "RP06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: procedimentos_avaliacao"
+        },
+        "RP07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: referencia_basica"
+        },
+        "RP08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RP09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RP10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RP11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RP12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_avaliacao"
+        },
+        "RP13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, carga_horaria_docente"
+        },
+        "RP14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_cronograma"
+        },
+        "RP15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_aula"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 2,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/planos/P06_Plano_de_Curso_FACET-SNP-229_2025.2_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.007,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RP01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ementa"
+        },
+        "RP02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RP03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario_atendimento"
+        },
+        "RP04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: pre_requisitos"
+        },
+        "RP05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: metodologia"
+        },
+        "RP06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: procedimentos_avaliacao"
+        },
+        "RP07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: referencia_basica"
+        },
+        "RP08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RP09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RP10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RP11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RP12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_avaliacao"
+        },
+        "RP13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, carga_horaria_docente"
+        },
+        "RP14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_cronograma"
+        },
+        "RP15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_aula"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 2,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/planos/P07_Plano_de_Curso_FACET-SNP-325_2025.2_02_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.006,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RP01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ementa"
+        },
+        "RP02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RP03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario_atendimento"
+        },
+        "RP04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: pre_requisitos"
+        },
+        "RP05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: metodologia"
+        },
+        "RP06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: procedimentos_avaliacao"
+        },
+        "RP07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: referencia_basica"
+        },
+        "RP08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RP09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RP10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RP11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RP12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_avaliacao"
+        },
+        "RP13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, carga_horaria_docente"
+        },
+        "RP14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_cronograma"
+        },
+        "RP15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_aula"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 2,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/planos/P08_Plano_de_Curso_FACET-SNP-302_2025.1_02_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.006,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RP01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ementa"
+        },
+        "RP02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RP03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario_atendimento"
+        },
+        "RP04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: pre_requisitos"
+        },
+        "RP05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: metodologia"
+        },
+        "RP06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: procedimentos_avaliacao"
+        },
+        "RP07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: referencia_basica"
+        },
+        "RP08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RP09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RP10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RP11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RP12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_avaliacao"
+        },
+        "RP13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, carga_horaria_docente"
+        },
+        "RP14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_cronograma"
+        },
+        "RP15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_aula"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 2,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/planos/P09_Plano_de_Curso_FACET-SNP-232_2025.1_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.006,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RP01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ementa"
+        },
+        "RP02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RP03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario_atendimento"
+        },
+        "RP04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: pre_requisitos"
+        },
+        "RP05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: metodologia"
+        },
+        "RP06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: procedimentos_avaliacao"
+        },
+        "RP07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: referencia_basica"
+        },
+        "RP08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RP09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RP10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RP11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RP12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_avaliacao"
+        },
+        "RP13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, carga_horaria_docente"
+        },
+        "RP14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_cronograma"
+        },
+        "RP15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_aula"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 2,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/planos/P10_Plano_de_Curso_FACET-SNP-306_2025.2_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.006,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RP01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ementa"
+        },
+        "RP02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RP03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario_atendimento"
+        },
+        "RP04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: pre_requisitos"
+        },
+        "RP05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: metodologia"
+        },
+        "RP06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: procedimentos_avaliacao"
+        },
+        "RP07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: referencia_basica"
+        },
+        "RP08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RP09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RP10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RP11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RP12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_avaliacao"
+        },
+        "RP13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, carga_horaria_docente"
+        },
+        "RP14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_cronograma"
+        },
+        "RP15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_aula"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 2,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/planos/P11_Plano_de_Curso_FACET-SNP-253_2025.2_02_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.006,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RP01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ementa"
+        },
+        "RP02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RP03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario_atendimento"
+        },
+        "RP04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: pre_requisitos"
+        },
+        "RP05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: metodologia"
+        },
+        "RP06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: procedimentos_avaliacao"
+        },
+        "RP07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: referencia_basica"
+        },
+        "RP08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RP09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RP10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RP11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RP12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_avaliacao"
+        },
+        "RP13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, carga_horaria_docente"
+        },
+        "RP14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_cronograma"
+        },
+        "RP15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_aula"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 2,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/planos/P12_Plano_de_Curso_FACET-SNP-292_2025.1_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.006,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RP01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ementa"
+        },
+        "RP02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RP03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario_atendimento"
+        },
+        "RP04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: pre_requisitos"
+        },
+        "RP05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: metodologia"
+        },
+        "RP06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: procedimentos_avaliacao"
+        },
+        "RP07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: referencia_basica"
+        },
+        "RP08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RP09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RP10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RP11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RP12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_avaliacao"
+        },
+        "RP13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, carga_horaria_docente"
+        },
+        "RP14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_cronograma"
+        },
+        "RP15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_aula"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 2,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/planos/P13_Plano_de_Curso_FACET-SNP-331_2024.2_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.007,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RP01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ementa"
+        },
+        "RP02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RP03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario_atendimento"
+        },
+        "RP04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: pre_requisitos"
+        },
+        "RP05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: metodologia"
+        },
+        "RP06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: procedimentos_avaliacao"
+        },
+        "RP07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: referencia_basica"
+        },
+        "RP08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RP09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RP10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RP11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RP12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_avaliacao"
+        },
+        "RP13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, carga_horaria_docente"
+        },
+        "RP14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_cronograma"
+        },
+        "RP15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_aula"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 2,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/planos/P14_Plano_de_Curso_FACET-SNP-224_2025.2_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.006,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RP01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ementa"
+        },
+        "RP02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RP03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario_atendimento"
+        },
+        "RP04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: pre_requisitos"
+        },
+        "RP05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: metodologia"
+        },
+        "RP06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: procedimentos_avaliacao"
+        },
+        "RP07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: referencia_basica"
+        },
+        "RP08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RP09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RP10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RP11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RP12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_avaliacao"
+        },
+        "RP13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, carga_horaria_docente"
+        },
+        "RP14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_cronograma"
+        },
+        "RP15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_aula"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 2,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/planos/P15_Plano_de_Curso_FACET-SNP-223_2024.1_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.005,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RP01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ementa"
+        },
+        "RP02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RP03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario_atendimento"
+        },
+        "RP04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: pre_requisitos"
+        },
+        "RP05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: metodologia"
+        },
+        "RP06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: procedimentos_avaliacao"
+        },
+        "RP07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: referencia_basica"
+        },
+        "RP08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RP09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RP10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RP11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RP12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_avaliacao"
+        },
+        "RP13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, carga_horaria_docente"
+        },
+        "RP14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_cronograma"
+        },
+        "RP15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_aula"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 2,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/planos/P16_Plano_de_Curso_FACET-SNP-249_2024.1_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.006,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RP01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ementa"
+        },
+        "RP02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RP03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario_atendimento"
+        },
+        "RP04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: pre_requisitos"
+        },
+        "RP05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: metodologia"
+        },
+        "RP06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: procedimentos_avaliacao"
+        },
+        "RP07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: referencia_basica"
+        },
+        "RP08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RP09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RP10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RP11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RP12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_avaliacao"
+        },
+        "RP13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, carga_horaria_docente"
+        },
+        "RP14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_cronograma"
+        },
+        "RP15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_aula"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 2,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/planos/P17_Plano_de_Curso_FACET-SNP-246_2024.1_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.007,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RP01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ementa"
+        },
+        "RP02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RP03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario_atendimento"
+        },
+        "RP04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: pre_requisitos"
+        },
+        "RP05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: metodologia"
+        },
+        "RP06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: procedimentos_avaliacao"
+        },
+        "RP07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: referencia_basica"
+        },
+        "RP08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RP09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RP10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RP11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RP12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_avaliacao"
+        },
+        "RP13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, carga_horaria_docente"
+        },
+        "RP14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_cronograma"
+        },
+        "RP15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_aula"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 2,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/planos/P18_Plano_de_Curso_FACET-SNP-233_2024.2_02_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.006,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RP01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ementa"
+        },
+        "RP02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RP03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario_atendimento"
+        },
+        "RP04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: pre_requisitos"
+        },
+        "RP05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: metodologia"
+        },
+        "RP06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: procedimentos_avaliacao"
+        },
+        "RP07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: referencia_basica"
+        },
+        "RP08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RP09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RP10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RP11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RP12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_avaliacao"
+        },
+        "RP13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, carga_horaria_docente"
+        },
+        "RP14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_cronograma"
+        },
+        "RP15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_aula"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 2,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/planos/P19_Plano_de_Curso_FACET-SNP-332_2024.1_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.005,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RP01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ementa"
+        },
+        "RP02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RP03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario_atendimento"
+        },
+        "RP04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: pre_requisitos"
+        },
+        "RP05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: metodologia"
+        },
+        "RP06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: procedimentos_avaliacao"
+        },
+        "RP07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: referencia_basica"
+        },
+        "RP08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RP09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RP10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RP11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RP12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_avaliacao"
+        },
+        "RP13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, carga_horaria_docente"
+        },
+        "RP14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_cronograma"
+        },
+        "RP15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_aula"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 2,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/planos/P20_Plano_de_Curso_FACET-SNP-206_2024.2_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.006,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RP01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ementa"
+        },
+        "RP02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RP03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario_atendimento"
+        },
+        "RP04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: pre_requisitos"
+        },
+        "RP05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: metodologia"
+        },
+        "RP06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: procedimentos_avaliacao"
+        },
+        "RP07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: referencia_basica"
+        },
+        "RP08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RP09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RP10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RP11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RP12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_avaliacao"
+        },
+        "RP13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, carga_horaria_docente"
+        },
+        "RP14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_cronograma"
+        },
+        "RP15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_aula"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 2,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/planos/P21_Plano_de_Curso_FACET-SNP-258_2024.1_02_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.007,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RP01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ementa"
+        },
+        "RP02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RP03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario_atendimento"
+        },
+        "RP04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: pre_requisitos"
+        },
+        "RP05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: metodologia"
+        },
+        "RP06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: procedimentos_avaliacao"
+        },
+        "RP07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: referencia_basica"
+        },
+        "RP08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RP09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RP10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RP11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RP12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_avaliacao"
+        },
+        "RP13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, carga_horaria_docente"
+        },
+        "RP14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_cronograma"
+        },
+        "RP15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_aula"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 2,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/planos/P22_Plano_de_Curso_FACET-SNP-268_2024.1_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.005,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RP01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ementa"
+        },
+        "RP02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RP03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario_atendimento"
+        },
+        "RP04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: pre_requisitos"
+        },
+        "RP05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: metodologia"
+        },
+        "RP06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: procedimentos_avaliacao"
+        },
+        "RP07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: referencia_basica"
+        },
+        "RP08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RP09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RP10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RP11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RP12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_avaliacao"
+        },
+        "RP13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, carga_horaria_docente"
+        },
+        "RP14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_cronograma"
+        },
+        "RP15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_aula"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 2,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/planos/P23_Plano_de_Curso_FACET-SNP-204_2024.1_02_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.005,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RP01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ementa"
+        },
+        "RP02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RP03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario_atendimento"
+        },
+        "RP04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: pre_requisitos"
+        },
+        "RP05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: metodologia"
+        },
+        "RP06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: procedimentos_avaliacao"
+        },
+        "RP07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: referencia_basica"
+        },
+        "RP08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RP09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RP10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RP11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RP12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_avaliacao"
+        },
+        "RP13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, carga_horaria_docente"
+        },
+        "RP14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_cronograma"
+        },
+        "RP15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_aula"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 2,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/planos/P24_Plano_de_Curso_FACET-SNP-244_2025.2_02_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.005,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RP01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ementa"
+        },
+        "RP02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RP03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario_atendimento"
+        },
+        "RP04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: pre_requisitos"
+        },
+        "RP05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: metodologia"
+        },
+        "RP06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: procedimentos_avaliacao"
+        },
+        "RP07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: referencia_basica"
+        },
+        "RP08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RP09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RP10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RP11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RP12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_avaliacao"
+        },
+        "RP13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, carga_horaria_docente"
+        },
+        "RP14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_cronograma"
+        },
+        "RP15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_aula"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 2,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/planos/P25_Plano_de_Curso_FACET-SNP-245_2025.2_02_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.005,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RP01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ementa"
+        },
+        "RP02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RP03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario_atendimento"
+        },
+        "RP04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: pre_requisitos"
+        },
+        "RP05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: metodologia"
+        },
+        "RP06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: procedimentos_avaliacao"
+        },
+        "RP07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: referencia_basica"
+        },
+        "RP08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RP09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RP10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RP11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RP12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_avaliacao"
+        },
+        "RP13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, carga_horaria_docente"
+        },
+        "RP14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_cronograma"
+        },
+        "RP15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_primeira_aula"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 2,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/diarios/D01_diario_FACET-SNP-296_2024.1_02_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.018,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RD01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_emissao"
+        },
+        "RD02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: status_turma"
+        },
+        "RD03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: nome_disciplina"
+        },
+        "RD04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RD05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: creditos"
+        },
+        "RD06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, creditos"
+        },
+        "RD07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RD08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RD09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RD10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RD11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_verificacao"
+        },
+        "RD12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_versao"
+        },
+        "RD13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_total_faltas"
+        },
+        "RD14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_nota"
+        },
+        "RD15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_sem_conteudo"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 6,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/diarios/D02_diario_FACET-SNP-291_2025.2_02_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.016,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RD01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_emissao"
+        },
+        "RD02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: status_turma"
+        },
+        "RD03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: nome_disciplina"
+        },
+        "RD04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RD05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: creditos"
+        },
+        "RD06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, creditos"
+        },
+        "RD07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RD08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RD09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RD10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RD11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_verificacao"
+        },
+        "RD12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_versao"
+        },
+        "RD13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_total_faltas"
+        },
+        "RD14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_nota"
+        },
+        "RD15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_sem_conteudo"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 6,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/diarios/D03_diario_FACET-SNP-324_2025.2_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.014,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RD01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_emissao"
+        },
+        "RD02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: status_turma"
+        },
+        "RD03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: nome_disciplina"
+        },
+        "RD04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RD05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: creditos"
+        },
+        "RD06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, creditos"
+        },
+        "RD07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RD08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RD09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RD10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RD11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_verificacao"
+        },
+        "RD12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_versao"
+        },
+        "RD13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_total_faltas"
+        },
+        "RD14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_nota"
+        },
+        "RD15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_sem_conteudo"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 6,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/diarios/D04_diario_FACET-SNP-317_2024.1_02_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.013,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RD01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_emissao"
+        },
+        "RD02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: status_turma"
+        },
+        "RD03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: nome_disciplina"
+        },
+        "RD04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RD05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: creditos"
+        },
+        "RD06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, creditos"
+        },
+        "RD07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RD08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RD09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RD10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RD11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_verificacao"
+        },
+        "RD12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_versao"
+        },
+        "RD13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_total_faltas"
+        },
+        "RD14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_nota"
+        },
+        "RD15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_sem_conteudo"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 6,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/diarios/D05_diario_FACET-SNP-248_2025.2_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.014,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RD01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_emissao"
+        },
+        "RD02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: status_turma"
+        },
+        "RD03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: nome_disciplina"
+        },
+        "RD04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RD05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: creditos"
+        },
+        "RD06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, creditos"
+        },
+        "RD07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RD08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RD09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RD10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RD11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_verificacao"
+        },
+        "RD12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_versao"
+        },
+        "RD13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_total_faltas"
+        },
+        "RD14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_nota"
+        },
+        "RD15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_sem_conteudo"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 6,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/diarios/D06_diario_FACET-SNP-205_2024.2_02_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.016,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RD01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_emissao"
+        },
+        "RD02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: status_turma"
+        },
+        "RD03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: nome_disciplina"
+        },
+        "RD04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RD05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: creditos"
+        },
+        "RD06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, creditos"
+        },
+        "RD07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RD08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RD09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RD10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RD11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_verificacao"
+        },
+        "RD12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_versao"
+        },
+        "RD13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_total_faltas"
+        },
+        "RD14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_nota"
+        },
+        "RD15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_sem_conteudo"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 6,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/diarios/D07_diario_FACET-SNP-327_2025.2_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.021,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RD01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_emissao"
+        },
+        "RD02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: status_turma"
+        },
+        "RD03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: nome_disciplina"
+        },
+        "RD04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RD05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: creditos"
+        },
+        "RD06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, creditos"
+        },
+        "RD07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RD08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RD09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RD10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RD11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_verificacao"
+        },
+        "RD12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_versao"
+        },
+        "RD13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_total_faltas"
+        },
+        "RD14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_nota"
+        },
+        "RD15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_sem_conteudo"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 6,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/diarios/D08_diario_FACET-SNP-281_2024.1_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.019,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RD01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_emissao"
+        },
+        "RD02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: status_turma"
+        },
+        "RD03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: nome_disciplina"
+        },
+        "RD04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RD05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: creditos"
+        },
+        "RD06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, creditos"
+        },
+        "RD07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RD08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RD09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RD10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RD11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_verificacao"
+        },
+        "RD12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_versao"
+        },
+        "RD13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_total_faltas"
+        },
+        "RD14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_nota"
+        },
+        "RD15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_sem_conteudo"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 6,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/diarios/D09_diario_FACET-SNP-338_2025.1_02_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.016,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RD01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_emissao"
+        },
+        "RD02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: status_turma"
+        },
+        "RD03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: nome_disciplina"
+        },
+        "RD04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RD05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: creditos"
+        },
+        "RD06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, creditos"
+        },
+        "RD07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RD08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RD09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RD10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RD11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_verificacao"
+        },
+        "RD12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_versao"
+        },
+        "RD13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_total_faltas"
+        },
+        "RD14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_nota"
+        },
+        "RD15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_sem_conteudo"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 6,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/diarios/D10_diario_FACET-SNP-252_2024.1_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.015,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RD01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_emissao"
+        },
+        "RD02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: status_turma"
+        },
+        "RD03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: nome_disciplina"
+        },
+        "RD04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RD05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: creditos"
+        },
+        "RD06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, creditos"
+        },
+        "RD07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RD08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RD09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RD10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RD11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_verificacao"
+        },
+        "RD12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_versao"
+        },
+        "RD13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_total_faltas"
+        },
+        "RD14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_nota"
+        },
+        "RD15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_sem_conteudo"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 6,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/diarios/D11_diario_FACET-SNP-266_2025.2_02_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.013,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RD01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_emissao"
+        },
+        "RD02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: status_turma"
+        },
+        "RD03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: nome_disciplina"
+        },
+        "RD04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RD05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: creditos"
+        },
+        "RD06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, creditos"
+        },
+        "RD07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RD08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RD09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RD10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RD11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_verificacao"
+        },
+        "RD12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_versao"
+        },
+        "RD13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_total_faltas"
+        },
+        "RD14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_nota"
+        },
+        "RD15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_sem_conteudo"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 6,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/diarios/D12_diario_FACET-SNP-310_2024.2_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.013,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RD01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_emissao"
+        },
+        "RD02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: status_turma"
+        },
+        "RD03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: nome_disciplina"
+        },
+        "RD04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RD05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: creditos"
+        },
+        "RD06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, creditos"
+        },
+        "RD07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RD08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RD09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RD10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RD11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_verificacao"
+        },
+        "RD12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_versao"
+        },
+        "RD13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_total_faltas"
+        },
+        "RD14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_nota"
+        },
+        "RD15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_sem_conteudo"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 6,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/diarios/D13_diario_FACET-SNP-220_2025.2_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.011,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RD01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_emissao"
+        },
+        "RD02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: status_turma"
+        },
+        "RD03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: nome_disciplina"
+        },
+        "RD04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RD05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: creditos"
+        },
+        "RD06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, creditos"
+        },
+        "RD07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RD08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RD09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RD10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RD11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_verificacao"
+        },
+        "RD12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_versao"
+        },
+        "RD13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_total_faltas"
+        },
+        "RD14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_nota"
+        },
+        "RD15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_sem_conteudo"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 6,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/diarios/D14_diario_FACET-SNP-326_2025.1_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.017,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RD01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_emissao"
+        },
+        "RD02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: status_turma"
+        },
+        "RD03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: nome_disciplina"
+        },
+        "RD04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RD05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: creditos"
+        },
+        "RD06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, creditos"
+        },
+        "RD07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RD08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RD09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RD10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RD11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_verificacao"
+        },
+        "RD12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_versao"
+        },
+        "RD13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_total_faltas"
+        },
+        "RD14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_nota"
+        },
+        "RD15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_sem_conteudo"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 6,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/diarios/D15_diario_FACET-SNP-329_2025.1_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.016,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RD01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_emissao"
+        },
+        "RD02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: status_turma"
+        },
+        "RD03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: nome_disciplina"
+        },
+        "RD04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RD05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: creditos"
+        },
+        "RD06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, creditos"
+        },
+        "RD07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RD08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RD09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RD10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RD11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_verificacao"
+        },
+        "RD12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_versao"
+        },
+        "RD13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_total_faltas"
+        },
+        "RD14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_nota"
+        },
+        "RD15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_sem_conteudo"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 6,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/diarios/D16_diario_FACET-SNP-270_2024.2_02_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.013,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RD01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_emissao"
+        },
+        "RD02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: status_turma"
+        },
+        "RD03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: nome_disciplina"
+        },
+        "RD04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RD05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: creditos"
+        },
+        "RD06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, creditos"
+        },
+        "RD07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RD08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RD09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RD10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RD11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_verificacao"
+        },
+        "RD12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_versao"
+        },
+        "RD13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_total_faltas"
+        },
+        "RD14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_nota"
+        },
+        "RD15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_sem_conteudo"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 6,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/diarios/D17_diario_FACET-SNP-289_2025.1_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.012,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RD01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_emissao"
+        },
+        "RD02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: status_turma"
+        },
+        "RD03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: nome_disciplina"
+        },
+        "RD04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RD05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: creditos"
+        },
+        "RD06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, creditos"
+        },
+        "RD07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RD08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RD09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RD10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RD11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_verificacao"
+        },
+        "RD12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_versao"
+        },
+        "RD13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_total_faltas"
+        },
+        "RD14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_nota"
+        },
+        "RD15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_sem_conteudo"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 6,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/diarios/D18_diario_FACET-SNP-340_2024.1_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.013,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RD01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_emissao"
+        },
+        "RD02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: status_turma"
+        },
+        "RD03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: nome_disciplina"
+        },
+        "RD04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RD05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: creditos"
+        },
+        "RD06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, creditos"
+        },
+        "RD07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RD08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RD09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RD10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RD11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_verificacao"
+        },
+        "RD12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_versao"
+        },
+        "RD13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_total_faltas"
+        },
+        "RD14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_nota"
+        },
+        "RD15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_sem_conteudo"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 6,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/diarios/D19_diario_FACET-SNP-226_2024.2_02_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.018,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RD01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_emissao"
+        },
+        "RD02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: status_turma"
+        },
+        "RD03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: nome_disciplina"
+        },
+        "RD04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RD05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: creditos"
+        },
+        "RD06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, creditos"
+        },
+        "RD07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RD08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RD09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RD10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RD11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_verificacao"
+        },
+        "RD12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_versao"
+        },
+        "RD13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_total_faltas"
+        },
+        "RD14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_nota"
+        },
+        "RD15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_sem_conteudo"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 6,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/diarios/D20_diario_FACET-SNP-277_2025.2_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.014,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RD01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_emissao"
+        },
+        "RD02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: status_turma"
+        },
+        "RD03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: nome_disciplina"
+        },
+        "RD04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RD05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: creditos"
+        },
+        "RD06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, creditos"
+        },
+        "RD07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RD08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RD09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RD10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RD11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_verificacao"
+        },
+        "RD12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_versao"
+        },
+        "RD13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_total_faltas"
+        },
+        "RD14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_nota"
+        },
+        "RD15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_sem_conteudo"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 6,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/diarios/D21_diario_FACET-SNP-228_2025.2_02_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.013,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RD01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_emissao"
+        },
+        "RD02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: status_turma"
+        },
+        "RD03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: nome_disciplina"
+        },
+        "RD04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RD05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: creditos"
+        },
+        "RD06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, creditos"
+        },
+        "RD07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RD08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RD09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RD10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RD11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_verificacao"
+        },
+        "RD12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_versao"
+        },
+        "RD13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_total_faltas"
+        },
+        "RD14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_nota"
+        },
+        "RD15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_sem_conteudo"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 6,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/diarios/D22_diario_FACET-SNP-311_2025.2_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.016,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RD01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_emissao"
+        },
+        "RD02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: status_turma"
+        },
+        "RD03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: nome_disciplina"
+        },
+        "RD04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RD05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: creditos"
+        },
+        "RD06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, creditos"
+        },
+        "RD07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RD08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RD09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RD10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RD11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_verificacao"
+        },
+        "RD12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_versao"
+        },
+        "RD13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_total_faltas"
+        },
+        "RD14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_nota"
+        },
+        "RD15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_sem_conteudo"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 6,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/diarios/D23_diario_FACET-SNP-256_2024.1_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.025,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RD01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_emissao"
+        },
+        "RD02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: status_turma"
+        },
+        "RD03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: nome_disciplina"
+        },
+        "RD04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RD05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: creditos"
+        },
+        "RD06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, creditos"
+        },
+        "RD07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RD08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RD09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RD10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RD11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_verificacao"
+        },
+        "RD12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_versao"
+        },
+        "RD13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_total_faltas"
+        },
+        "RD14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_nota"
+        },
+        "RD15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_sem_conteudo"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 6,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/diarios/D24_diario_FACET-SNP-216_2025.2_01_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.022,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RD01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_emissao"
+        },
+        "RD02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: status_turma"
+        },
+        "RD03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: nome_disciplina"
+        },
+        "RD04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RD05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: creditos"
+        },
+        "RD06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, creditos"
+        },
+        "RD07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RD08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RD09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RD10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RD11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_verificacao"
+        },
+        "RD12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_versao"
+        },
+        "RD13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_total_faltas"
+        },
+        "RD14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_nota"
+        },
+        "RD15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_sem_conteudo"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 6,
+      "aviso_ia_sem_configuracao": true
+    },
+    "pdfs/diarios/D25_diario_FACET-SNP-318_2025.2_02_.pdf": {
+      "http_upload": 200,
+      "reenviado": false,
+      "segundos": 0.016,
+      "status_documento": "aguardando_revisao",
+      "resultado_validacao": "inconclusivo",
+      "regras": {
+        "RD01": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: data_emissao"
+        },
+        "RD02": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: status_turma"
+        },
+        "RD03": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: nome_disciplina"
+        },
+        "RD04": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_disciplina"
+        },
+        "RD05": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: creditos"
+        },
+        "RD06": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: carga_horaria, creditos"
+        },
+        "RD07": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: ano_semestre"
+        },
+        "RD08": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: horario"
+        },
+        "RD09": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: docente"
+        },
+        "RD10": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: matricula_docente"
+        },
+        "RD11": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_verificacao"
+        },
+        "RD12": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: codigo_versao"
+        },
+        "RD13": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_total_faltas"
+        },
+        "RD14": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_alunos_sem_nota"
+        },
+        "RD15": {
+          "status": "nao_encontrado",
+          "criterio": "campo não encontrado: qtd_aulas_sem_conteudo"
+        }
+      },
+      "valores": {},
+      "extracao": {},
+      "extracao_detalhada": {
+        "versao": 1,
+        "diagnostico": "ok",
+        "ia": "nao_configurada",
+        "campos": []
+      },
+      "regex_bruto": {},
+      "ia_status": "nao_configurada",
+      "diagnostico_texto": "ok",
+      "paginas": 6,
+      "aviso_ia_sem_configuracao": true
+    }
+  },
+  "metadado": {
+    "baseline": "regex isolada, sem Groq/LLM, sem banco/MinIO e sem Docker",
+    "commit": "fff94667ee4f60ad41ee9c7153eac7802547079f",
+    "backend_versao": "1.2.2",
+    "node": "v24.15.0",
+    "pdf_parse_versao": "1.1.4",
+    "documentos_metricos": 50,
+    "arquivos_robustez_fora_do_escopo": [
+      "pdfs/robustez/R01_diario_escaneado_sem_texto.pdf",
+      "pdfs/robustez/R02_plano_corrompido.pdf",
+      "pdfs/robustez/R03_nao_e_pdf.pdf",
+      "pdfs/robustez/R04_copia_identica_de_D02_diario_FACET-SNP-291_2025.2_02_.pdf"
+    ],
+    "regras_avaliadas": 750,
+    "campos_avaliados_pelo_gabarito": 850,
+    "tentativas_rede_bloqueadas": 0,
+    "ia_status": "nao_configurada",
+    "avisos_ia_sem_configuracao": 50,
+    "duracao_total_segundos": 1.587,
+    "worktree": "C:\\Users\\gabriel.guedes\\AppData\\Local\\Temp\\opencode\\valididoc-fff9466-regex",
+    "origem_node_modules": "C:\\Users\\gabriel.guedes\\Music\\ggr\\tcc\\validation_docments\\backend\\node_modules",
+    "modulos": [
+      {
+        "arquivo": "backend/src/services/pdfService.ts",
+        "sha256_worktree": "69b7121cb539a125ca4c4f506026c7e4b12e1a916ab56ddc72a4a52993815642",
+        "sha256_git_show": "b318dbfba71d4f5522ae96b4a6388cefa540609e27abb3c97f5dece5cd7e5b82",
+        "git_blob_commit": "c770eabf102abe3eb24882becdbe33bffe2ede87",
+        "git_blob_worktree_normalizado": "c770eabf102abe3eb24882becdbe33bffe2ede87",
+        "identico_ao_commit": true,
+        "observacao": "Conteudo identico; SHA-256 dos bytes difere apenas por CRLF/LF do checkout."
+      },
+      {
+        "arquivo": "backend/src/services/extracaoCamposService.ts",
+        "sha256_worktree": "8c3bfec60d7b02e49cceb0aedff93b91d5da1ed284b6d9c00949c682ba00f833",
+        "sha256_git_show": "b4e8e0f76e603086c123e9243f3eff3e3d6c7704b74c55f0cb569eefd5d7e683",
+        "git_blob_commit": "af1c8c2bfb52243284cf88e3996f132656ddc0db",
+        "git_blob_worktree_normalizado": "af1c8c2bfb52243284cf88e3996f132656ddc0db",
+        "identico_ao_commit": true,
+        "observacao": "Conteudo identico; SHA-256 dos bytes difere apenas por CRLF/LF do checkout."
+      },
+      {
+        "arquivo": "backend/src/services/extracao/evidenciaService.ts",
+        "sha256_worktree": "211fe14dbc16b73edbeb75b703321ec591a10dfe0927f88ac400b84b4ab73abe",
+        "sha256_git_show": "5257ae81e8bf5afcb89e091b1b84f07fa498608acfb89ec82e0c1e2d8f22cac4",
+        "git_blob_commit": "119814a004f443202200c855bbc0b3ab9ecad18c",
+        "git_blob_worktree_normalizado": "119814a004f443202200c855bbc0b3ab9ecad18c",
+        "identico_ao_commit": true,
+        "observacao": "Conteudo identico; SHA-256 dos bytes difere apenas por CRLF/LF do checkout."
+      },
+      {
+        "arquivo": "backend/src/services/extracao/normalizadores.ts",
+        "sha256_worktree": "03b949b17c7e49de923e12a12f4f4808e7ccc322a9d6d1999ba27c4703d32ba6",
+        "sha256_git_show": "9cdc7f48dbe084221e8cff70e84f4e676e95f9355be1fa9077a7c3fa07baa22a",
+        "git_blob_commit": "8f9de5261354964ee530ae06a16325d82264e6fe",
+        "git_blob_worktree_normalizado": "8f9de5261354964ee530ae06a16325d82264e6fe",
+        "identico_ao_commit": true,
+        "observacao": "Conteudo identico; SHA-256 dos bytes difere apenas por CRLF/LF do checkout."
+      },
+      {
+        "arquivo": "backend/src/services/extracao/resolverCandidatos.ts",
+        "sha256_worktree": "86c27bab64f109bda4a90ed50afb7aea74b46296b361a7993aa702e60063c660",
+        "sha256_git_show": "439f4d6f3b0ba678676b427b8a38a96a04705b8d05b2f057c86bfa86a6822fbe",
+        "git_blob_commit": "b44eb7342c7099cb8bace6b12b307af0f735688a",
+        "git_blob_worktree_normalizado": "b44eb7342c7099cb8bace6b12b307af0f735688a",
+        "identico_ao_commit": true,
+        "observacao": "Conteudo identico; SHA-256 dos bytes difere apenas por CRLF/LF do checkout."
+      },
+      {
+        "arquivo": "backend/src/services/validationService.ts",
+        "sha256_worktree": "ba93795a729df031ab21ea40d1526c0769f20ce1a8b8e1f46b18b35dd8c72ddd",
+        "sha256_git_show": "01de7bed10c3ff03124acf85235fb544c57a1cde9239e67558c3dd24004a299e",
+        "git_blob_commit": "11e6f699fb361c9c28f149dcc17fce9c0ad84272",
+        "git_blob_worktree_normalizado": "11e6f699fb361c9c28f149dcc17fce9c0ad84272",
+        "identico_ao_commit": true,
+        "observacao": "Conteudo identico; SHA-256 dos bytes difere apenas por CRLF/LF do checkout."
+      },
+      {
+        "arquivo": "backend/src/services/documentService.ts",
+        "sha256_worktree": "ebe3979672ce472d09b4acd7574ad87cc8f688e6110950c40a5f9ad8765151f4",
+        "sha256_git_show": "1e51b40efca8c7f1ddd92a1770c48b6674a1bd67732d17e5221a72b983a39945",
+        "git_blob_commit": "b5ce2d23db0bb60cd9295378c58ee7e56422ecf7",
+        "git_blob_worktree_normalizado": "b5ce2d23db0bb60cd9295378c58ee7e56422ecf7",
+        "identico_ao_commit": true,
+        "observacao": "Conteudo identico; SHA-256 dos bytes difere apenas por CRLF/LF do checkout."
+      },
+      {
+        "arquivo": "backend/src/utils/estrutura.ts",
+        "sha256_worktree": "48579ee76fea46c8e89f59f360b461acb6d1473938a0a62b8a5064d6f1ceb069",
+        "sha256_git_show": "37b6d154b5d50e65c8e623d93a41fb3f8ee3b6bcec7c65cc5d476822bf95f3aa",
+        "git_blob_commit": "78c28c2f483ab48a6a291c38b331ab5bb2555072",
+        "git_blob_worktree_normalizado": "78c28c2f483ab48a6a291c38b331ab5bb2555072",
+        "identico_ao_commit": true,
+        "observacao": "Conteudo identico; SHA-256 dos bytes difere apenas por CRLF/LF do checkout."
+      },
+      {
+        "arquivo": "testes/dataset-validacao/scripts/oraculo.py",
+        "sha256_worktree": "c9cbc2d1ac7c9aeb93bfa372f59e350b59105c905c54f9e51fe5e0a03cba6fd4",
+        "sha256_git_show": "0b95a67a305a2bdf478265a39c2e6be5b014a7791259eb82c0464a4055cdf5df",
+        "git_blob_commit": "bb634863569f4ceb44a717e6d86ef4bc96a7ba3a",
+        "git_blob_worktree_normalizado": "bb634863569f4ceb44a717e6d86ef4bc96a7ba3a",
+        "identico_ao_commit": true,
+        "observacao": "Conteudo identico; SHA-256 dos bytes difere apenas por CRLF/LF do checkout."
+      },
+      {
+        "arquivo": "testes/dataset-validacao/scripts/calcular_metricas.py",
+        "sha256_worktree": "fb4ab2ed779ac8e2a3842894da9712ce0eb1ef35ee99a72c17f97e9cac856303",
+        "sha256_git_show": "87224893e84ce61b6046035fb6d64a5ad509cbfca69afd2934f5e748fa62ca46",
+        "git_blob_commit": "a0f1a7850c31ca96efe3d8a62c927704f0ed1399",
+        "git_blob_worktree_normalizado": "a0f1a7850c31ca96efe3d8a62c927704f0ed1399",
+        "identico_ao_commit": true,
+        "observacao": "Conteudo identico; SHA-256 dos bytes difere apenas por CRLF/LF do checkout."
+      }
+    ]
+  }
+}

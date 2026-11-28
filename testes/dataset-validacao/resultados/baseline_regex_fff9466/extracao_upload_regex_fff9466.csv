@@ -1,0 +1,947 @@
+arquivo,campo,valor_esperado,valor_extraido,resultado
+pdfs/planos/P01_Plano_de_Curso_FACET-SNP-235_2025.1_01_.pdf,codigo_disciplina,FACET-SNP-235,,nao_extraido
+pdfs/planos/P01_Plano_de_Curso_FACET-SNP-235_2025.1_01_.pdf,nome_disciplina,SEGURANÇA DA INFORMAÇÃO,,nao_extraido
+pdfs/planos/P01_Plano_de_Curso_FACET-SNP-235_2025.1_01_.pdf,carga_horaria,30,,nao_extraido
+pdfs/planos/P01_Plano_de_Curso_FACET-SNP-235_2025.1_01_.pdf,turma,01,,nao_extraido
+pdfs/planos/P01_Plano_de_Curso_FACET-SNP-235_2025.1_01_.pdf,ano_semestre,2025.1,,nao_extraido
+pdfs/planos/P01_Plano_de_Curso_FACET-SNP-235_2025.1_01_.pdf,horario,3M12,,nao_extraido
+pdfs/planos/P01_Plano_de_Curso_FACET-SNP-235_2025.1_01_.pdf,pre_requisitos,Não possui,,nao_extraido
+pdfs/planos/P01_Plano_de_Curso_FACET-SNP-235_2025.1_01_.pdf,ementa,,,ausente_ok
+pdfs/planos/P01_Plano_de_Curso_FACET-SNP-235_2025.1_01_.pdf,matricula_docente,182262640,,nao_extraido
+pdfs/planos/P01_Plano_de_Curso_FACET-SNP-235_2025.1_01_.pdf,docente,VALENTINA MACHADO DOS SANTOS,,nao_extraido
+pdfs/planos/P01_Plano_de_Curso_FACET-SNP-235_2025.1_01_.pdf,carga_horaria_docente,60,,nao_extraido
+pdfs/planos/P01_Plano_de_Curso_FACET-SNP-235_2025.1_01_.pdf,metodologia,"A disciplina está organizada em 03 unidades.
+Unidade 01: Princípios de segurança, Criptografia clássica, Criptografia simétrica;
+Unidade 02: Criptografia assimétrica, Assinaturas digitais, Certificados e ICP;
+Unidade 03: Vulnerabilidades web, Testes de intrusão, Políticas de segurança.
+As aulas serão teórico-práticas, com exposição dialogada, exercícios e atividades em laboratório. Os estudantes terão 22 horas de atividades síncronas presenciais e 8 horas de atividades assíncronas no ambiente virtual da disciplina.",,nao_extraido
+pdfs/planos/P01_Plano_de_Curso_FACET-SNP-235_2025.1_01_.pdf,procedimentos_avaliacao,"A nota final será a média aritmética simples de três avaliações individuais, uma por unidade, enviadas pelo ambiente virtual. O exame final consistirá em prova teórica individual sobre o conteúdo das três unidades, aplicada ao final do semestre conforme a normativa acadêmica.",,nao_extraido
+pdfs/planos/P01_Plano_de_Curso_FACET-SNP-235_2025.1_01_.pdf,horario_atendimento,"Quintas-feiras, das 14:00 às 16:00 horas. Agendamento pelo fórum da disciplina ou pelo e-mail valentina.santos@exemplo.edu.br.",,nao_extraido
+pdfs/planos/P01_Plano_de_Curso_FACET-SNP-235_2025.1_01_.pdf,data_primeira_aula,11/03/2025,,nao_extraido
+pdfs/planos/P01_Plano_de_Curso_FACET-SNP-235_2025.1_01_.pdf,data_primeira_avaliacao,15/04/2025,,nao_extraido
+pdfs/planos/P01_Plano_de_Curso_FACET-SNP-235_2025.1_01_.pdf,referencia_basica,"Nascimento, Renata. Segurança da Informação. Editora Cerrado. 2021",,nao_extraido
+pdfs/planos/P01_Plano_de_Curso_FACET-SNP-235_2025.1_01_.pdf,qtd_aulas_cronograma,17,,nao_extraido
+pdfs/planos/P02_Plano_de_Curso_FACET-SNP-259_2025.1_01_.pdf,codigo_disciplina,FACET-SNP-259,,nao_extraido
+pdfs/planos/P02_Plano_de_Curso_FACET-SNP-259_2025.1_01_.pdf,nome_disciplina,COMPUTAÇÃO GRÁFICA,,nao_extraido
+pdfs/planos/P02_Plano_de_Curso_FACET-SNP-259_2025.1_01_.pdf,carga_horaria,60,,nao_extraido
+pdfs/planos/P02_Plano_de_Curso_FACET-SNP-259_2025.1_01_.pdf,turma,01,,nao_extraido
+pdfs/planos/P02_Plano_de_Curso_FACET-SNP-259_2025.1_01_.pdf,ano_semestre,2025.1,,nao_extraido
+pdfs/planos/P02_Plano_de_Curso_FACET-SNP-259_2025.1_01_.pdf,horario,5N123,,nao_extraido
+pdfs/planos/P02_Plano_de_Curso_FACET-SNP-259_2025.1_01_.pdf,pre_requisitos,( FACET-SNP-211 OU FACET-SNP-243 ),,nao_extraido
+pdfs/planos/P02_Plano_de_Curso_FACET-SNP-259_2025.1_01_.pdf,ementa,Dispositivos gráficos; primitivas de desenho; transformações geométricas 2D e 3D; projeções; modelos de iluminação; texturas; pipeline gráfico.,,nao_extraido
+pdfs/planos/P02_Plano_de_Curso_FACET-SNP-259_2025.1_01_.pdf,matricula_docente,289569802,,nao_extraido
+pdfs/planos/P02_Plano_de_Curso_FACET-SNP-259_2025.1_01_.pdf,docente,SAMUEL PEREIRA DA SILVA,,nao_extraido
+pdfs/planos/P02_Plano_de_Curso_FACET-SNP-259_2025.1_01_.pdf,carga_horaria_docente,60,,nao_extraido
+pdfs/planos/P02_Plano_de_Curso_FACET-SNP-259_2025.1_01_.pdf,metodologia,"A disciplina está organizada em 03 unidades.
+Unidade 01: Introdução à computação gráfica, Primitivas de desenho, Rasterização;
+Unidade 02: Transformações 3D, Projeções, Câmera virtual;
+Unidade 03: Iluminação, Texturas, Pipeline gráfico.
+As aulas serão teórico-práticas, com exposição dialogada, exercícios e atividades em laboratório. Os estudantes terão 45 horas de atividades síncronas presenciais e 15 horas de atividades assíncronas no ambiente virtual da disciplina.",,nao_extraido
+pdfs/planos/P02_Plano_de_Curso_FACET-SNP-259_2025.1_01_.pdf,procedimentos_avaliacao,"A nota final será a média aritmética simples de três avaliações individuais, uma por unidade, enviadas pelo ambiente virtual. O exame final consistirá em prova teórica individual sobre o conteúdo das três unidades, aplicada ao final do semestre conforme a normativa acadêmica.",,nao_extraido
+pdfs/planos/P02_Plano_de_Curso_FACET-SNP-259_2025.1_01_.pdf,horario_atendimento,"Quintas-feiras, das 08:00 às 10:00 horas. Agendamento pelo fórum da disciplina ou pelo e-mail samuel.silva@exemplo.edu.br.",,nao_extraido
+pdfs/planos/P02_Plano_de_Curso_FACET-SNP-259_2025.1_01_.pdf,data_primeira_aula,13/03/2025,,nao_extraido
+pdfs/planos/P02_Plano_de_Curso_FACET-SNP-259_2025.1_01_.pdf,data_primeira_avaliacao,17/04/2025,,nao_extraido
+pdfs/planos/P02_Plano_de_Curso_FACET-SNP-259_2025.1_01_.pdf,referencia_basica,"Xavier, Gabriela. Computação Gráfica. Editora Chapada. 2019",,nao_extraido
+pdfs/planos/P02_Plano_de_Curso_FACET-SNP-259_2025.1_01_.pdf,qtd_aulas_cronograma,4,,nao_extraido
+pdfs/planos/P03_Plano_de_Curso_FACET-SNP-284_2024.1_01_.pdf,codigo_disciplina,FACET-SNP-284,,nao_extraido
+pdfs/planos/P03_Plano_de_Curso_FACET-SNP-284_2024.1_01_.pdf,nome_disciplina,PROGRAMAÇÃO ORIENTADA A OBJETOS,,nao_extraido
+pdfs/planos/P03_Plano_de_Curso_FACET-SNP-284_2024.1_01_.pdf,carga_horaria,30,,nao_extraido
+pdfs/planos/P03_Plano_de_Curso_FACET-SNP-284_2024.1_01_.pdf,turma,01,,nao_extraido
+pdfs/planos/P03_Plano_de_Curso_FACET-SNP-284_2024.1_01_.pdf,ano_semestre,2024.1,,nao_extraido
+pdfs/planos/P03_Plano_de_Curso_FACET-SNP-284_2024.1_01_.pdf,horario,3T12,,nao_extraido
+pdfs/planos/P03_Plano_de_Curso_FACET-SNP-284_2024.1_01_.pdf,pre_requisitos,( FACET-SNP-327 ),,nao_extraido
+pdfs/planos/P03_Plano_de_Curso_FACET-SNP-284_2024.1_01_.pdf,ementa,Classes e objetos; encapsulamento; herança; polimorfismo; interfaces; tratamento de exceções; coleções; padrões de projeto introdutórios.,,nao_extraido
+pdfs/planos/P03_Plano_de_Curso_FACET-SNP-284_2024.1_01_.pdf,matricula_docente,340091003,,nao_extraido
+pdfs/planos/P03_Plano_de_Curso_FACET-SNP-284_2024.1_01_.pdf,docente,SAMUEL GOMES DE SOUZA,,nao_extraido
+pdfs/planos/P03_Plano_de_Curso_FACET-SNP-284_2024.1_01_.pdf,carga_horaria_docente,30,,nao_extraido
+pdfs/planos/P03_Plano_de_Curso_FACET-SNP-284_2024.1_01_.pdf,metodologia,"A disciplina está organizada em 03 unidades.
+Unidade 01: Paradigma orientado a objetos, Classes e objetos, Encapsulamento;
+Unidade 02: Herança, Polimorfismo, Classes abstratas e interfaces;
+Unidade 03: Coleções, Padrões de projeto: Strategy, Padrões de projeto: Observer.
+As aulas serão teórico-práticas, com exposição dialogada, exercícios e atividades em laboratório. Os estudantes terão 22 horas de atividades síncronas presenciais e 8 horas de atividades assíncronas no ambiente virtual da disciplina.",,nao_extraido
+pdfs/planos/P03_Plano_de_Curso_FACET-SNP-284_2024.1_01_.pdf,procedimentos_avaliacao,"A nota final será a média aritmética simples de três avaliações individuais, uma por unidade, enviadas pelo ambiente virtual. O exame final consistirá em prova teórica individual sobre o conteúdo das três unidades, aplicada ao final do semestre conforme a normativa acadêmica.",,nao_extraido
+pdfs/planos/P03_Plano_de_Curso_FACET-SNP-284_2024.1_01_.pdf,horario_atendimento,"Sextas-feiras, das 16:00 às 18:00 horas. Agendamento pelo fórum da disciplina ou pelo e-mail samuel.souza@exemplo.edu.br.",,nao_extraido
+pdfs/planos/P03_Plano_de_Curso_FACET-SNP-284_2024.1_01_.pdf,data_primeira_aula,05/03/2024,,nao_extraido
+pdfs/planos/P03_Plano_de_Curso_FACET-SNP-284_2024.1_01_.pdf,data_primeira_avaliacao,09/04/2024,,nao_extraido
+pdfs/planos/P03_Plano_de_Curso_FACET-SNP-284_2024.1_01_.pdf,referencia_basica,"Nascimento, Helena. Programação Orientada a Objetos. Editora Chapada. 2012",,nao_extraido
+pdfs/planos/P03_Plano_de_Curso_FACET-SNP-284_2024.1_01_.pdf,qtd_aulas_cronograma,17,,nao_extraido
+pdfs/planos/P04_Plano_de_Curso_FACET-SNP-290_2024.1_01_.pdf,codigo_disciplina,FACET-SNP-290,,nao_extraido
+pdfs/planos/P04_Plano_de_Curso_FACET-SNP-290_2024.1_01_.pdf,nome_disciplina,DESENVOLVIMENTO WEB,,nao_extraido
+pdfs/planos/P04_Plano_de_Curso_FACET-SNP-290_2024.1_01_.pdf,carga_horaria,60,,nao_extraido
+pdfs/planos/P04_Plano_de_Curso_FACET-SNP-290_2024.1_01_.pdf,turma,01,,nao_extraido
+pdfs/planos/P04_Plano_de_Curso_FACET-SNP-290_2024.1_01_.pdf,ano_semestre,2024.1,,nao_extraido
+pdfs/planos/P04_Plano_de_Curso_FACET-SNP-290_2024.1_01_.pdf,horario,5M1234,,nao_extraido
+pdfs/planos/P04_Plano_de_Curso_FACET-SNP-290_2024.1_01_.pdf,pre_requisitos,Não possui,,nao_extraido
+pdfs/planos/P04_Plano_de_Curso_FACET-SNP-290_2024.1_01_.pdf,ementa,"Arquitetura cliente-servidor; HTML, CSS e JavaScript; frameworks de front-end; APIs REST; persistência; implantação de aplicações web.",,nao_extraido
+pdfs/planos/P04_Plano_de_Curso_FACET-SNP-290_2024.1_01_.pdf,matricula_docente,249829618,,nao_extraido
+pdfs/planos/P04_Plano_de_Curso_FACET-SNP-290_2024.1_01_.pdf,docente,CAMILA CAMPOS DA SILVA,,nao_extraido
+pdfs/planos/P04_Plano_de_Curso_FACET-SNP-290_2024.1_01_.pdf,carga_horaria_docente,60,,nao_extraido
+pdfs/planos/P04_Plano_de_Curso_FACET-SNP-290_2024.1_01_.pdf,metodologia,"A disciplina está organizada em 03 unidades.
+Unidade 01: HTML semântico, CSS e layout responsivo, JavaScript moderno;
+Unidade 02: Framework de front-end, Componentes e estado, Roteamento no cliente;
+Unidade 03: APIs REST no servidor, Autenticação, Persistência de dados.
+As aulas serão teórico-práticas, com exposição dialogada, exercícios e atividades em laboratório. Os estudantes terão 45 horas de atividades síncronas presenciais e 15 horas de atividades assíncronas no ambiente virtual da disciplina.",,nao_extraido
+pdfs/planos/P04_Plano_de_Curso_FACET-SNP-290_2024.1_01_.pdf,procedimentos_avaliacao,,,ausente_ok
+pdfs/planos/P04_Plano_de_Curso_FACET-SNP-290_2024.1_01_.pdf,horario_atendimento,"Segundas-feiras, das 08:00 às 10:00 horas. Agendamento pelo fórum da disciplina ou pelo e-mail camila.silva@exemplo.edu.br.",,nao_extraido
+pdfs/planos/P04_Plano_de_Curso_FACET-SNP-290_2024.1_01_.pdf,data_primeira_aula,07/03/2024,,nao_extraido
+pdfs/planos/P04_Plano_de_Curso_FACET-SNP-290_2024.1_01_.pdf,data_primeira_avaliacao,18/04/2024,,nao_extraido
+pdfs/planos/P04_Plano_de_Curso_FACET-SNP-290_2024.1_01_.pdf,referencia_basica,"Fonseca, Paula. Desenvolvimento Web Moderno. Editora Cerrado. 2015",,nao_extraido
+pdfs/planos/P04_Plano_de_Curso_FACET-SNP-290_2024.1_01_.pdf,qtd_aulas_cronograma,17,,nao_extraido
+pdfs/planos/P05_Plano_de_Curso_FACET-SNP-219_2024.2_01_.pdf,codigo_disciplina,FACET-SNP-219,,nao_extraido
+pdfs/planos/P05_Plano_de_Curso_FACET-SNP-219_2024.2_01_.pdf,nome_disciplina,DESENVOLVIMENTO WEB,,nao_extraido
+pdfs/planos/P05_Plano_de_Curso_FACET-SNP-219_2024.2_01_.pdf,carga_horaria,30,,nao_extraido
+pdfs/planos/P05_Plano_de_Curso_FACET-SNP-219_2024.2_01_.pdf,turma,01,,nao_extraido
+pdfs/planos/P05_Plano_de_Curso_FACET-SNP-219_2024.2_01_.pdf,ano_semestre,2024.2,,nao_extraido
+pdfs/planos/P05_Plano_de_Curso_FACET-SNP-219_2024.2_01_.pdf,horario,2M12,,nao_extraido
+pdfs/planos/P05_Plano_de_Curso_FACET-SNP-219_2024.2_01_.pdf,pre_requisitos,Não possui,,nao_extraido
+pdfs/planos/P05_Plano_de_Curso_FACET-SNP-219_2024.2_01_.pdf,ementa,"Arquitetura cliente-servidor; HTML, CSS e JavaScript; frameworks de front-end; APIs REST; persistência; implantação de aplicações web.",,nao_extraido
+pdfs/planos/P05_Plano_de_Curso_FACET-SNP-219_2024.2_01_.pdf,matricula_docente,198954033,,nao_extraido
+pdfs/planos/P05_Plano_de_Curso_FACET-SNP-219_2024.2_01_.pdf,docente,SAMUEL TAVARES DE SOUZA,,nao_extraido
+pdfs/planos/P05_Plano_de_Curso_FACET-SNP-219_2024.2_01_.pdf,carga_horaria_docente,60,,nao_extraido
+pdfs/planos/P05_Plano_de_Curso_FACET-SNP-219_2024.2_01_.pdf,metodologia,"A disciplina está organizada em 03 unidades.
+Unidade 01: HTML semântico, CSS e layout responsivo, JavaScript moderno;
+Unidade 02: Framework de front-end, Componentes e estado, Roteamento no cliente;
+Unidade 03: APIs REST no servidor, Autenticação, Persistência de dados.
+As aulas serão teórico-práticas, com exposição dialogada, exercícios e atividades em laboratório. Os estudantes terão 22 horas de atividades síncronas presenciais e 8 horas de atividades assíncronas no ambiente virtual da disciplina.",,nao_extraido
+pdfs/planos/P05_Plano_de_Curso_FACET-SNP-219_2024.2_01_.pdf,procedimentos_avaliacao,"A nota final será a média aritmética simples de três avaliações individuais, uma por unidade, enviadas pelo ambiente virtual. O exame final consistirá em prova teórica individual sobre o conteúdo das três unidades, aplicada ao final do semestre conforme a normativa acadêmica.",,nao_extraido
+pdfs/planos/P05_Plano_de_Curso_FACET-SNP-219_2024.2_01_.pdf,horario_atendimento,"Sextas-feiras, das 14:00 às 16:00 horas. Agendamento pelo fórum da disciplina ou pelo e-mail samuel.souza@exemplo.edu.br.",,nao_extraido
+pdfs/planos/P05_Plano_de_Curso_FACET-SNP-219_2024.2_01_.pdf,data_primeira_aula,05/08/2024,,nao_extraido
+pdfs/planos/P05_Plano_de_Curso_FACET-SNP-219_2024.2_01_.pdf,data_primeira_avaliacao,16/09/2024,,nao_extraido
+pdfs/planos/P05_Plano_de_Curso_FACET-SNP-219_2024.2_01_.pdf,referencia_basica,"Dias, Pedro. Desenvolvimento Web Moderno. Editora Horizonte. 2015",,nao_extraido
+pdfs/planos/P05_Plano_de_Curso_FACET-SNP-219_2024.2_01_.pdf,qtd_aulas_cronograma,17,,nao_extraido
+pdfs/planos/P06_Plano_de_Curso_FACET-SNP-229_2025.2_01_.pdf,codigo_disciplina,FACET-SNP-229,,nao_extraido
+pdfs/planos/P06_Plano_de_Curso_FACET-SNP-229_2025.2_01_.pdf,nome_disciplina,PROGRAMAÇÃO ORIENTADA A OBJETOS,,nao_extraido
+pdfs/planos/P06_Plano_de_Curso_FACET-SNP-229_2025.2_01_.pdf,carga_horaria,60,,nao_extraido
+pdfs/planos/P06_Plano_de_Curso_FACET-SNP-229_2025.2_01_.pdf,turma,01,,nao_extraido
+pdfs/planos/P06_Plano_de_Curso_FACET-SNP-229_2025.2_01_.pdf,ano_semestre,2025.3,,nao_extraido
+pdfs/planos/P06_Plano_de_Curso_FACET-SNP-229_2025.2_01_.pdf,horario,2N123,,nao_extraido
+pdfs/planos/P06_Plano_de_Curso_FACET-SNP-229_2025.2_01_.pdf,pre_requisitos,Não possui,,nao_extraido
+pdfs/planos/P06_Plano_de_Curso_FACET-SNP-229_2025.2_01_.pdf,ementa,Classes e objetos; encapsulamento; herança; polimorfismo; interfaces; tratamento de exceções; coleções; padrões de projeto introdutórios.,,nao_extraido
+pdfs/planos/P06_Plano_de_Curso_FACET-SNP-229_2025.2_01_.pdf,matricula_docente,237036909,,nao_extraido
+pdfs/planos/P06_Plano_de_Curso_FACET-SNP-229_2025.2_01_.pdf,docente,JOÃO MOREIRA DE OLIVEIRA,,nao_extraido
+pdfs/planos/P06_Plano_de_Curso_FACET-SNP-229_2025.2_01_.pdf,carga_horaria_docente,60,,nao_extraido
+pdfs/planos/P06_Plano_de_Curso_FACET-SNP-229_2025.2_01_.pdf,metodologia,"A disciplina está organizada em 03 unidades.
+Unidade 01: Paradigma orientado a objetos, Classes e objetos, Encapsulamento;
+Unidade 02: Herança, Polimorfismo, Classes abstratas e interfaces;
+Unidade 03: Coleções, Padrões de projeto: Strategy, Padrões de projeto: Observer.
+As aulas serão teórico-práticas, com exposição dialogada, exercícios e atividades em laboratório. Os estudantes terão 45 horas de atividades síncronas presenciais e 15 horas de atividades assíncronas no ambiente virtual da disciplina.",,nao_extraido
+pdfs/planos/P06_Plano_de_Curso_FACET-SNP-229_2025.2_01_.pdf,procedimentos_avaliacao,"A nota final será a média aritmética simples de três avaliações individuais, uma por unidade, enviadas pelo ambiente virtual. O exame final consistirá em prova teórica individual sobre o conteúdo das três unidades, aplicada ao final do semestre conforme a normativa acadêmica.",,nao_extraido
+pdfs/planos/P06_Plano_de_Curso_FACET-SNP-229_2025.2_01_.pdf,horario_atendimento,,,ausente_ok
+pdfs/planos/P06_Plano_de_Curso_FACET-SNP-229_2025.2_01_.pdf,data_primeira_aula,04/08/2025,,nao_extraido
+pdfs/planos/P06_Plano_de_Curso_FACET-SNP-229_2025.2_01_.pdf,data_primeira_avaliacao,08/09/2025,,nao_extraido
+pdfs/planos/P06_Plano_de_Curso_FACET-SNP-229_2025.2_01_.pdf,referencia_basica,"Pereira, Tiago. Programação Orientada a Objetos. Editora Guaporé. 2014",,nao_extraido
+pdfs/planos/P06_Plano_de_Curso_FACET-SNP-229_2025.2_01_.pdf,qtd_aulas_cronograma,16,,nao_extraido
+pdfs/planos/P07_Plano_de_Curso_FACET-SNP-325_2025.2_02_.pdf,codigo_disciplina,FACET-SNP-325,,nao_extraido
+pdfs/planos/P07_Plano_de_Curso_FACET-SNP-325_2025.2_02_.pdf,nome_disciplina,DESENVOLVIMENTO WEB,,nao_extraido
+pdfs/planos/P07_Plano_de_Curso_FACET-SNP-325_2025.2_02_.pdf,carga_horaria,90,,nao_extraido
+pdfs/planos/P07_Plano_de_Curso_FACET-SNP-325_2025.2_02_.pdf,turma,02,,nao_extraido
+pdfs/planos/P07_Plano_de_Curso_FACET-SNP-325_2025.2_02_.pdf,ano_semestre,2025.2,,nao_extraido
+pdfs/planos/P07_Plano_de_Curso_FACET-SNP-325_2025.2_02_.pdf,horario,4N1234,,nao_extraido
+pdfs/planos/P07_Plano_de_Curso_FACET-SNP-325_2025.2_02_.pdf,pre_requisitos,( FACET-SNP-304 ),,nao_extraido
+pdfs/planos/P07_Plano_de_Curso_FACET-SNP-325_2025.2_02_.pdf,ementa,"Arquitetura cliente-servidor; HTML, CSS e JavaScript; frameworks de front-end; APIs REST; persistência; implantação de aplicações web.",,nao_extraido
+pdfs/planos/P07_Plano_de_Curso_FACET-SNP-325_2025.2_02_.pdf,matricula_docente,122835972,,nao_extraido
+pdfs/planos/P07_Plano_de_Curso_FACET-SNP-325_2025.2_02_.pdf,docente,FELIPE MACHADO COSTA,,nao_extraido
+pdfs/planos/P07_Plano_de_Curso_FACET-SNP-325_2025.2_02_.pdf,carga_horaria_docente,90,,nao_extraido
+pdfs/planos/P07_Plano_de_Curso_FACET-SNP-325_2025.2_02_.pdf,metodologia,"A disciplina está organizada em 03 unidades.
+Unidade 01: HTML semântico, CSS e layout responsivo, JavaScript moderno;
+Unidade 02: Framework de front-end, Componentes e estado, Roteamento no cliente;
+Unidade 03: APIs REST no servidor, Autenticação, Persistência de dados.
+As aulas serão teórico-práticas, com exposição dialogada, exercícios e atividades em laboratório. Os estudantes terão 67 horas de atividades síncronas presenciais e 23 horas de atividades assíncronas no ambiente virtual da disciplina.",,nao_extraido
+pdfs/planos/P07_Plano_de_Curso_FACET-SNP-325_2025.2_02_.pdf,procedimentos_avaliacao,"A nota final será a média aritmética simples de três avaliações individuais, uma por unidade, enviadas pelo ambiente virtual. O exame final consistirá em prova teórica individual sobre o conteúdo das três unidades, aplicada ao final do semestre conforme a normativa acadêmica.",,nao_extraido
+pdfs/planos/P07_Plano_de_Curso_FACET-SNP-325_2025.2_02_.pdf,horario_atendimento,"Quintas-feiras, das 16:00 às 18:00 horas. Agendamento pelo fórum da disciplina ou pelo e-mail felipe.costa@exemplo.edu.br.",,nao_extraido
+pdfs/planos/P07_Plano_de_Curso_FACET-SNP-325_2025.2_02_.pdf,data_primeira_aula,06/08/2025,,nao_extraido
+pdfs/planos/P07_Plano_de_Curso_FACET-SNP-325_2025.2_02_.pdf,data_primeira_avaliacao,31/09/2025,,nao_extraido
+pdfs/planos/P07_Plano_de_Curso_FACET-SNP-325_2025.2_02_.pdf,referencia_basica,"Teixeira, Wesley. Desenvolvimento Web Moderno. Editora Guaporé. 2022",,nao_extraido
+pdfs/planos/P07_Plano_de_Curso_FACET-SNP-325_2025.2_02_.pdf,qtd_aulas_cronograma,17,,nao_extraido
+pdfs/planos/P08_Plano_de_Curso_FACET-SNP-302_2025.1_02_.pdf,codigo_disciplina,FACET-SNP-302,,nao_extraido
+pdfs/planos/P08_Plano_de_Curso_FACET-SNP-302_2025.1_02_.pdf,nome_disciplina,PROGRAMAÇÃO ORIENTADA A OBJETOS,,nao_extraido
+pdfs/planos/P08_Plano_de_Curso_FACET-SNP-302_2025.1_02_.pdf,carga_horaria,60,,nao_extraido
+pdfs/planos/P08_Plano_de_Curso_FACET-SNP-302_2025.1_02_.pdf,turma,02,,nao_extraido
+pdfs/planos/P08_Plano_de_Curso_FACET-SNP-302_2025.1_02_.pdf,ano_semestre,2025.1,,nao_extraido
+pdfs/planos/P08_Plano_de_Curso_FACET-SNP-302_2025.1_02_.pdf,horario,2M123,,nao_extraido
+pdfs/planos/P08_Plano_de_Curso_FACET-SNP-302_2025.1_02_.pdf,pre_requisitos,( FACET-SNP-235 ),,nao_extraido
+pdfs/planos/P08_Plano_de_Curso_FACET-SNP-302_2025.1_02_.pdf,ementa,Classes e objetos; encapsulamento; herança; polimorfismo; interfaces; tratamento de exceções; coleções; padrões de projeto introdutórios.,,nao_extraido
+pdfs/planos/P08_Plano_de_Curso_FACET-SNP-302_2025.1_02_.pdf,matricula_docente,290454723,,nao_extraido
+pdfs/planos/P08_Plano_de_Curso_FACET-SNP-302_2025.1_02_.pdf,docente,OTÁVIO BORGES DOS SANTOS,,nao_extraido
+pdfs/planos/P08_Plano_de_Curso_FACET-SNP-302_2025.1_02_.pdf,carga_horaria_docente,60,,nao_extraido
+pdfs/planos/P08_Plano_de_Curso_FACET-SNP-302_2025.1_02_.pdf,metodologia,"A disciplina está organizada em 03 unidades.
+Unidade 01: Paradigma orientado a objetos, Classes e objetos, Encapsulamento;
+Unidade 02: Herança, Polimorfismo, Classes abstratas e interfaces;
+Unidade 03: Coleções, Padrões de projeto: Strategy, Padrões de projeto: Observer.
+As aulas serão teórico-práticas, com exposição dialogada, exercícios e atividades em laboratório. Os estudantes terão 45 horas de atividades síncronas presenciais e 15 horas de atividades assíncronas no ambiente virtual da disciplina.",,nao_extraido
+pdfs/planos/P08_Plano_de_Curso_FACET-SNP-302_2025.1_02_.pdf,procedimentos_avaliacao,"A nota final será a média aritmética simples de três avaliações individuais, uma por unidade, enviadas pelo ambiente virtual. O exame final consistirá em prova teórica individual sobre o conteúdo das três unidades, aplicada ao final do semestre conforme a normativa acadêmica.",,nao_extraido
+pdfs/planos/P08_Plano_de_Curso_FACET-SNP-302_2025.1_02_.pdf,horario_atendimento,"Sextas-feiras, das 08:00 às 10:00 horas. Agendamento pelo fórum da disciplina ou pelo e-mail otavio.santos@exemplo.edu.br.",,nao_extraido
+pdfs/planos/P08_Plano_de_Curso_FACET-SNP-302_2025.1_02_.pdf,data_primeira_aula,10/03/2025,,nao_extraido
+pdfs/planos/P08_Plano_de_Curso_FACET-SNP-302_2025.1_02_.pdf,data_primeira_avaliacao,14/04/2025,,nao_extraido
+pdfs/planos/P08_Plano_de_Curso_FACET-SNP-302_2025.1_02_.pdf,referencia_basica,,,ausente_ok
+pdfs/planos/P08_Plano_de_Curso_FACET-SNP-302_2025.1_02_.pdf,qtd_aulas_cronograma,18,,nao_extraido
+pdfs/planos/P09_Plano_de_Curso_FACET-SNP-232_2025.1_01_.pdf,codigo_disciplina,FACET-SNP-232,,nao_extraido
+pdfs/planos/P09_Plano_de_Curso_FACET-SNP-232_2025.1_01_.pdf,nome_disciplina,SISTEMAS OPERACIONAIS,,nao_extraido
+pdfs/planos/P09_Plano_de_Curso_FACET-SNP-232_2025.1_01_.pdf,carga_horaria,60,,nao_extraido
+pdfs/planos/P09_Plano_de_Curso_FACET-SNP-232_2025.1_01_.pdf,turma,01,,nao_extraido
+pdfs/planos/P09_Plano_de_Curso_FACET-SNP-232_2025.1_01_.pdf,ano_semestre,2025.1,,nao_extraido
+pdfs/planos/P09_Plano_de_Curso_FACET-SNP-232_2025.1_01_.pdf,horario,5N1234,,nao_extraido
+pdfs/planos/P09_Plano_de_Curso_FACET-SNP-232_2025.1_01_.pdf,pre_requisitos,Não possui,,nao_extraido
+pdfs/planos/P09_Plano_de_Curso_FACET-SNP-232_2025.1_01_.pdf,ementa,Estrutura de sistemas operacionais; processos e threads; escalonamento; sincronização; impasses; gerência de memória; sistemas de arquivos.,,nao_extraido
+pdfs/planos/P09_Plano_de_Curso_FACET-SNP-232_2025.1_01_.pdf,matricula_docente,190704440,,nao_extraido
+pdfs/planos/P09_Plano_de_Curso_FACET-SNP-232_2025.1_01_.pdf,docente,LEONARDO ALMEIDA DA SILVA,,nao_extraido
+pdfs/planos/P09_Plano_de_Curso_FACET-SNP-232_2025.1_01_.pdf,carga_horaria_docente,60,,nao_extraido
+pdfs/planos/P09_Plano_de_Curso_FACET-SNP-232_2025.1_01_.pdf,metodologia,"A disciplina está organizada em 03 unidades.
+Unidade 01: Introdução aos sistemas operacionais, Processos, Threads;
+Unidade 02: Sincronização, Semáforos e monitores, Impasses;
+Unidade 03: Memória virtual, Sistemas de arquivos, Entrada e saída.
+As aulas serão teórico-práticas, com exposição dialogada, exercícios e atividades em laboratório. Os estudantes terão 45 horas de atividades síncronas presenciais e 15 horas de atividades assíncronas no ambiente virtual da disciplina.",,nao_extraido
+pdfs/planos/P09_Plano_de_Curso_FACET-SNP-232_2025.1_01_.pdf,procedimentos_avaliacao,"A nota final será a média aritmética simples de três avaliações individuais, uma por unidade, enviadas pelo ambiente virtual. O exame final consistirá em prova teórica individual sobre o conteúdo das três unidades, aplicada ao final do semestre conforme a normativa acadêmica.",,nao_extraido
+pdfs/planos/P09_Plano_de_Curso_FACET-SNP-232_2025.1_01_.pdf,horario_atendimento,"Terças-feiras, das 08:00 às 10:00 horas. Agendamento pelo fórum da disciplina ou pelo e-mail leonardo.silva@exemplo.edu.br.",,nao_extraido
+pdfs/planos/P09_Plano_de_Curso_FACET-SNP-232_2025.1_01_.pdf,data_primeira_aula,13/03/2025,,nao_extraido
+pdfs/planos/P09_Plano_de_Curso_FACET-SNP-232_2025.1_01_.pdf,data_primeira_avaliacao,17/04/2025,,nao_extraido
+pdfs/planos/P09_Plano_de_Curso_FACET-SNP-232_2025.1_01_.pdf,referencia_basica,"Freitas, Gabriela. Sistemas Operacionais Modernos. Editora Araguaia. 2018",,nao_extraido
+pdfs/planos/P09_Plano_de_Curso_FACET-SNP-232_2025.1_01_.pdf,qtd_aulas_cronograma,16,,nao_extraido
+pdfs/planos/P10_Plano_de_Curso_FACET-SNP-306_2025.2_01_.pdf,codigo_disciplina,FACET-SNP-306,,nao_extraido
+pdfs/planos/P10_Plano_de_Curso_FACET-SNP-306_2025.2_01_.pdf,nome_disciplina,COMPUTAÇÃO GRÁFICA,,nao_extraido
+pdfs/planos/P10_Plano_de_Curso_FACET-SNP-306_2025.2_01_.pdf,carga_horaria,30,,nao_extraido
+pdfs/planos/P10_Plano_de_Curso_FACET-SNP-306_2025.2_01_.pdf,turma,01,,nao_extraido
+pdfs/planos/P10_Plano_de_Curso_FACET-SNP-306_2025.2_01_.pdf,ano_semestre,2025.2,,nao_extraido
+pdfs/planos/P10_Plano_de_Curso_FACET-SNP-306_2025.2_01_.pdf,horario,5M12,,nao_extraido
+pdfs/planos/P10_Plano_de_Curso_FACET-SNP-306_2025.2_01_.pdf,pre_requisitos,Não possui,,nao_extraido
+pdfs/planos/P10_Plano_de_Curso_FACET-SNP-306_2025.2_01_.pdf,ementa,Dispositivos gráficos; primitivas de desenho; transformações geométricas 2D e 3D; projeções; modelos de iluminação; texturas; pipeline gráfico.,,nao_extraido
+pdfs/planos/P10_Plano_de_Curso_FACET-SNP-306_2025.2_01_.pdf,matricula_docente,217779891,,nao_extraido
+pdfs/planos/P10_Plano_de_Curso_FACET-SNP-306_2025.2_01_.pdf,docente,GUSTAVO MENDES PEREIRA,,nao_extraido
+pdfs/planos/P10_Plano_de_Curso_FACET-SNP-306_2025.2_01_.pdf,carga_horaria_docente,30,,nao_extraido
+pdfs/planos/P10_Plano_de_Curso_FACET-SNP-306_2025.2_01_.pdf,metodologia,,,ausente_ok
+pdfs/planos/P10_Plano_de_Curso_FACET-SNP-306_2025.2_01_.pdf,procedimentos_avaliacao,"A nota final será a média aritmética simples de três avaliações individuais, uma por unidade, enviadas pelo ambiente virtual. O exame final consistirá em prova teórica individual sobre o conteúdo das três unidades, aplicada ao final do semestre conforme a normativa acadêmica.",,nao_extraido
+pdfs/planos/P10_Plano_de_Curso_FACET-SNP-306_2025.2_01_.pdf,horario_atendimento,"Sextas-feiras, das 08:00 às 10:00 horas. Agendamento pelo fórum da disciplina ou pelo e-mail gustavo.pereira@exemplo.edu.br.",,nao_extraido
+pdfs/planos/P10_Plano_de_Curso_FACET-SNP-306_2025.2_01_.pdf,data_primeira_aula,07/08/2025,,nao_extraido
+pdfs/planos/P10_Plano_de_Curso_FACET-SNP-306_2025.2_01_.pdf,data_primeira_avaliacao,11/09/2025,,nao_extraido
+pdfs/planos/P10_Plano_de_Curso_FACET-SNP-306_2025.2_01_.pdf,referencia_basica,"Dias, Gustavo. Computação Gráfica. Editora Araguaia. 2017",,nao_extraido
+pdfs/planos/P10_Plano_de_Curso_FACET-SNP-306_2025.2_01_.pdf,qtd_aulas_cronograma,16,,nao_extraido
+pdfs/planos/P11_Plano_de_Curso_FACET-SNP-253_2025.2_02_.pdf,codigo_disciplina,FACET-SNP-253,,nao_extraido
+pdfs/planos/P11_Plano_de_Curso_FACET-SNP-253_2025.2_02_.pdf,nome_disciplina,SISTEMAS OPERACIONAIS,,nao_extraido
+pdfs/planos/P11_Plano_de_Curso_FACET-SNP-253_2025.2_02_.pdf,carga_horaria,60,,nao_extraido
+pdfs/planos/P11_Plano_de_Curso_FACET-SNP-253_2025.2_02_.pdf,turma,02,,nao_extraido
+pdfs/planos/P11_Plano_de_Curso_FACET-SNP-253_2025.2_02_.pdf,ano_semestre,2025.2,,nao_extraido
+pdfs/planos/P11_Plano_de_Curso_FACET-SNP-253_2025.2_02_.pdf,horario,4N1234,,nao_extraido
+pdfs/planos/P11_Plano_de_Curso_FACET-SNP-253_2025.2_02_.pdf,pre_requisitos,Não possui,,nao_extraido
+pdfs/planos/P11_Plano_de_Curso_FACET-SNP-253_2025.2_02_.pdf,ementa,Estrutura de sistemas operacionais; processos e threads; escalonamento; sincronização; impasses; gerência de memória; sistemas de arquivos.,,nao_extraido
+pdfs/planos/P11_Plano_de_Curso_FACET-SNP-253_2025.2_02_.pdf,matricula_docente,107554876,,nao_extraido
+pdfs/planos/P11_Plano_de_Curso_FACET-SNP-253_2025.2_02_.pdf,docente,ARTHUR PEREIRA DA SILVA,,nao_extraido
+pdfs/planos/P11_Plano_de_Curso_FACET-SNP-253_2025.2_02_.pdf,carga_horaria_docente,60,,nao_extraido
+pdfs/planos/P11_Plano_de_Curso_FACET-SNP-253_2025.2_02_.pdf,metodologia,"A disciplina está organizada em 03 unidades.
+Unidade 01: Introdução aos sistemas operacionais, Processos, Threads;
+Unidade 02: Sincronização, Semáforos e monitores, Impasses;
+Unidade 03: Memória virtual, Sistemas de arquivos, Entrada e saída.
+As aulas serão teórico-práticas, com exposição dialogada, exercícios e atividades em laboratório. Os estudantes terão 45 horas de atividades síncronas presenciais e 15 horas de atividades assíncronas no ambiente virtual da disciplina.",,nao_extraido
+pdfs/planos/P11_Plano_de_Curso_FACET-SNP-253_2025.2_02_.pdf,procedimentos_avaliacao,"A nota final será a média aritmética simples de três avaliações individuais, uma por unidade, enviadas pelo ambiente virtual. O exame final consistirá em prova teórica individual sobre o conteúdo das três unidades, aplicada ao final do semestre conforme a normativa acadêmica.",,nao_extraido
+pdfs/planos/P11_Plano_de_Curso_FACET-SNP-253_2025.2_02_.pdf,horario_atendimento,"Quintas-feiras, das 08:00 às 10:00 horas. Agendamento pelo fórum da disciplina ou pelo e-mail arthur.silva@exemplo.edu.br.",,nao_extraido
+pdfs/planos/P11_Plano_de_Curso_FACET-SNP-253_2025.2_02_.pdf,data_primeira_aula,06/08/2025,,nao_extraido
+pdfs/planos/P11_Plano_de_Curso_FACET-SNP-253_2025.2_02_.pdf,data_primeira_avaliacao,10/09/2025,,nao_extraido
+pdfs/planos/P11_Plano_de_Curso_FACET-SNP-253_2025.2_02_.pdf,referencia_basica,"Xavier, Igor. Sistemas Operacionais Modernos. Editora Chapada. 2017",,nao_extraido
+pdfs/planos/P11_Plano_de_Curso_FACET-SNP-253_2025.2_02_.pdf,qtd_aulas_cronograma,17,,nao_extraido
+pdfs/planos/P12_Plano_de_Curso_FACET-SNP-292_2025.1_01_.pdf,codigo_disciplina,FACET-SNP-29X,,nao_extraido
+pdfs/planos/P12_Plano_de_Curso_FACET-SNP-292_2025.1_01_.pdf,nome_disciplina,ENGENHARIA DE SOFTWARE I,,nao_extraido
+pdfs/planos/P12_Plano_de_Curso_FACET-SNP-292_2025.1_01_.pdf,carga_horaria,60,,nao_extraido
+pdfs/planos/P12_Plano_de_Curso_FACET-SNP-292_2025.1_01_.pdf,turma,01,,nao_extraido
+pdfs/planos/P12_Plano_de_Curso_FACET-SNP-292_2025.1_01_.pdf,ano_semestre,2025.1,,nao_extraido
+pdfs/planos/P12_Plano_de_Curso_FACET-SNP-292_2025.1_01_.pdf,horario,3T123,,nao_extraido
+pdfs/planos/P12_Plano_de_Curso_FACET-SNP-292_2025.1_01_.pdf,pre_requisitos,Não possui,,nao_extraido
+pdfs/planos/P12_Plano_de_Curso_FACET-SNP-292_2025.1_01_.pdf,ementa,Processos de software; modelos de ciclo de vida; engenharia de requisitos; modelagem com UML; métodos ágeis; gestão de configuração.,,nao_extraido
+pdfs/planos/P12_Plano_de_Curso_FACET-SNP-292_2025.1_01_.pdf,matricula_docente,3186343,,nao_extraido
+pdfs/planos/P12_Plano_de_Curso_FACET-SNP-292_2025.1_01_.pdf,docente,VINÍCIUS ALMEIDA NUNES,,nao_extraido
+pdfs/planos/P12_Plano_de_Curso_FACET-SNP-292_2025.1_01_.pdf,carga_horaria_docente,60,,nao_extraido
+pdfs/planos/P12_Plano_de_Curso_FACET-SNP-292_2025.1_01_.pdf,metodologia,"A disciplina está organizada em 03 unidades.
+Unidade 01: Introdução à engenharia de software, Modelos de processo, Métodos ágeis: Scrum;
+Unidade 02: Engenharia de requisitos, Casos de uso, Diagramas de classe;
+Unidade 03: Arquitetura de software, Controle de versão, Integração contínua.
+As aulas serão teórico-práticas, com exposição dialogada, exercícios e atividades em laboratório. Os estudantes terão 45 horas de atividades síncronas presenciais e 15 horas de atividades assíncronas no ambiente virtual da disciplina.",,nao_extraido
+pdfs/planos/P12_Plano_de_Curso_FACET-SNP-292_2025.1_01_.pdf,procedimentos_avaliacao,"A nota final será a média aritmética simples de três avaliações individuais, uma por unidade, enviadas pelo ambiente virtual. O exame final consistirá em prova teórica individual sobre o conteúdo das três unidades, aplicada ao final do semestre conforme a normativa acadêmica.",,nao_extraido
+pdfs/planos/P12_Plano_de_Curso_FACET-SNP-292_2025.1_01_.pdf,horario_atendimento,"Sextas-feiras, das 08:00 às 10:00 horas. Agendamento pelo fórum da disciplina ou pelo e-mail vinicius.nunes@exemplo.edu.br.",,nao_extraido
+pdfs/planos/P12_Plano_de_Curso_FACET-SNP-292_2025.1_01_.pdf,data_primeira_aula,11/03/2025,,nao_extraido
+pdfs/planos/P12_Plano_de_Curso_FACET-SNP-292_2025.1_01_.pdf,data_primeira_avaliacao,15/04/2025,,nao_extraido
+pdfs/planos/P12_Plano_de_Curso_FACET-SNP-292_2025.1_01_.pdf,referencia_basica,"Campos, Valentina. Engenharia de Software Moderna. Editora Guaporé. 2020",,nao_extraido
+pdfs/planos/P12_Plano_de_Curso_FACET-SNP-292_2025.1_01_.pdf,qtd_aulas_cronograma,16,,nao_extraido
+pdfs/planos/P13_Plano_de_Curso_FACET-SNP-331_2024.2_01_.pdf,codigo_disciplina,FACET-SNP-331,,nao_extraido
+pdfs/planos/P13_Plano_de_Curso_FACET-SNP-331_2024.2_01_.pdf,nome_disciplina,DESENVOLVIMENTO WEB,,nao_extraido
+pdfs/planos/P13_Plano_de_Curso_FACET-SNP-331_2024.2_01_.pdf,carga_horaria,90,,nao_extraido
+pdfs/planos/P13_Plano_de_Curso_FACET-SNP-331_2024.2_01_.pdf,turma,01,,nao_extraido
+pdfs/planos/P13_Plano_de_Curso_FACET-SNP-331_2024.2_01_.pdf,ano_semestre,2024.2,,nao_extraido
+pdfs/planos/P13_Plano_de_Curso_FACET-SNP-331_2024.2_01_.pdf,horario,5N1234,,nao_extraido
+pdfs/planos/P13_Plano_de_Curso_FACET-SNP-331_2024.2_01_.pdf,pre_requisitos,( FACET-SNP-320 ),,nao_extraido
+pdfs/planos/P13_Plano_de_Curso_FACET-SNP-331_2024.2_01_.pdf,ementa,,,ausente_ok
+pdfs/planos/P13_Plano_de_Curso_FACET-SNP-331_2024.2_01_.pdf,matricula_docente,237531582,,nao_extraido
+pdfs/planos/P13_Plano_de_Curso_FACET-SNP-331_2024.2_01_.pdf,docente,PEDRO SOUZA DE OLIVEIRA,,nao_extraido
+pdfs/planos/P13_Plano_de_Curso_FACET-SNP-331_2024.2_01_.pdf,carga_horaria_docente,90,,nao_extraido
+pdfs/planos/P13_Plano_de_Curso_FACET-SNP-331_2024.2_01_.pdf,metodologia,"A disciplina está organizada em 03 unidades.
+Unidade 01: HTML semântico, CSS e layout responsivo, JavaScript moderno;
+Unidade 02: Framework de front-end, Componentes e estado, Roteamento no cliente;
+Unidade 03: APIs REST no servidor, Autenticação, Persistência de dados.
+As aulas serão teórico-práticas, com exposição dialogada, exercícios e atividades em laboratório. Os estudantes terão 67 horas de atividades síncronas presenciais e 23 horas de atividades assíncronas no ambiente virtual da disciplina.",,nao_extraido
+pdfs/planos/P13_Plano_de_Curso_FACET-SNP-331_2024.2_01_.pdf,procedimentos_avaliacao,"A nota final será a média aritmética simples de três avaliações individuais, uma por unidade, enviadas pelo ambiente virtual. O exame final consistirá em prova teórica individual sobre o conteúdo das três unidades, aplicada ao final do semestre conforme a normativa acadêmica.",,nao_extraido
+pdfs/planos/P13_Plano_de_Curso_FACET-SNP-331_2024.2_01_.pdf,horario_atendimento,"Terças-feiras, das 16:00 às 18:00 horas. Agendamento pelo fórum da disciplina ou pelo e-mail pedro.oliveira@exemplo.edu.br.",,nao_extraido
+pdfs/planos/P13_Plano_de_Curso_FACET-SNP-331_2024.2_01_.pdf,data_primeira_aula,08/08/2024,,nao_extraido
+pdfs/planos/P13_Plano_de_Curso_FACET-SNP-331_2024.2_01_.pdf,data_primeira_avaliacao,19/09/2024,,nao_extraido
+pdfs/planos/P13_Plano_de_Curso_FACET-SNP-331_2024.2_01_.pdf,referencia_basica,"Pinto, Heitor. Desenvolvimento Web Moderno. Editora Guaporé. 2015",,nao_extraido
+pdfs/planos/P13_Plano_de_Curso_FACET-SNP-331_2024.2_01_.pdf,qtd_aulas_cronograma,18,,nao_extraido
+pdfs/planos/P14_Plano_de_Curso_FACET-SNP-224_2025.2_01_.pdf,codigo_disciplina,FACET-SNP-224,,nao_extraido
+pdfs/planos/P14_Plano_de_Curso_FACET-SNP-224_2025.2_01_.pdf,nome_disciplina,DESENVOLVIMENTO WEB,,nao_extraido
+pdfs/planos/P14_Plano_de_Curso_FACET-SNP-224_2025.2_01_.pdf,carga_horaria,30,,nao_extraido
+pdfs/planos/P14_Plano_de_Curso_FACET-SNP-224_2025.2_01_.pdf,turma,01,,nao_extraido
+pdfs/planos/P14_Plano_de_Curso_FACET-SNP-224_2025.2_01_.pdf,ano_semestre,2025.2,,nao_extraido
+pdfs/planos/P14_Plano_de_Curso_FACET-SNP-224_2025.2_01_.pdf,horario,4N12,,nao_extraido
+pdfs/planos/P14_Plano_de_Curso_FACET-SNP-224_2025.2_01_.pdf,pre_requisitos,( FACET-SNP-269 OU FACET-SNP-332 ),,nao_extraido
+pdfs/planos/P14_Plano_de_Curso_FACET-SNP-224_2025.2_01_.pdf,ementa,"Arquitetura cliente-servidor; HTML, CSS e JavaScript; frameworks de front-end; APIs REST; persistência; implantação de aplicações web.",,nao_extraido
+pdfs/planos/P14_Plano_de_Curso_FACET-SNP-224_2025.2_01_.pdf,matricula_docente,395208692,,nao_extraido
+pdfs/planos/P14_Plano_de_Curso_FACET-SNP-224_2025.2_01_.pdf,docente,TALITA MOREIRA DE SOUZA,,nao_extraido
+pdfs/planos/P14_Plano_de_Curso_FACET-SNP-224_2025.2_01_.pdf,carga_horaria_docente,30,,nao_extraido
+pdfs/planos/P14_Plano_de_Curso_FACET-SNP-224_2025.2_01_.pdf,metodologia,"A disciplina está organizada em 03 unidades.
+Unidade 01: HTML semântico, CSS e layout responsivo, JavaScript moderno;
+Unidade 02: Framework de front-end, Componentes e estado, Roteamento no cliente;
+Unidade 03: APIs REST no servidor, Autenticação, Persistência de dados.
+As aulas serão teórico-práticas, com exposição dialogada, exercícios e atividades em laboratório. Os estudantes terão 22 horas de atividades síncronas presenciais e 8 horas de atividades assíncronas no ambiente virtual da disciplina.",,nao_extraido
+pdfs/planos/P14_Plano_de_Curso_FACET-SNP-224_2025.2_01_.pdf,procedimentos_avaliacao,"A nota final será a média aritmética simples de três avaliações individuais, uma por unidade, enviadas pelo ambiente virtual. O exame final consistirá em prova teórica individual sobre o conteúdo das três unidades, aplicada ao final do semestre conforme a normativa acadêmica.",,nao_extraido
+pdfs/planos/P14_Plano_de_Curso_FACET-SNP-224_2025.2_01_.pdf,horario_atendimento,"Quintas-feiras, das 16:00 às 18:00 horas. Agendamento pelo fórum da disciplina ou pelo e-mail talita.souza@exemplo.edu.br.",,nao_extraido
+pdfs/planos/P14_Plano_de_Curso_FACET-SNP-224_2025.2_01_.pdf,data_primeira_aula,06/08/2025,,nao_extraido
+pdfs/planos/P14_Plano_de_Curso_FACET-SNP-224_2025.2_01_.pdf,data_primeira_avaliacao,10/09/2025,,nao_extraido
+pdfs/planos/P14_Plano_de_Curso_FACET-SNP-224_2025.2_01_.pdf,referencia_basica,"Duarte, Camila. Desenvolvimento Web Moderno. Editora Chapada. 2018",,nao_extraido
+pdfs/planos/P14_Plano_de_Curso_FACET-SNP-224_2025.2_01_.pdf,qtd_aulas_cronograma,16,,nao_extraido
+pdfs/planos/P15_Plano_de_Curso_FACET-SNP-223_2024.1_01_.pdf,codigo_disciplina,FACET-SNP-223,,nao_extraido
+pdfs/planos/P15_Plano_de_Curso_FACET-SNP-223_2024.1_01_.pdf,nome_disciplina,SEGURANÇA DA INFORMAÇÃO,,nao_extraido
+pdfs/planos/P15_Plano_de_Curso_FACET-SNP-223_2024.1_01_.pdf,carga_horaria,60,,nao_extraido
+pdfs/planos/P15_Plano_de_Curso_FACET-SNP-223_2024.1_01_.pdf,turma,01,,nao_extraido
+pdfs/planos/P15_Plano_de_Curso_FACET-SNP-223_2024.1_01_.pdf,ano_semestre,2024.1,,nao_extraido
+pdfs/planos/P15_Plano_de_Curso_FACET-SNP-223_2024.1_01_.pdf,horario,5M1234,,nao_extraido
+pdfs/planos/P15_Plano_de_Curso_FACET-SNP-223_2024.1_01_.pdf,pre_requisitos,Não possui,,nao_extraido
+pdfs/planos/P15_Plano_de_Curso_FACET-SNP-223_2024.1_01_.pdf,ementa,Princípios de segurança; criptografia simétrica e assimétrica; assinaturas digitais; autenticação; vulnerabilidades em aplicações; políticas de segurança e LGPD.,,nao_extraido
+pdfs/planos/P15_Plano_de_Curso_FACET-SNP-223_2024.1_01_.pdf,matricula_docente,316854801,,nao_extraido
+pdfs/planos/P15_Plano_de_Curso_FACET-SNP-223_2024.1_01_.pdf,docente,JOÃO OLIVEIRA TEIXEIRA,,nao_extraido
+pdfs/planos/P15_Plano_de_Curso_FACET-SNP-223_2024.1_01_.pdf,carga_horaria_docente,60,,nao_extraido
+pdfs/planos/P15_Plano_de_Curso_FACET-SNP-223_2024.1_01_.pdf,metodologia,"A disciplina está organizada em 03 unidades.
+Unidade 01: Princípios de segurança, Criptografia clássica, Criptografia simétrica;
+Unidade 02: Criptografia assimétrica, Assinaturas digitais, Certificados e ICP;
+Unidade 03: Vulnerabilidades web, Testes de intrusão, Políticas de segurança.
+As aulas serão teórico-práticas, com exposição dialogada, exercícios e atividades em laboratório. Os estudantes terão 45 horas de atividades síncronas presenciais e 15 horas de atividades assíncronas no ambiente virtual da disciplina.",,nao_extraido
+pdfs/planos/P15_Plano_de_Curso_FACET-SNP-223_2024.1_01_.pdf,procedimentos_avaliacao,"A nota final será a média aritmética simples de três avaliações individuais, uma por unidade, enviadas pelo ambiente virtual. O exame final consistirá em prova teórica individual sobre o conteúdo das três unidades, aplicada ao final do semestre conforme a normativa acadêmica.",,nao_extraido
+pdfs/planos/P15_Plano_de_Curso_FACET-SNP-223_2024.1_01_.pdf,horario_atendimento,,,ausente_ok
+pdfs/planos/P15_Plano_de_Curso_FACET-SNP-223_2024.1_01_.pdf,data_primeira_aula,07/03/2024,,nao_extraido
+pdfs/planos/P15_Plano_de_Curso_FACET-SNP-223_2024.1_01_.pdf,data_primeira_avaliacao,11/04/2024,,nao_extraido
+pdfs/planos/P15_Plano_de_Curso_FACET-SNP-223_2024.1_01_.pdf,referencia_basica,"Freitas, Helena. Segurança da Informação. Editora Chapada. 2022",,nao_extraido
+pdfs/planos/P15_Plano_de_Curso_FACET-SNP-223_2024.1_01_.pdf,qtd_aulas_cronograma,16,,nao_extraido
+pdfs/planos/P16_Plano_de_Curso_FACET-SNP-249_2024.1_01_.pdf,codigo_disciplina,FACET-SNP-249,,nao_extraido
+pdfs/planos/P16_Plano_de_Curso_FACET-SNP-249_2024.1_01_.pdf,nome_disciplina,COMPUTAÇÃO GRÁFICA,,nao_extraido
+pdfs/planos/P16_Plano_de_Curso_FACET-SNP-249_2024.1_01_.pdf,carga_horaria,60,,nao_extraido
+pdfs/planos/P16_Plano_de_Curso_FACET-SNP-249_2024.1_01_.pdf,turma,01,,nao_extraido
+pdfs/planos/P16_Plano_de_Curso_FACET-SNP-249_2024.1_01_.pdf,ano_semestre,2024.1,,nao_extraido
+pdfs/planos/P16_Plano_de_Curso_FACET-SNP-249_2024.1_01_.pdf,horario,3T123,,nao_extraido
+pdfs/planos/P16_Plano_de_Curso_FACET-SNP-249_2024.1_01_.pdf,pre_requisitos,,,ausente_ok
+pdfs/planos/P16_Plano_de_Curso_FACET-SNP-249_2024.1_01_.pdf,ementa,Dispositivos gráficos; primitivas de desenho; transformações geométricas 2D e 3D; projeções; modelos de iluminação; texturas; pipeline gráfico.,,nao_extraido
+pdfs/planos/P16_Plano_de_Curso_FACET-SNP-249_2024.1_01_.pdf,matricula_docente,149280280,,nao_extraido
+pdfs/planos/P16_Plano_de_Curso_FACET-SNP-249_2024.1_01_.pdf,docente,NICOLAS PINTO DE OLIVEIRA,,nao_extraido
+pdfs/planos/P16_Plano_de_Curso_FACET-SNP-249_2024.1_01_.pdf,carga_horaria_docente,60,,nao_extraido
+pdfs/planos/P16_Plano_de_Curso_FACET-SNP-249_2024.1_01_.pdf,metodologia,"A disciplina está organizada em 03 unidades.
+Unidade 01: Introdução à computação gráfica, Primitivas de desenho, Rasterização;
+Unidade 02: Transformações 3D, Projeções, Câmera virtual;
+Unidade 03: Iluminação, Texturas, Pipeline gráfico.
+As aulas serão teórico-práticas, com exposição dialogada, exercícios e atividades em laboratório. Os estudantes terão 45 horas de atividades síncronas presenciais e 15 horas de atividades assíncronas no ambiente virtual da disciplina.",,nao_extraido
+pdfs/planos/P16_Plano_de_Curso_FACET-SNP-249_2024.1_01_.pdf,procedimentos_avaliacao,"A nota final será a média aritmética simples de três avaliações individuais, uma por unidade, enviadas pelo ambiente virtual. O exame final consistirá em prova teórica individual sobre o conteúdo das três unidades, aplicada ao final do semestre conforme a normativa acadêmica.",,nao_extraido
+pdfs/planos/P16_Plano_de_Curso_FACET-SNP-249_2024.1_01_.pdf,horario_atendimento,"Terças-feiras, das 14:00 às 16:00 horas. Agendamento pelo fórum da disciplina ou pelo e-mail nicolas.oliveira@exemplo.edu.br.",,nao_extraido
+pdfs/planos/P16_Plano_de_Curso_FACET-SNP-249_2024.1_01_.pdf,data_primeira_aula,05/03/2024,,nao_extraido
+pdfs/planos/P16_Plano_de_Curso_FACET-SNP-249_2024.1_01_.pdf,data_primeira_avaliacao,16/04/2024,,nao_extraido
+pdfs/planos/P16_Plano_de_Curso_FACET-SNP-249_2024.1_01_.pdf,referencia_basica,"Fonseca, Gustavo. Computação Gráfica. Editora Pantanal Acadêmica. 2020",,nao_extraido
+pdfs/planos/P16_Plano_de_Curso_FACET-SNP-249_2024.1_01_.pdf,qtd_aulas_cronograma,18,,nao_extraido
+pdfs/planos/P17_Plano_de_Curso_FACET-SNP-246_2024.1_01_.pdf,codigo_disciplina,FACET-SNP-246,,nao_extraido
+pdfs/planos/P17_Plano_de_Curso_FACET-SNP-246_2024.1_01_.pdf,nome_disciplina,REDES DE COMPUTADORES,,nao_extraido
+pdfs/planos/P17_Plano_de_Curso_FACET-SNP-246_2024.1_01_.pdf,carga_horaria,60,,nao_extraido
+pdfs/planos/P17_Plano_de_Curso_FACET-SNP-246_2024.1_01_.pdf,turma,01,,nao_extraido
+pdfs/planos/P17_Plano_de_Curso_FACET-SNP-246_2024.1_01_.pdf,ano_semestre,2024.1,,nao_extraido
+pdfs/planos/P17_Plano_de_Curso_FACET-SNP-246_2024.1_01_.pdf,horario,2N123,,nao_extraido
+pdfs/planos/P17_Plano_de_Curso_FACET-SNP-246_2024.1_01_.pdf,pre_requisitos,Não possui,,nao_extraido
+pdfs/planos/P17_Plano_de_Curso_FACET-SNP-246_2024.1_01_.pdf,ementa,Arquiteturas de redes; modelo OSI e TCP/IP; camada de aplicação; camada de transporte; camada de rede e roteamento; redes locais e enlace.,,nao_extraido
+pdfs/planos/P17_Plano_de_Curso_FACET-SNP-246_2024.1_01_.pdf,matricula_docente,371512,,nao_extraido
+pdfs/planos/P17_Plano_de_Curso_FACET-SNP-246_2024.1_01_.pdf,docente,HELENA PEREIRA DE OLIVEIRA,,nao_extraido
+pdfs/planos/P17_Plano_de_Curso_FACET-SNP-246_2024.1_01_.pdf,carga_horaria_docente,60,,nao_extraido
+pdfs/planos/P17_Plano_de_Curso_FACET-SNP-246_2024.1_01_.pdf,metodologia,"A disciplina está organizada em 03 unidades.
+Unidade 01: Introdução às redes, Modelos OSI e TCP/IP, Camada de aplicação: HTTP e DNS;
+Unidade 02: Camada de transporte: UDP, TCP e controle de congestionamento, Camada de rede: IPv4;
+Unidade 03: Roteamento, IPv6, Camada de enlace e Ethernet.
+As aulas serão teórico-práticas, com exposição dialogada, exercícios e atividades em laboratório. Os estudantes terão 45 horas de atividades síncronas presenciais e 15 horas de atividades assíncronas no ambiente virtual da disciplina.",,nao_extraido
+pdfs/planos/P17_Plano_de_Curso_FACET-SNP-246_2024.1_01_.pdf,procedimentos_avaliacao,"A nota final será a média aritmética simples de três avaliações individuais, uma por unidade, enviadas pelo ambiente virtual. O exame final consistirá em prova teórica individual sobre o conteúdo das três unidades, aplicada ao final do semestre conforme a normativa acadêmica.",,nao_extraido
+pdfs/planos/P17_Plano_de_Curso_FACET-SNP-246_2024.1_01_.pdf,horario_atendimento,"Sextas-feiras, das 08:00 às 10:00 horas. Agendamento pelo fórum da disciplina ou pelo e-mail helena.oliveira@exemplo.edu.br.",,nao_extraido
+pdfs/planos/P17_Plano_de_Curso_FACET-SNP-246_2024.1_01_.pdf,data_primeira_aula,04/03/2024,,nao_extraido
+pdfs/planos/P17_Plano_de_Curso_FACET-SNP-246_2024.1_01_.pdf,data_primeira_avaliacao,08/04/2024,,nao_extraido
+pdfs/planos/P17_Plano_de_Curso_FACET-SNP-246_2024.1_01_.pdf,referencia_basica,"Vieira, Natália. Redes de Computadores. Editora Guaporé. 2022",,nao_extraido
+pdfs/planos/P17_Plano_de_Curso_FACET-SNP-246_2024.1_01_.pdf,qtd_aulas_cronograma,18,,nao_extraido
+pdfs/planos/P18_Plano_de_Curso_FACET-SNP-233_2024.2_02_.pdf,codigo_disciplina,FACET-SNP-233,,nao_extraido
+pdfs/planos/P18_Plano_de_Curso_FACET-SNP-233_2024.2_02_.pdf,nome_disciplina,SISTEMAS OPERACIONAIS,,nao_extraido
+pdfs/planos/P18_Plano_de_Curso_FACET-SNP-233_2024.2_02_.pdf,carga_horaria,60,,nao_extraido
+pdfs/planos/P18_Plano_de_Curso_FACET-SNP-233_2024.2_02_.pdf,turma,02,,nao_extraido
+pdfs/planos/P18_Plano_de_Curso_FACET-SNP-233_2024.2_02_.pdf,ano_semestre,2024.2,,nao_extraido
+pdfs/planos/P18_Plano_de_Curso_FACET-SNP-233_2024.2_02_.pdf,horario,2T1234,,nao_extraido
+pdfs/planos/P18_Plano_de_Curso_FACET-SNP-233_2024.2_02_.pdf,pre_requisitos,Não possui,,nao_extraido
+pdfs/planos/P18_Plano_de_Curso_FACET-SNP-233_2024.2_02_.pdf,ementa,Estrutura de sistemas operacionais; processos e threads; escalonamento; sincronização; impasses; gerência de memória; sistemas de arquivos.,,nao_extraido
+pdfs/planos/P18_Plano_de_Curso_FACET-SNP-233_2024.2_02_.pdf,matricula_docente,376214772,,nao_extraido
+pdfs/planos/P18_Plano_de_Curso_FACET-SNP-233_2024.2_02_.pdf,docente,LEONARDO XAVIER DOS SANTOS,,nao_extraido
+pdfs/planos/P18_Plano_de_Curso_FACET-SNP-233_2024.2_02_.pdf,carga_horaria_docente,60,,nao_extraido
+pdfs/planos/P18_Plano_de_Curso_FACET-SNP-233_2024.2_02_.pdf,metodologia,"A disciplina está organizada em 03 unidades.
+Unidade 01: Introdução aos sistemas operacionais, Processos, Threads;
+Unidade 02: Sincronização, Semáforos e monitores, Impasses;
+Unidade 03: Memória virtual, Sistemas de arquivos, Entrada e saída.
+As aulas serão teórico-práticas, com exposição dialogada, exercícios e atividades em laboratório. Os estudantes terão 45 horas de atividades síncronas presenciais e 15 horas de atividades assíncronas no ambiente virtual da disciplina.",,nao_extraido
+pdfs/planos/P18_Plano_de_Curso_FACET-SNP-233_2024.2_02_.pdf,procedimentos_avaliacao,"A nota final será a média aritmética simples de três avaliações individuais, uma por unidade, enviadas pelo ambiente virtual. O exame final consistirá em prova teórica individual sobre o conteúdo das três unidades, aplicada ao final do semestre conforme a normativa acadêmica.",,nao_extraido
+pdfs/planos/P18_Plano_de_Curso_FACET-SNP-233_2024.2_02_.pdf,horario_atendimento,"Quartas-feiras, das 14:00 às 16:00 horas. Agendamento pelo fórum da disciplina ou pelo e-mail leonardo.santos@exemplo.edu.br.",,nao_extraido
+pdfs/planos/P18_Plano_de_Curso_FACET-SNP-233_2024.2_02_.pdf,data_primeira_aula,05/08/2024,,nao_extraido
+pdfs/planos/P18_Plano_de_Curso_FACET-SNP-233_2024.2_02_.pdf,data_primeira_avaliacao,,,ausente_ok
+pdfs/planos/P18_Plano_de_Curso_FACET-SNP-233_2024.2_02_.pdf,referencia_basica,"Moreira, Talita. Sistemas Operacionais Modernos. Editora Guaporé. 2018",,nao_extraido
+pdfs/planos/P18_Plano_de_Curso_FACET-SNP-233_2024.2_02_.pdf,qtd_aulas_cronograma,18,,nao_extraido
+pdfs/planos/P19_Plano_de_Curso_FACET-SNP-332_2024.1_01_.pdf,codigo_disciplina,FACET-SNP-332,,nao_extraido
+pdfs/planos/P19_Plano_de_Curso_FACET-SNP-332_2024.1_01_.pdf,nome_disciplina,COMPILADORES,,nao_extraido
+pdfs/planos/P19_Plano_de_Curso_FACET-SNP-332_2024.1_01_.pdf,carga_horaria,60,,nao_extraido
+pdfs/planos/P19_Plano_de_Curso_FACET-SNP-332_2024.1_01_.pdf,turma,01,,nao_extraido
+pdfs/planos/P19_Plano_de_Curso_FACET-SNP-332_2024.1_01_.pdf,ano_semestre,2024.1,,nao_extraido
+pdfs/planos/P19_Plano_de_Curso_FACET-SNP-332_2024.1_01_.pdf,horario,9N123,,nao_extraido
+pdfs/planos/P19_Plano_de_Curso_FACET-SNP-332_2024.1_01_.pdf,pre_requisitos,Não possui,,nao_extraido
+pdfs/planos/P19_Plano_de_Curso_FACET-SNP-332_2024.1_01_.pdf,ementa,Estrutura de um compilador; análise léxica; análise sintática descendente e ascendente; análise semântica; geração de código intermediário; otimização.,,nao_extraido
+pdfs/planos/P19_Plano_de_Curso_FACET-SNP-332_2024.1_01_.pdf,matricula_docente,294079433,,nao_extraido
+pdfs/planos/P19_Plano_de_Curso_FACET-SNP-332_2024.1_01_.pdf,docente,VALENTINA DIAS ALMEIDA,,nao_extraido
+pdfs/planos/P19_Plano_de_Curso_FACET-SNP-332_2024.1_01_.pdf,carga_horaria_docente,60,,nao_extraido
+pdfs/planos/P19_Plano_de_Curso_FACET-SNP-332_2024.1_01_.pdf,metodologia,"A disciplina está organizada em 03 unidades.
+Unidade 01: Estrutura de um compilador, Análise léxica, Expressões regulares e autômatos;
+Unidade 02: Gramáticas, Análise sintática descendente, Análise sintática ascendente;
+Unidade 03: Análise semântica, Tabela de símbolos, Código intermediário.
+As aulas serão teórico-práticas, com exposição dialogada, exercícios e atividades em laboratório. Os estudantes terão 45 horas de atividades síncronas presenciais e 15 horas de atividades assíncronas no ambiente virtual da disciplina.",,nao_extraido
+pdfs/planos/P19_Plano_de_Curso_FACET-SNP-332_2024.1_01_.pdf,procedimentos_avaliacao,"A nota final será a média aritmética simples de três avaliações individuais, uma por unidade, enviadas pelo ambiente virtual. O exame final consistirá em prova teórica individual sobre o conteúdo das três unidades, aplicada ao final do semestre conforme a normativa acadêmica.",,nao_extraido
+pdfs/planos/P19_Plano_de_Curso_FACET-SNP-332_2024.1_01_.pdf,horario_atendimento,"Quintas-feiras, das 14:00 às 16:00 horas. Agendamento pelo fórum da disciplina ou pelo e-mail valentina.almeida@exemplo.edu.br.",,nao_extraido
+pdfs/planos/P19_Plano_de_Curso_FACET-SNP-332_2024.1_01_.pdf,data_primeira_aula,05/03/2024,,nao_extraido
+pdfs/planos/P19_Plano_de_Curso_FACET-SNP-332_2024.1_01_.pdf,data_primeira_avaliacao,02/04/2024,,nao_extraido
+pdfs/planos/P19_Plano_de_Curso_FACET-SNP-332_2024.1_01_.pdf,referencia_basica,"Rocha, Ana. Compiladores: Princípios e Práticas. Editora Chapada. 2022",,nao_extraido
+pdfs/planos/P19_Plano_de_Curso_FACET-SNP-332_2024.1_01_.pdf,qtd_aulas_cronograma,16,,nao_extraido
+pdfs/planos/P20_Plano_de_Curso_FACET-SNP-206_2024.2_01_.pdf,codigo_disciplina,FACET-SNP-206,,nao_extraido
+pdfs/planos/P20_Plano_de_Curso_FACET-SNP-206_2024.2_01_.pdf,nome_disciplina,SISTEMAS OPERACIONAIS,,nao_extraido
+pdfs/planos/P20_Plano_de_Curso_FACET-SNP-206_2024.2_01_.pdf,carga_horaria,60,,nao_extraido
+pdfs/planos/P20_Plano_de_Curso_FACET-SNP-206_2024.2_01_.pdf,turma,01,,nao_extraido
+pdfs/planos/P20_Plano_de_Curso_FACET-SNP-206_2024.2_01_.pdf,ano_semestre,2024.3,,nao_extraido
+pdfs/planos/P20_Plano_de_Curso_FACET-SNP-206_2024.2_01_.pdf,horario,4T1234,,nao_extraido
+pdfs/planos/P20_Plano_de_Curso_FACET-SNP-206_2024.2_01_.pdf,pre_requisitos,( FACET-SNP-282 ),,nao_extraido
+pdfs/planos/P20_Plano_de_Curso_FACET-SNP-206_2024.2_01_.pdf,ementa,Estrutura de sistemas operacionais; processos e threads; escalonamento; sincronização; impasses; gerência de memória; sistemas de arquivos.,,nao_extraido
+pdfs/planos/P20_Plano_de_Curso_FACET-SNP-206_2024.2_01_.pdf,matricula_docente,316227925,,nao_extraido
+pdfs/planos/P20_Plano_de_Curso_FACET-SNP-206_2024.2_01_.pdf,docente,GABRIELA LIMA MARTINS,,nao_extraido
+pdfs/planos/P20_Plano_de_Curso_FACET-SNP-206_2024.2_01_.pdf,carga_horaria_docente,60,,nao_extraido
+pdfs/planos/P20_Plano_de_Curso_FACET-SNP-206_2024.2_01_.pdf,metodologia,"A disciplina está organizada em 03 unidades.
+Unidade 01: Introdução aos sistemas operacionais, Processos, Threads;
+Unidade 02: Sincronização, Semáforos e monitores, Impasses;
+Unidade 03: Memória virtual, Sistemas de arquivos, Entrada e saída.
+As aulas serão teórico-práticas, com exposição dialogada, exercícios e atividades em laboratório. Os estudantes terão 45 horas de atividades síncronas presenciais e 15 horas de atividades assíncronas no ambiente virtual da disciplina.",,nao_extraido
+pdfs/planos/P20_Plano_de_Curso_FACET-SNP-206_2024.2_01_.pdf,procedimentos_avaliacao,"A nota final será a média aritmética simples de três avaliações individuais, uma por unidade, enviadas pelo ambiente virtual. O exame final consistirá em prova teórica individual sobre o conteúdo das três unidades, aplicada ao final do semestre conforme a normativa acadêmica.",,nao_extraido
+pdfs/planos/P20_Plano_de_Curso_FACET-SNP-206_2024.2_01_.pdf,horario_atendimento,"Quartas-feiras, das 16:00 às 18:00 horas. Agendamento pelo fórum da disciplina ou pelo e-mail gabriela.martins@exemplo.edu.br.",,nao_extraido
+pdfs/planos/P20_Plano_de_Curso_FACET-SNP-206_2024.2_01_.pdf,data_primeira_aula,07/08/2024,,nao_extraido
+pdfs/planos/P20_Plano_de_Curso_FACET-SNP-206_2024.2_01_.pdf,data_primeira_avaliacao,04/09/2024,,nao_extraido
+pdfs/planos/P20_Plano_de_Curso_FACET-SNP-206_2024.2_01_.pdf,referencia_basica,"Tavares, Wesley. Sistemas Operacionais Modernos. Editora Chapada. 2021",,nao_extraido
+pdfs/planos/P20_Plano_de_Curso_FACET-SNP-206_2024.2_01_.pdf,qtd_aulas_cronograma,16,,nao_extraido
+pdfs/planos/P21_Plano_de_Curso_FACET-SNP-258_2024.1_02_.pdf,codigo_disciplina,FACET-SNP-258,,nao_extraido
+pdfs/planos/P21_Plano_de_Curso_FACET-SNP-258_2024.1_02_.pdf,nome_disciplina,REDES DE COMPUTADORES,,nao_extraido
+pdfs/planos/P21_Plano_de_Curso_FACET-SNP-258_2024.1_02_.pdf,carga_horaria,90,,nao_extraido
+pdfs/planos/P21_Plano_de_Curso_FACET-SNP-258_2024.1_02_.pdf,turma,02,,nao_extraido
+pdfs/planos/P21_Plano_de_Curso_FACET-SNP-258_2024.1_02_.pdf,ano_semestre,2024.1,,nao_extraido
+pdfs/planos/P21_Plano_de_Curso_FACET-SNP-258_2024.1_02_.pdf,horario,4N1234,,nao_extraido
+pdfs/planos/P21_Plano_de_Curso_FACET-SNP-258_2024.1_02_.pdf,pre_requisitos,( FACET-SNP-225 ),,nao_extraido
+pdfs/planos/P21_Plano_de_Curso_FACET-SNP-258_2024.1_02_.pdf,ementa,Arquiteturas de redes; modelo OSI e TCP/IP; camada de aplicação; camada de transporte; camada de rede e roteamento; redes locais e enlace.,,nao_extraido
+pdfs/planos/P21_Plano_de_Curso_FACET-SNP-258_2024.1_02_.pdf,matricula_docente,176643804,,nao_extraido
+pdfs/planos/P21_Plano_de_Curso_FACET-SNP-258_2024.1_02_.pdf,docente,ARTHUR DIAS DE SOUZA,,nao_extraido
+pdfs/planos/P21_Plano_de_Curso_FACET-SNP-258_2024.1_02_.pdf,carga_horaria_docente,90,,nao_extraido
+pdfs/planos/P21_Plano_de_Curso_FACET-SNP-258_2024.1_02_.pdf,metodologia,"A disciplina está organizada em 03 unidades.
+Unidade 01: Introdução às redes, Modelos OSI e TCP/IP, Camada de aplicação: HTTP e DNS;
+Unidade 02: Camada de transporte: UDP, TCP e controle de congestionamento, Camada de rede: IPv4;
+Unidade 03: Roteamento, IPv6, Camada de enlace e Ethernet.
+As aulas serão teórico-práticas, com exposição dialogada, exercícios e atividades em laboratório. Os estudantes terão 67 horas de atividades síncronas presenciais e 23 horas de atividades assíncronas no ambiente virtual da disciplina.",,nao_extraido
+pdfs/planos/P21_Plano_de_Curso_FACET-SNP-258_2024.1_02_.pdf,procedimentos_avaliacao,"A nota final será a média aritmética simples de três avaliações individuais, uma por unidade, enviadas pelo ambiente virtual. O exame final consistirá em prova teórica individual sobre o conteúdo das três unidades, aplicada ao final do semestre conforme a normativa acadêmica.",,nao_extraido
+pdfs/planos/P21_Plano_de_Curso_FACET-SNP-258_2024.1_02_.pdf,horario_atendimento,"Segundas-feiras, das 14:00 às 16:00 horas. Agendamento pelo fórum da disciplina ou pelo e-mail arthur.souza@exemplo.edu.br.",,nao_extraido
+pdfs/planos/P21_Plano_de_Curso_FACET-SNP-258_2024.1_02_.pdf,data_primeira_aula,06/03/2024,,nao_extraido
+pdfs/planos/P21_Plano_de_Curso_FACET-SNP-258_2024.1_02_.pdf,data_primeira_avaliacao,10/04/2024,,nao_extraido
+pdfs/planos/P21_Plano_de_Curso_FACET-SNP-258_2024.1_02_.pdf,referencia_basica,"Lima, Igor. Redes de Computadores. Editora Araguaia. 2016",,nao_extraido
+pdfs/planos/P21_Plano_de_Curso_FACET-SNP-258_2024.1_02_.pdf,qtd_aulas_cronograma,18,,nao_extraido
+pdfs/planos/P22_Plano_de_Curso_FACET-SNP-268_2024.1_01_.pdf,codigo_disciplina,FACET-SNP-268,,nao_extraido
+pdfs/planos/P22_Plano_de_Curso_FACET-SNP-268_2024.1_01_.pdf,nome_disciplina,REDES DE COMPUTADORES,,nao_extraido
+pdfs/planos/P22_Plano_de_Curso_FACET-SNP-268_2024.1_01_.pdf,carga_horaria,60,,nao_extraido
+pdfs/planos/P22_Plano_de_Curso_FACET-SNP-268_2024.1_01_.pdf,turma,01,,nao_extraido
+pdfs/planos/P22_Plano_de_Curso_FACET-SNP-268_2024.1_01_.pdf,ano_semestre,2024.1,,nao_extraido
+pdfs/planos/P22_Plano_de_Curso_FACET-SNP-268_2024.1_01_.pdf,horario,3T1234,,nao_extraido
+pdfs/planos/P22_Plano_de_Curso_FACET-SNP-268_2024.1_01_.pdf,pre_requisitos,Não possui,,nao_extraido
+pdfs/planos/P22_Plano_de_Curso_FACET-SNP-268_2024.1_01_.pdf,ementa,Arquiteturas de redes; modelo OSI e TCP/IP; camada de aplicação; camada de transporte; camada de rede e roteamento; redes locais e enlace.,,nao_extraido
+pdfs/planos/P22_Plano_de_Curso_FACET-SNP-268_2024.1_01_.pdf,matricula_docente,376632522,,nao_extraido
+pdfs/planos/P22_Plano_de_Curso_FACET-SNP-268_2024.1_01_.pdf,docente,PAULA DIAS DOS SANTOS,,nao_extraido
+pdfs/planos/P22_Plano_de_Curso_FACET-SNP-268_2024.1_01_.pdf,carga_horaria_docente,60,,nao_extraido
+pdfs/planos/P22_Plano_de_Curso_FACET-SNP-268_2024.1_01_.pdf,metodologia,"A disciplina está organizada em 03 unidades.
+Unidade 01: Introdução às redes, Modelos OSI e TCP/IP, Camada de aplicação: HTTP e DNS;
+Unidade 02: Camada de transporte: UDP, TCP e controle de congestionamento, Camada de rede: IPv4;
+Unidade 03: Roteamento, IPv6, Camada de enlace e Ethernet.
+As aulas serão teórico-práticas, com exposição dialogada, exercícios e atividades em laboratório. Os estudantes terão 45 horas de atividades síncronas presenciais e 15 horas de atividades assíncronas no ambiente virtual da disciplina.",,nao_extraido
+pdfs/planos/P22_Plano_de_Curso_FACET-SNP-268_2024.1_01_.pdf,procedimentos_avaliacao,"A nota final será a média aritmética simples de três avaliações individuais, uma por unidade, enviadas pelo ambiente virtual. O exame final consistirá em prova teórica individual sobre o conteúdo das três unidades, aplicada ao final do semestre conforme a normativa acadêmica.",,nao_extraido
+pdfs/planos/P22_Plano_de_Curso_FACET-SNP-268_2024.1_01_.pdf,horario_atendimento,"Sextas-feiras, das 14:00 às 16:00 horas. Agendamento pelo fórum da disciplina ou pelo e-mail paula.santos@exemplo.edu.br.",,nao_extraido
+pdfs/planos/P22_Plano_de_Curso_FACET-SNP-268_2024.1_01_.pdf,data_primeira_aula,05/03/2024,,nao_extraido
+pdfs/planos/P22_Plano_de_Curso_FACET-SNP-268_2024.1_01_.pdf,data_primeira_avaliacao,09/04/2024,,nao_extraido
+pdfs/planos/P22_Plano_de_Curso_FACET-SNP-268_2024.1_01_.pdf,referencia_basica,"Santos, Mariana. Redes de Computadores. Editora Pantanal Acadêmica. 2017",,nao_extraido
+pdfs/planos/P22_Plano_de_Curso_FACET-SNP-268_2024.1_01_.pdf,qtd_aulas_cronograma,18,,nao_extraido
+pdfs/planos/P23_Plano_de_Curso_FACET-SNP-204_2024.1_02_.pdf,codigo_disciplina,FACE-SNP-204,,nao_extraido
+pdfs/planos/P23_Plano_de_Curso_FACET-SNP-204_2024.1_02_.pdf,nome_disciplina,SEGURANÇA DA INFORMAÇÃO,,nao_extraido
+pdfs/planos/P23_Plano_de_Curso_FACET-SNP-204_2024.1_02_.pdf,carga_horaria,30,,nao_extraido
+pdfs/planos/P23_Plano_de_Curso_FACET-SNP-204_2024.1_02_.pdf,turma,02,,nao_extraido
+pdfs/planos/P23_Plano_de_Curso_FACET-SNP-204_2024.1_02_.pdf,ano_semestre,2024.1,,nao_extraido
+pdfs/planos/P23_Plano_de_Curso_FACET-SNP-204_2024.1_02_.pdf,horario,2N12,,nao_extraido
+pdfs/planos/P23_Plano_de_Curso_FACET-SNP-204_2024.1_02_.pdf,pre_requisitos,Não possui,,nao_extraido
+pdfs/planos/P23_Plano_de_Curso_FACET-SNP-204_2024.1_02_.pdf,ementa,Princípios de segurança; criptografia simétrica e assimétrica; assinaturas digitais; autenticação; vulnerabilidades em aplicações; políticas de segurança e LGPD.,,nao_extraido
+pdfs/planos/P23_Plano_de_Curso_FACET-SNP-204_2024.1_02_.pdf,matricula_docente,345140974,,nao_extraido
+pdfs/planos/P23_Plano_de_Curso_FACET-SNP-204_2024.1_02_.pdf,docente,OTÁVIO COSTA SANTOS,,nao_extraido
+pdfs/planos/P23_Plano_de_Curso_FACET-SNP-204_2024.1_02_.pdf,carga_horaria_docente,30,,nao_extraido
+pdfs/planos/P23_Plano_de_Curso_FACET-SNP-204_2024.1_02_.pdf,metodologia,"A disciplina está organizada em 03 unidades.
+Unidade 01: Princípios de segurança, Criptografia clássica, Criptografia simétrica;
+Unidade 02: Criptografia assimétrica, Assinaturas digitais, Certificados e ICP;
+Unidade 03: Vulnerabilidades web, Testes de intrusão, Políticas de segurança.
+As aulas serão teórico-práticas, com exposição dialogada, exercícios e atividades em laboratório. Os estudantes terão 22 horas de atividades síncronas presenciais e 8 horas de atividades assíncronas no ambiente virtual da disciplina.",,nao_extraido
+pdfs/planos/P23_Plano_de_Curso_FACET-SNP-204_2024.1_02_.pdf,procedimentos_avaliacao,"A nota final será a média aritmética simples de três avaliações individuais, uma por unidade, enviadas pelo ambiente virtual. O exame final consistirá em prova teórica individual sobre o conteúdo das três unidades, aplicada ao final do semestre conforme a normativa acadêmica.",,nao_extraido
+pdfs/planos/P23_Plano_de_Curso_FACET-SNP-204_2024.1_02_.pdf,horario_atendimento,"Terças-feiras, das 16:00 às 18:00 horas. Agendamento pelo fórum da disciplina ou pelo e-mail otavio.santos@exemplo.edu.br.",,nao_extraido
+pdfs/planos/P23_Plano_de_Curso_FACET-SNP-204_2024.1_02_.pdf,data_primeira_aula,04/03/2024,,nao_extraido
+pdfs/planos/P23_Plano_de_Curso_FACET-SNP-204_2024.1_02_.pdf,data_primeira_avaliacao,08/04/2024,,nao_extraido
+pdfs/planos/P23_Plano_de_Curso_FACET-SNP-204_2024.1_02_.pdf,referencia_basica,"Santos, Paula. Segurança da Informação. Editora Pantanal Acadêmica. 2017",,nao_extraido
+pdfs/planos/P23_Plano_de_Curso_FACET-SNP-204_2024.1_02_.pdf,qtd_aulas_cronograma,16,,nao_extraido
+pdfs/planos/P24_Plano_de_Curso_FACET-SNP-244_2025.2_02_.pdf,codigo_disciplina,FACET-SNP-244,,nao_extraido
+pdfs/planos/P24_Plano_de_Curso_FACET-SNP-244_2025.2_02_.pdf,nome_disciplina,PROGRAMAÇÃO ORIENTADA A OBJETOS,,nao_extraido
+pdfs/planos/P24_Plano_de_Curso_FACET-SNP-244_2025.2_02_.pdf,carga_horaria,90,,nao_extraido
+pdfs/planos/P24_Plano_de_Curso_FACET-SNP-244_2025.2_02_.pdf,turma,02,,nao_extraido
+pdfs/planos/P24_Plano_de_Curso_FACET-SNP-244_2025.2_02_.pdf,ano_semestre,2025.2,,nao_extraido
+pdfs/planos/P24_Plano_de_Curso_FACET-SNP-244_2025.2_02_.pdf,horario,2N1234,,nao_extraido
+pdfs/planos/P24_Plano_de_Curso_FACET-SNP-244_2025.2_02_.pdf,pre_requisitos,Não possui,,nao_extraido
+pdfs/planos/P24_Plano_de_Curso_FACET-SNP-244_2025.2_02_.pdf,ementa,Classes e objetos; encapsulamento; herança; polimorfismo; interfaces; tratamento de exceções; coleções; padrões de projeto introdutórios.,,nao_extraido
+pdfs/planos/P24_Plano_de_Curso_FACET-SNP-244_2025.2_02_.pdf,matricula_docente,132127924,,nao_extraido
+pdfs/planos/P24_Plano_de_Curso_FACET-SNP-244_2025.2_02_.pdf,docente,JOÃO ARAÚJO DA SILVA,,nao_extraido
+pdfs/planos/P24_Plano_de_Curso_FACET-SNP-244_2025.2_02_.pdf,carga_horaria_docente,90,,nao_extraido
+pdfs/planos/P24_Plano_de_Curso_FACET-SNP-244_2025.2_02_.pdf,metodologia,"A disciplina está organizada em 03 unidades.
+Unidade 01: Paradigma orientado a objetos, Classes e objetos, Encapsulamento;
+Unidade 02: Herança, Polimorfismo, Classes abstratas e interfaces;
+Unidade 03: Coleções, Padrões de projeto: Strategy, Padrões de projeto: Observer.
+As aulas serão teórico-práticas, com exposição dialogada, exercícios e atividades em laboratório. Os estudantes terão 67 horas de atividades síncronas presenciais e 23 horas de atividades assíncronas no ambiente virtual da disciplina.",,nao_extraido
+pdfs/planos/P24_Plano_de_Curso_FACET-SNP-244_2025.2_02_.pdf,procedimentos_avaliacao,"A nota final será a média aritmética simples de três avaliações individuais, uma por unidade, enviadas pelo ambiente virtual. O exame final consistirá em prova teórica individual sobre o conteúdo das três unidades, aplicada ao final do semestre conforme a normativa acadêmica.",,nao_extraido
+pdfs/planos/P24_Plano_de_Curso_FACET-SNP-244_2025.2_02_.pdf,horario_atendimento,"Terças-feiras, das 16:00 às 18:00 horas. Agendamento pelo fórum da disciplina ou pelo e-mail joao.silva@exemplo.edu.br.",,nao_extraido
+pdfs/planos/P24_Plano_de_Curso_FACET-SNP-244_2025.2_02_.pdf,data_primeira_aula,04/08/2025,,nao_extraido
+pdfs/planos/P24_Plano_de_Curso_FACET-SNP-244_2025.2_02_.pdf,data_primeira_avaliacao,15/09/2025,,nao_extraido
+pdfs/planos/P24_Plano_de_Curso_FACET-SNP-244_2025.2_02_.pdf,referencia_basica,"Nunes, Sabrina. Programação Orientada a Objetos. Editora Guaporé. 2023",,nao_extraido
+pdfs/planos/P24_Plano_de_Curso_FACET-SNP-244_2025.2_02_.pdf,qtd_aulas_cronograma,17,,nao_extraido
+pdfs/planos/P25_Plano_de_Curso_FACET-SNP-245_2025.2_02_.pdf,codigo_disciplina,FACET-SNP-245,,nao_extraido
+pdfs/planos/P25_Plano_de_Curso_FACET-SNP-245_2025.2_02_.pdf,nome_disciplina,PROGRAMAÇÃO ORIENTADA A OBJETOS,,nao_extraido
+pdfs/planos/P25_Plano_de_Curso_FACET-SNP-245_2025.2_02_.pdf,carga_horaria,60,,nao_extraido
+pdfs/planos/P25_Plano_de_Curso_FACET-SNP-245_2025.2_02_.pdf,turma,02,,nao_extraido
+pdfs/planos/P25_Plano_de_Curso_FACET-SNP-245_2025.2_02_.pdf,ano_semestre,2025.2,,nao_extraido
+pdfs/planos/P25_Plano_de_Curso_FACET-SNP-245_2025.2_02_.pdf,horario,6M123,,nao_extraido
+pdfs/planos/P25_Plano_de_Curso_FACET-SNP-245_2025.2_02_.pdf,pre_requisitos,Não possui,,nao_extraido
+pdfs/planos/P25_Plano_de_Curso_FACET-SNP-245_2025.2_02_.pdf,ementa,Classes e objetos; encapsulamento; herança; polimorfismo; interfaces; tratamento de exceções; coleções; padrões de projeto introdutórios.,,nao_extraido
+pdfs/planos/P25_Plano_de_Curso_FACET-SNP-245_2025.2_02_.pdf,matricula_docente,,,ausente_ok
+pdfs/planos/P25_Plano_de_Curso_FACET-SNP-245_2025.2_02_.pdf,docente,,,ausente_ok
+pdfs/planos/P25_Plano_de_Curso_FACET-SNP-245_2025.2_02_.pdf,carga_horaria_docente,,,ausente_ok
+pdfs/planos/P25_Plano_de_Curso_FACET-SNP-245_2025.2_02_.pdf,metodologia,"A disciplina está organizada em 03 unidades.
+Unidade 01: Paradigma orientado a objetos, Classes e objetos, Encapsulamento;
+Unidade 02: Herança, Polimorfismo, Classes abstratas e interfaces;
+Unidade 03: Coleções, Padrões de projeto: Strategy, Padrões de projeto: Observer.
+As aulas serão teórico-práticas, com exposição dialogada, exercícios e atividades em laboratório. Os estudantes terão 45 horas de atividades síncronas presenciais e 15 horas de atividades assíncronas no ambiente virtual da disciplina.",,nao_extraido
+pdfs/planos/P25_Plano_de_Curso_FACET-SNP-245_2025.2_02_.pdf,procedimentos_avaliacao,"A nota final será a média aritmética simples de três avaliações individuais, uma por unidade, enviadas pelo ambiente virtual. O exame final consistirá em prova teórica individual sobre o conteúdo das três unidades, aplicada ao final do semestre conforme a normativa acadêmica.",,nao_extraido
+pdfs/planos/P25_Plano_de_Curso_FACET-SNP-245_2025.2_02_.pdf,horario_atendimento,"Terças-feiras, das 14:00 às 16:00 horas. Agendamento pelo fórum da disciplina ou pelo e-mail heitor.silva@exemplo.edu.br.",,nao_extraido
+pdfs/planos/P25_Plano_de_Curso_FACET-SNP-245_2025.2_02_.pdf,data_primeira_aula,08/08/2025,,nao_extraido
+pdfs/planos/P25_Plano_de_Curso_FACET-SNP-245_2025.2_02_.pdf,data_primeira_avaliacao,12/09/2025,,nao_extraido
+pdfs/planos/P25_Plano_de_Curso_FACET-SNP-245_2025.2_02_.pdf,referencia_basica,"Mendes, Natália. Programação Orientada a Objetos. Editora Araguaia. 2021",,nao_extraido
+pdfs/planos/P25_Plano_de_Curso_FACET-SNP-245_2025.2_02_.pdf,qtd_aulas_cronograma,17,,nao_extraido
+pdfs/diarios/D01_diario_FACET-SNP-296_2024.1_02_.pdf,data_emissao,09/07/2024,,nao_extraido
+pdfs/diarios/D01_diario_FACET-SNP-296_2024.1_02_.pdf,status_turma,CONSOLIDADA,,nao_extraido
+pdfs/diarios/D01_diario_FACET-SNP-296_2024.1_02_.pdf,codigo_disciplina,FACET-SNP-296,,nao_extraido
+pdfs/diarios/D01_diario_FACET-SNP-296_2024.1_02_.pdf,nome_disciplina,COMPILADORES,,nao_extraido
+pdfs/diarios/D01_diario_FACET-SNP-296_2024.1_02_.pdf,creditos,6,,nao_extraido
+pdfs/diarios/D01_diario_FACET-SNP-296_2024.1_02_.pdf,carga_horaria,90,,nao_extraido
+pdfs/diarios/D01_diario_FACET-SNP-296_2024.1_02_.pdf,turma,02,,nao_extraido
+pdfs/diarios/D01_diario_FACET-SNP-296_2024.1_02_.pdf,ano_semestre,2024.1,,nao_extraido
+pdfs/diarios/D01_diario_FACET-SNP-296_2024.1_02_.pdf,horario,4M1234,,nao_extraido
+pdfs/diarios/D01_diario_FACET-SNP-296_2024.1_02_.pdf,matricula_docente,142514813,,nao_extraido
+pdfs/diarios/D01_diario_FACET-SNP-296_2024.1_02_.pdf,docente,BEATRIZ TEIXEIRA SOUZA,,nao_extraido
+pdfs/diarios/D01_diario_FACET-SNP-296_2024.1_02_.pdf,codigo_verificacao,808d2b90c7,,nao_extraido
+pdfs/diarios/D01_diario_FACET-SNP-296_2024.1_02_.pdf,codigo_versao,6f076863a3,,nao_extraido
+pdfs/diarios/D01_diario_FACET-SNP-296_2024.1_02_.pdf,qtd_alunos_sem_total_faltas,0,,nao_extraido
+pdfs/diarios/D01_diario_FACET-SNP-296_2024.1_02_.pdf,qtd_alunos_sem_nota,0,,nao_extraido
+pdfs/diarios/D01_diario_FACET-SNP-296_2024.1_02_.pdf,qtd_aulas_sem_conteudo,0,,nao_extraido
+pdfs/diarios/D02_diario_FACET-SNP-291_2025.2_02_.pdf,data_emissao,23/11/2025,,nao_extraido
+pdfs/diarios/D02_diario_FACET-SNP-291_2025.2_02_.pdf,status_turma,CONSOLIDADA,,nao_extraido
+pdfs/diarios/D02_diario_FACET-SNP-291_2025.2_02_.pdf,codigo_disciplina,FACET-SNP-291,,nao_extraido
+pdfs/diarios/D02_diario_FACET-SNP-291_2025.2_02_.pdf,nome_disciplina,TEORIA DA COMPUTAÇÃO,,nao_extraido
+pdfs/diarios/D02_diario_FACET-SNP-291_2025.2_02_.pdf,creditos,4,,nao_extraido
+pdfs/diarios/D02_diario_FACET-SNP-291_2025.2_02_.pdf,carga_horaria,60,,nao_extraido
+pdfs/diarios/D02_diario_FACET-SNP-291_2025.2_02_.pdf,turma,02,,nao_extraido
+pdfs/diarios/D02_diario_FACET-SNP-291_2025.2_02_.pdf,ano_semestre,2025.2,,nao_extraido
+pdfs/diarios/D02_diario_FACET-SNP-291_2025.2_02_.pdf,horario,2N1234,,nao_extraido
+pdfs/diarios/D02_diario_FACET-SNP-291_2025.2_02_.pdf,matricula_docente,303729386,,nao_extraido
+pdfs/diarios/D02_diario_FACET-SNP-291_2025.2_02_.pdf,docente,NICOLAS DIAS DE OLIVEIRA,,nao_extraido
+pdfs/diarios/D02_diario_FACET-SNP-291_2025.2_02_.pdf,codigo_verificacao,487b06393d,,nao_extraido
+pdfs/diarios/D02_diario_FACET-SNP-291_2025.2_02_.pdf,codigo_versao,b132bab422,,nao_extraido
+pdfs/diarios/D02_diario_FACET-SNP-291_2025.2_02_.pdf,qtd_alunos_sem_total_faltas,0,,nao_extraido
+pdfs/diarios/D02_diario_FACET-SNP-291_2025.2_02_.pdf,qtd_alunos_sem_nota,0,,nao_extraido
+pdfs/diarios/D02_diario_FACET-SNP-291_2025.2_02_.pdf,qtd_aulas_sem_conteudo,0,,nao_extraido
+pdfs/diarios/D03_diario_FACET-SNP-324_2025.2_01_.pdf,data_emissao,23/11/2025,,nao_extraido
+pdfs/diarios/D03_diario_FACET-SNP-324_2025.2_01_.pdf,status_turma,CONSOLIDADA,,nao_extraido
+pdfs/diarios/D03_diario_FACET-SNP-324_2025.2_01_.pdf,codigo_disciplina,FACET-SNP-324,,nao_extraido
+pdfs/diarios/D03_diario_FACET-SNP-324_2025.2_01_.pdf,nome_disciplina,PROGRAMAÇÃO ORIENTADA A OBJETOS,,nao_extraido
+pdfs/diarios/D03_diario_FACET-SNP-324_2025.2_01_.pdf,creditos,6,,nao_extraido
+pdfs/diarios/D03_diario_FACET-SNP-324_2025.2_01_.pdf,carga_horaria,90,,nao_extraido
+pdfs/diarios/D03_diario_FACET-SNP-324_2025.2_01_.pdf,turma,01,,nao_extraido
+pdfs/diarios/D03_diario_FACET-SNP-324_2025.2_01_.pdf,ano_semestre,2025.2,,nao_extraido
+pdfs/diarios/D03_diario_FACET-SNP-324_2025.2_01_.pdf,horario,3N1234,,nao_extraido
+pdfs/diarios/D03_diario_FACET-SNP-324_2025.2_01_.pdf,matricula_docente,293211819,,nao_extraido
+pdfs/diarios/D03_diario_FACET-SNP-324_2025.2_01_.pdf,docente,DANIEL PEREIRA COSTA,,nao_extraido
+pdfs/diarios/D03_diario_FACET-SNP-324_2025.2_01_.pdf,codigo_verificacao,871103f305,,nao_extraido
+pdfs/diarios/D03_diario_FACET-SNP-324_2025.2_01_.pdf,codigo_versao,a943421097,,nao_extraido
+pdfs/diarios/D03_diario_FACET-SNP-324_2025.2_01_.pdf,qtd_alunos_sem_total_faltas,0,,nao_extraido
+pdfs/diarios/D03_diario_FACET-SNP-324_2025.2_01_.pdf,qtd_alunos_sem_nota,0,,nao_extraido
+pdfs/diarios/D03_diario_FACET-SNP-324_2025.2_01_.pdf,qtd_aulas_sem_conteudo,0,,nao_extraido
+pdfs/diarios/D04_diario_FACET-SNP-317_2024.1_02_.pdf,data_emissao,16/07/2024,,nao_extraido
+pdfs/diarios/D04_diario_FACET-SNP-317_2024.1_02_.pdf,status_turma,CONSOLIDADA,,nao_extraido
+pdfs/diarios/D04_diario_FACET-SNP-317_2024.1_02_.pdf,codigo_disciplina,FACET-SNP-317,,nao_extraido
+pdfs/diarios/D04_diario_FACET-SNP-317_2024.1_02_.pdf,nome_disciplina,SISTEMAS OPERACIONAIS,,nao_extraido
+pdfs/diarios/D04_diario_FACET-SNP-317_2024.1_02_.pdf,creditos,4,,nao_extraido
+pdfs/diarios/D04_diario_FACET-SNP-317_2024.1_02_.pdf,carga_horaria,60,,nao_extraido
+pdfs/diarios/D04_diario_FACET-SNP-317_2024.1_02_.pdf,turma,02,,nao_extraido
+pdfs/diarios/D04_diario_FACET-SNP-317_2024.1_02_.pdf,ano_semestre,2024.1,,nao_extraido
+pdfs/diarios/D04_diario_FACET-SNP-317_2024.1_02_.pdf,horario,6T1234,,nao_extraido
+pdfs/diarios/D04_diario_FACET-SNP-317_2024.1_02_.pdf,matricula_docente,228963353,,nao_extraido
+pdfs/diarios/D04_diario_FACET-SNP-317_2024.1_02_.pdf,docente,EDUARDA MENDES TEIXEIRA,,nao_extraido
+pdfs/diarios/D04_diario_FACET-SNP-317_2024.1_02_.pdf,codigo_verificacao,ddbf222634,,nao_extraido
+pdfs/diarios/D04_diario_FACET-SNP-317_2024.1_02_.pdf,codigo_versao,5163c4a005,,nao_extraido
+pdfs/diarios/D04_diario_FACET-SNP-317_2024.1_02_.pdf,qtd_alunos_sem_total_faltas,2,,nao_extraido
+pdfs/diarios/D04_diario_FACET-SNP-317_2024.1_02_.pdf,qtd_alunos_sem_nota,0,,nao_extraido
+pdfs/diarios/D04_diario_FACET-SNP-317_2024.1_02_.pdf,qtd_aulas_sem_conteudo,0,,nao_extraido
+pdfs/diarios/D05_diario_FACET-SNP-248_2025.2_01_.pdf,data_emissao,06/12/2025,,nao_extraido
+pdfs/diarios/D05_diario_FACET-SNP-248_2025.2_01_.pdf,status_turma,CONSOLIDADA,,nao_extraido
+pdfs/diarios/D05_diario_FACET-SNP-248_2025.2_01_.pdf,codigo_disciplina,FACET-SNP-248,,nao_extraido
+pdfs/diarios/D05_diario_FACET-SNP-248_2025.2_01_.pdf,nome_disciplina,COMPUTAÇÃO GRÁFICA,,nao_extraido
+pdfs/diarios/D05_diario_FACET-SNP-248_2025.2_01_.pdf,creditos,6,,nao_extraido
+pdfs/diarios/D05_diario_FACET-SNP-248_2025.2_01_.pdf,carga_horaria,90,,nao_extraido
+pdfs/diarios/D05_diario_FACET-SNP-248_2025.2_01_.pdf,turma,01,,nao_extraido
+pdfs/diarios/D05_diario_FACET-SNP-248_2025.2_01_.pdf,ano_semestre,2025.2,,nao_extraido
+pdfs/diarios/D05_diario_FACET-SNP-248_2025.2_01_.pdf,horario,3T1234,,nao_extraido
+pdfs/diarios/D05_diario_FACET-SNP-248_2025.2_01_.pdf,matricula_docente,269184752,,nao_extraido
+pdfs/diarios/D05_diario_FACET-SNP-248_2025.2_01_.pdf,docente,VALENTINA BARBOSA ROCHA,,nao_extraido
+pdfs/diarios/D05_diario_FACET-SNP-248_2025.2_01_.pdf,codigo_verificacao,0c4ce01728,,nao_extraido
+pdfs/diarios/D05_diario_FACET-SNP-248_2025.2_01_.pdf,codigo_versao,81ab33d907,,nao_extraido
+pdfs/diarios/D05_diario_FACET-SNP-248_2025.2_01_.pdf,qtd_alunos_sem_total_faltas,2,,nao_extraido
+pdfs/diarios/D05_diario_FACET-SNP-248_2025.2_01_.pdf,qtd_alunos_sem_nota,2,,nao_extraido
+pdfs/diarios/D05_diario_FACET-SNP-248_2025.2_01_.pdf,qtd_aulas_sem_conteudo,0,,nao_extraido
+pdfs/diarios/D06_diario_FACET-SNP-205_2024.2_02_.pdf,data_emissao,09/12/2024,,nao_extraido
+pdfs/diarios/D06_diario_FACET-SNP-205_2024.2_02_.pdf,status_turma,ABERTA,,nao_extraido
+pdfs/diarios/D06_diario_FACET-SNP-205_2024.2_02_.pdf,codigo_disciplina,FACET-SNP-205,,nao_extraido
+pdfs/diarios/D06_diario_FACET-SNP-205_2024.2_02_.pdf,nome_disciplina,PROGRAMAÇÃO ORIENTADA A OBJETOS,,nao_extraido
+pdfs/diarios/D06_diario_FACET-SNP-205_2024.2_02_.pdf,creditos,2,,nao_extraido
+pdfs/diarios/D06_diario_FACET-SNP-205_2024.2_02_.pdf,carga_horaria,30,,nao_extraido
+pdfs/diarios/D06_diario_FACET-SNP-205_2024.2_02_.pdf,turma,02,,nao_extraido
+pdfs/diarios/D06_diario_FACET-SNP-205_2024.2_02_.pdf,ano_semestre,2024.2,,nao_extraido
+pdfs/diarios/D06_diario_FACET-SNP-205_2024.2_02_.pdf,horario,5M12,,nao_extraido
+pdfs/diarios/D06_diario_FACET-SNP-205_2024.2_02_.pdf,matricula_docente,395192708,,nao_extraido
+pdfs/diarios/D06_diario_FACET-SNP-205_2024.2_02_.pdf,docente,ISABELA VIEIRA DE OLIVEIRA,,nao_extraido
+pdfs/diarios/D06_diario_FACET-SNP-205_2024.2_02_.pdf,codigo_verificacao,3ee8a4e7c9,,nao_extraido
+pdfs/diarios/D06_diario_FACET-SNP-205_2024.2_02_.pdf,codigo_versao,77865772e2,,nao_extraido
+pdfs/diarios/D06_diario_FACET-SNP-205_2024.2_02_.pdf,qtd_alunos_sem_total_faltas,0,,nao_extraido
+pdfs/diarios/D06_diario_FACET-SNP-205_2024.2_02_.pdf,qtd_alunos_sem_nota,0,,nao_extraido
+pdfs/diarios/D06_diario_FACET-SNP-205_2024.2_02_.pdf,qtd_aulas_sem_conteudo,0,,nao_extraido
+pdfs/diarios/D07_diario_FACET-SNP-327_2025.2_01_.pdf,data_emissao,16/12/2025,,nao_extraido
+pdfs/diarios/D07_diario_FACET-SNP-327_2025.2_01_.pdf,status_turma,CONSOLIDADA,,nao_extraido
+pdfs/diarios/D07_diario_FACET-SNP-327_2025.2_01_.pdf,codigo_disciplina,FACET-SNP-327,,nao_extraido
+pdfs/diarios/D07_diario_FACET-SNP-327_2025.2_01_.pdf,nome_disciplina,SISTEMAS OPERACIONAIS,,nao_extraido
+pdfs/diarios/D07_diario_FACET-SNP-327_2025.2_01_.pdf,creditos,4,,nao_extraido
+pdfs/diarios/D07_diario_FACET-SNP-327_2025.2_01_.pdf,carga_horaria,60,,nao_extraido
+pdfs/diarios/D07_diario_FACET-SNP-327_2025.2_01_.pdf,turma,01,,nao_extraido
+pdfs/diarios/D07_diario_FACET-SNP-327_2025.2_01_.pdf,ano_semestre,2025.2,,nao_extraido
+pdfs/diarios/D07_diario_FACET-SNP-327_2025.2_01_.pdf,horario,4N1234,,nao_extraido
+pdfs/diarios/D07_diario_FACET-SNP-327_2025.2_01_.pdf,matricula_docente,240252295,,nao_extraido
+pdfs/diarios/D07_diario_FACET-SNP-327_2025.2_01_.pdf,docente,NATÁLIA DIAS DOS SANTOS,,nao_extraido
+pdfs/diarios/D07_diario_FACET-SNP-327_2025.2_01_.pdf,codigo_verificacao,430b24c401,,nao_extraido
+pdfs/diarios/D07_diario_FACET-SNP-327_2025.2_01_.pdf,codigo_versao,35a3b4dd2f,,nao_extraido
+pdfs/diarios/D07_diario_FACET-SNP-327_2025.2_01_.pdf,qtd_alunos_sem_total_faltas,0,,nao_extraido
+pdfs/diarios/D07_diario_FACET-SNP-327_2025.2_01_.pdf,qtd_alunos_sem_nota,0,,nao_extraido
+pdfs/diarios/D07_diario_FACET-SNP-327_2025.2_01_.pdf,qtd_aulas_sem_conteudo,0,,nao_extraido
+pdfs/diarios/D08_diario_FACET-SNP-281_2024.1_01_.pdf,data_emissao,15/07/2024,,nao_extraido
+pdfs/diarios/D08_diario_FACET-SNP-281_2024.1_01_.pdf,status_turma,CONSOLIDADA,,nao_extraido
+pdfs/diarios/D08_diario_FACET-SNP-281_2024.1_01_.pdf,codigo_disciplina,FACET-SNP-281,,nao_extraido
+pdfs/diarios/D08_diario_FACET-SNP-281_2024.1_01_.pdf,nome_disciplina,COMPILADORES,,nao_extraido
+pdfs/diarios/D08_diario_FACET-SNP-281_2024.1_01_.pdf,creditos,4,,nao_extraido
+pdfs/diarios/D08_diario_FACET-SNP-281_2024.1_01_.pdf,carga_horaria,60,,nao_extraido
+pdfs/diarios/D08_diario_FACET-SNP-281_2024.1_01_.pdf,turma,01,,nao_extraido
+pdfs/diarios/D08_diario_FACET-SNP-281_2024.1_01_.pdf,ano_semestre,2024.1,,nao_extraido
+pdfs/diarios/D08_diario_FACET-SNP-281_2024.1_01_.pdf,horario,3M1234,,nao_extraido
+pdfs/diarios/D08_diario_FACET-SNP-281_2024.1_01_.pdf,matricula_docente,374972084,,nao_extraido
+pdfs/diarios/D08_diario_FACET-SNP-281_2024.1_01_.pdf,docente,GABRIELA XAVIER DA SILVA,,nao_extraido
+pdfs/diarios/D08_diario_FACET-SNP-281_2024.1_01_.pdf,codigo_verificacao,283ad939a0,,nao_extraido
+pdfs/diarios/D08_diario_FACET-SNP-281_2024.1_01_.pdf,codigo_versao,fb0e6c93e5,,nao_extraido
+pdfs/diarios/D08_diario_FACET-SNP-281_2024.1_01_.pdf,qtd_alunos_sem_total_faltas,0,,nao_extraido
+pdfs/diarios/D08_diario_FACET-SNP-281_2024.1_01_.pdf,qtd_alunos_sem_nota,1,,nao_extraido
+pdfs/diarios/D08_diario_FACET-SNP-281_2024.1_01_.pdf,qtd_aulas_sem_conteudo,0,,nao_extraido
+pdfs/diarios/D09_diario_FACET-SNP-338_2025.1_02_.pdf,data_emissao,03/07/2025,,nao_extraido
+pdfs/diarios/D09_diario_FACET-SNP-338_2025.1_02_.pdf,status_turma,CONSOLIDADA,,nao_extraido
+pdfs/diarios/D09_diario_FACET-SNP-338_2025.1_02_.pdf,codigo_disciplina,FACET-SNP-338,,nao_extraido
+pdfs/diarios/D09_diario_FACET-SNP-338_2025.1_02_.pdf,nome_disciplina,COMPILADORES,,nao_extraido
+pdfs/diarios/D09_diario_FACET-SNP-338_2025.1_02_.pdf,creditos,12,,nao_extraido
+pdfs/diarios/D09_diario_FACET-SNP-338_2025.1_02_.pdf,carga_horaria,180,,nao_extraido
+pdfs/diarios/D09_diario_FACET-SNP-338_2025.1_02_.pdf,turma,02,,nao_extraido
+pdfs/diarios/D09_diario_FACET-SNP-338_2025.1_02_.pdf,ano_semestre,2025.1,,nao_extraido
+pdfs/diarios/D09_diario_FACET-SNP-338_2025.1_02_.pdf,horario,5T1234,,nao_extraido
+pdfs/diarios/D09_diario_FACET-SNP-338_2025.1_02_.pdf,matricula_docente,259859504,,nao_extraido
+pdfs/diarios/D09_diario_FACET-SNP-338_2025.1_02_.pdf,docente,MARIANA MACHADO SALES,,nao_extraido
+pdfs/diarios/D09_diario_FACET-SNP-338_2025.1_02_.pdf,codigo_verificacao,5c0a79ad5f,,nao_extraido
+pdfs/diarios/D09_diario_FACET-SNP-338_2025.1_02_.pdf,codigo_versao,56f01aa989,,nao_extraido
+pdfs/diarios/D09_diario_FACET-SNP-338_2025.1_02_.pdf,qtd_alunos_sem_total_faltas,0,,nao_extraido
+pdfs/diarios/D09_diario_FACET-SNP-338_2025.1_02_.pdf,qtd_alunos_sem_nota,0,,nao_extraido
+pdfs/diarios/D09_diario_FACET-SNP-338_2025.1_02_.pdf,qtd_aulas_sem_conteudo,0,,nao_extraido
+pdfs/diarios/D10_diario_FACET-SNP-252_2024.1_01_.pdf,data_emissao,15/07/2024,,nao_extraido
+pdfs/diarios/D10_diario_FACET-SNP-252_2024.1_01_.pdf,status_turma,ABERTA,,nao_extraido
+pdfs/diarios/D10_diario_FACET-SNP-252_2024.1_01_.pdf,codigo_disciplina,FACET-SNP-252,,nao_extraido
+pdfs/diarios/D10_diario_FACET-SNP-252_2024.1_01_.pdf,nome_disciplina,COMPILADORES,,nao_extraido
+pdfs/diarios/D10_diario_FACET-SNP-252_2024.1_01_.pdf,creditos,4,,nao_extraido
+pdfs/diarios/D10_diario_FACET-SNP-252_2024.1_01_.pdf,carga_horaria,75,,nao_extraido
+pdfs/diarios/D10_diario_FACET-SNP-252_2024.1_01_.pdf,turma,01,,nao_extraido
+pdfs/diarios/D10_diario_FACET-SNP-252_2024.1_01_.pdf,ano_semestre,2024.1,,nao_extraido
+pdfs/diarios/D10_diario_FACET-SNP-252_2024.1_01_.pdf,horario,3M123,,nao_extraido
+pdfs/diarios/D10_diario_FACET-SNP-252_2024.1_01_.pdf,matricula_docente,337796580,,nao_extraido
+pdfs/diarios/D10_diario_FACET-SNP-252_2024.1_01_.pdf,docente,CAMILA MARTINS DE OLIVEIRA,,nao_extraido
+pdfs/diarios/D10_diario_FACET-SNP-252_2024.1_01_.pdf,codigo_verificacao,32a094f895,,nao_extraido
+pdfs/diarios/D10_diario_FACET-SNP-252_2024.1_01_.pdf,codigo_versao,237351594f,,nao_extraido
+pdfs/diarios/D10_diario_FACET-SNP-252_2024.1_01_.pdf,qtd_alunos_sem_total_faltas,0,,nao_extraido
+pdfs/diarios/D10_diario_FACET-SNP-252_2024.1_01_.pdf,qtd_alunos_sem_nota,0,,nao_extraido
+pdfs/diarios/D10_diario_FACET-SNP-252_2024.1_01_.pdf,qtd_aulas_sem_conteudo,0,,nao_extraido
+pdfs/diarios/D11_diario_FACET-SNP-266_2025.2_02_.pdf,data_emissao,12/12/2025,,nao_extraido
+pdfs/diarios/D11_diario_FACET-SNP-266_2025.2_02_.pdf,status_turma,CONSOLIDADA,,nao_extraido
+pdfs/diarios/D11_diario_FACET-SNP-266_2025.2_02_.pdf,codigo_disciplina,FACET-SNP-266,,nao_extraido
+pdfs/diarios/D11_diario_FACET-SNP-266_2025.2_02_.pdf,nome_disciplina,BANCO DE DADOS I,,nao_extraido
+pdfs/diarios/D11_diario_FACET-SNP-266_2025.2_02_.pdf,creditos,6,,nao_extraido
+pdfs/diarios/D11_diario_FACET-SNP-266_2025.2_02_.pdf,carga_horaria,90,,nao_extraido
+pdfs/diarios/D11_diario_FACET-SNP-266_2025.2_02_.pdf,turma,02,,nao_extraido
+pdfs/diarios/D11_diario_FACET-SNP-266_2025.2_02_.pdf,ano_semestre,2025.2,,nao_extraido
+pdfs/diarios/D11_diario_FACET-SNP-266_2025.2_02_.pdf,horario,5T1234,,nao_extraido
+pdfs/diarios/D11_diario_FACET-SNP-266_2025.2_02_.pdf,matricula_docente,273572981,,nao_extraido
+pdfs/diarios/D11_diario_FACET-SNP-266_2025.2_02_.pdf,docente,EDUARDA NUNES NUNES,,nao_extraido
+pdfs/diarios/D11_diario_FACET-SNP-266_2025.2_02_.pdf,codigo_verificacao,0276-BC25,,nao_extraido
+pdfs/diarios/D11_diario_FACET-SNP-266_2025.2_02_.pdf,codigo_versao,2fd1461013,,nao_extraido
+pdfs/diarios/D11_diario_FACET-SNP-266_2025.2_02_.pdf,qtd_alunos_sem_total_faltas,0,,nao_extraido
+pdfs/diarios/D11_diario_FACET-SNP-266_2025.2_02_.pdf,qtd_alunos_sem_nota,0,,nao_extraido
+pdfs/diarios/D11_diario_FACET-SNP-266_2025.2_02_.pdf,qtd_aulas_sem_conteudo,0,,nao_extraido
+pdfs/diarios/D12_diario_FACET-SNP-310_2024.2_01_.pdf,data_emissao,04/12/2024,,nao_extraido
+pdfs/diarios/D12_diario_FACET-SNP-310_2024.2_01_.pdf,status_turma,CONSOLIDADA,,nao_extraido
+pdfs/diarios/D12_diario_FACET-SNP-310_2024.2_01_.pdf,codigo_disciplina,FACET-SNP-310,,nao_extraido
+pdfs/diarios/D12_diario_FACET-SNP-310_2024.2_01_.pdf,nome_disciplina,TEORIA DA COMPUTAÇÃO,,nao_extraido
+pdfs/diarios/D12_diario_FACET-SNP-310_2024.2_01_.pdf,creditos,6,,nao_extraido
+pdfs/diarios/D12_diario_FACET-SNP-310_2024.2_01_.pdf,carga_horaria,90,,nao_extraido
+pdfs/diarios/D12_diario_FACET-SNP-310_2024.2_01_.pdf,turma,01,,nao_extraido
+pdfs/diarios/D12_diario_FACET-SNP-310_2024.2_01_.pdf,ano_semestre,2024.2,,nao_extraido
+pdfs/diarios/D12_diario_FACET-SNP-310_2024.2_01_.pdf,horario,4M1234,,nao_extraido
+pdfs/diarios/D12_diario_FACET-SNP-310_2024.2_01_.pdf,matricula_docente,260778634,,nao_extraido
+pdfs/diarios/D12_diario_FACET-SNP-310_2024.2_01_.pdf,docente,MARIANA SOUZA SALES,,nao_extraido
+pdfs/diarios/D12_diario_FACET-SNP-310_2024.2_01_.pdf,codigo_verificacao,f71a884663,,nao_extraido
+pdfs/diarios/D12_diario_FACET-SNP-310_2024.2_01_.pdf,codigo_versao,fc95de48ec,,nao_extraido
+pdfs/diarios/D12_diario_FACET-SNP-310_2024.2_01_.pdf,qtd_alunos_sem_total_faltas,0,,nao_extraido
+pdfs/diarios/D12_diario_FACET-SNP-310_2024.2_01_.pdf,qtd_alunos_sem_nota,0,,nao_extraido
+pdfs/diarios/D12_diario_FACET-SNP-310_2024.2_01_.pdf,qtd_aulas_sem_conteudo,0,,nao_extraido
+pdfs/diarios/D13_diario_FACET-SNP-220_2025.2_01_.pdf,data_emissao,04/12/2025,,nao_extraido
+pdfs/diarios/D13_diario_FACET-SNP-220_2025.2_01_.pdf,status_turma,CONSOLIDADA,,nao_extraido
+pdfs/diarios/D13_diario_FACET-SNP-220_2025.2_01_.pdf,codigo_disciplina,FACET-SNP-220,,nao_extraido
+pdfs/diarios/D13_diario_FACET-SNP-220_2025.2_01_.pdf,nome_disciplina,REDES DE COMPUTADORES,,nao_extraido
+pdfs/diarios/D13_diario_FACET-SNP-220_2025.2_01_.pdf,creditos,6,,nao_extraido
+pdfs/diarios/D13_diario_FACET-SNP-220_2025.2_01_.pdf,carga_horaria,90,,nao_extraido
+pdfs/diarios/D13_diario_FACET-SNP-220_2025.2_01_.pdf,turma,01,,nao_extraido
+pdfs/diarios/D13_diario_FACET-SNP-220_2025.2_01_.pdf,ano_semestre,2025.2,,nao_extraido
+pdfs/diarios/D13_diario_FACET-SNP-220_2025.2_01_.pdf,horario,5N1234,,nao_extraido
+pdfs/diarios/D13_diario_FACET-SNP-220_2025.2_01_.pdf,matricula_docente,,,ausente_ok
+pdfs/diarios/D13_diario_FACET-SNP-220_2025.2_01_.pdf,docente,,,ausente_ok
+pdfs/diarios/D13_diario_FACET-SNP-220_2025.2_01_.pdf,codigo_verificacao,3c4972288c,,nao_extraido
+pdfs/diarios/D13_diario_FACET-SNP-220_2025.2_01_.pdf,codigo_versao,8ebd2c9a3d,,nao_extraido
+pdfs/diarios/D13_diario_FACET-SNP-220_2025.2_01_.pdf,qtd_alunos_sem_total_faltas,0,,nao_extraido
+pdfs/diarios/D13_diario_FACET-SNP-220_2025.2_01_.pdf,qtd_alunos_sem_nota,0,,nao_extraido
+pdfs/diarios/D13_diario_FACET-SNP-220_2025.2_01_.pdf,qtd_aulas_sem_conteudo,0,,nao_extraido
+pdfs/diarios/D14_diario_FACET-SNP-326_2025.1_01_.pdf,data_emissao,04/07/2025,,nao_extraido
+pdfs/diarios/D14_diario_FACET-SNP-326_2025.1_01_.pdf,status_turma,CONSOLIDADA,,nao_extraido
+pdfs/diarios/D14_diario_FACET-SNP-326_2025.1_01_.pdf,codigo_disciplina,FACET-SNP-326,,nao_extraido
+pdfs/diarios/D14_diario_FACET-SNP-326_2025.1_01_.pdf,nome_disciplina,ENGENHARIA DE SOFTWARE I,,nao_extraido
+pdfs/diarios/D14_diario_FACET-SNP-326_2025.1_01_.pdf,creditos,4,,nao_extraido
+pdfs/diarios/D14_diario_FACET-SNP-326_2025.1_01_.pdf,carga_horaria,60,,nao_extraido
+pdfs/diarios/D14_diario_FACET-SNP-326_2025.1_01_.pdf,turma,01,,nao_extraido
+pdfs/diarios/D14_diario_FACET-SNP-326_2025.1_01_.pdf,ano_semestre,2025.1,,nao_extraido
+pdfs/diarios/D14_diario_FACET-SNP-326_2025.1_01_.pdf,horario,6N1234,,nao_extraido
+pdfs/diarios/D14_diario_FACET-SNP-326_2025.1_01_.pdf,matricula_docente,241952124,,nao_extraido
+pdfs/diarios/D14_diario_FACET-SNP-326_2025.1_01_.pdf,docente,EDUARDA MENDES DE SOUZA,,nao_extraido
+pdfs/diarios/D14_diario_FACET-SNP-326_2025.1_01_.pdf,codigo_verificacao,d39c1983f6,,nao_extraido
+pdfs/diarios/D14_diario_FACET-SNP-326_2025.1_01_.pdf,codigo_versao,cfb384906a,,nao_extraido
+pdfs/diarios/D14_diario_FACET-SNP-326_2025.1_01_.pdf,qtd_alunos_sem_total_faltas,0,,nao_extraido
+pdfs/diarios/D14_diario_FACET-SNP-326_2025.1_01_.pdf,qtd_alunos_sem_nota,0,,nao_extraido
+pdfs/diarios/D14_diario_FACET-SNP-326_2025.1_01_.pdf,qtd_aulas_sem_conteudo,0,,nao_extraido
+pdfs/diarios/D15_diario_FACET-SNP-329_2025.1_01_.pdf,data_emissao,21/07/2025,,nao_extraido
+pdfs/diarios/D15_diario_FACET-SNP-329_2025.1_01_.pdf,status_turma,CONSOLIDADA,,nao_extraido
+pdfs/diarios/D15_diario_FACET-SNP-329_2025.1_01_.pdf,codigo_disciplina,FACET-SNP-329,,nao_extraido
+pdfs/diarios/D15_diario_FACET-SNP-329_2025.1_01_.pdf,nome_disciplina,ENGENHARIA DE SOFTWARE I,,nao_extraido
+pdfs/diarios/D15_diario_FACET-SNP-329_2025.1_01_.pdf,creditos,6,,nao_extraido
+pdfs/diarios/D15_diario_FACET-SNP-329_2025.1_01_.pdf,carga_horaria,105,,nao_extraido
+pdfs/diarios/D15_diario_FACET-SNP-329_2025.1_01_.pdf,turma,01,,nao_extraido
+pdfs/diarios/D15_diario_FACET-SNP-329_2025.1_01_.pdf,ano_semestre,2025.1,,nao_extraido
+pdfs/diarios/D15_diario_FACET-SNP-329_2025.1_01_.pdf,horario,4N1234,,nao_extraido
+pdfs/diarios/D15_diario_FACET-SNP-329_2025.1_01_.pdf,matricula_docente,153372660,,nao_extraido
+pdfs/diarios/D15_diario_FACET-SNP-329_2025.1_01_.pdf,docente,RENATA ALMEIDA DA SILVA,,nao_extraido
+pdfs/diarios/D15_diario_FACET-SNP-329_2025.1_01_.pdf,codigo_verificacao,8c8788630e,,nao_extraido
+pdfs/diarios/D15_diario_FACET-SNP-329_2025.1_01_.pdf,codigo_versao,98198a6f94,,nao_extraido
+pdfs/diarios/D15_diario_FACET-SNP-329_2025.1_01_.pdf,qtd_alunos_sem_total_faltas,0,,nao_extraido
+pdfs/diarios/D15_diario_FACET-SNP-329_2025.1_01_.pdf,qtd_alunos_sem_nota,0,,nao_extraido
+pdfs/diarios/D15_diario_FACET-SNP-329_2025.1_01_.pdf,qtd_aulas_sem_conteudo,0,,nao_extraido
+pdfs/diarios/D16_diario_FACET-SNP-270_2024.2_02_.pdf,data_emissao,04/12/2024,,nao_extraido
+pdfs/diarios/D16_diario_FACET-SNP-270_2024.2_02_.pdf,status_turma,CONSOLIDADA,,nao_extraido
+pdfs/diarios/D16_diario_FACET-SNP-270_2024.2_02_.pdf,codigo_disciplina,FACET-SNP-270,,nao_extraido
+pdfs/diarios/D16_diario_FACET-SNP-270_2024.2_02_.pdf,nome_disciplina,INTELIGÊNCIA ARTIFICIAL,,nao_extraido
+pdfs/diarios/D16_diario_FACET-SNP-270_2024.2_02_.pdf,creditos,4,,nao_extraido
+pdfs/diarios/D16_diario_FACET-SNP-270_2024.2_02_.pdf,carga_horaria,60,,nao_extraido
+pdfs/diarios/D16_diario_FACET-SNP-270_2024.2_02_.pdf,turma,02,,nao_extraido
+pdfs/diarios/D16_diario_FACET-SNP-270_2024.2_02_.pdf,ano_semestre,2024.2,,nao_extraido
+pdfs/diarios/D16_diario_FACET-SNP-270_2024.2_02_.pdf,horario,3N1234,,nao_extraido
+pdfs/diarios/D16_diario_FACET-SNP-270_2024.2_02_.pdf,matricula_docente,358150626,,nao_extraido
+pdfs/diarios/D16_diario_FACET-SNP-270_2024.2_02_.pdf,docente,HEITOR MENDES DE SOUZA,,nao_extraido
+pdfs/diarios/D16_diario_FACET-SNP-270_2024.2_02_.pdf,codigo_verificacao,,,ausente_ok
+pdfs/diarios/D16_diario_FACET-SNP-270_2024.2_02_.pdf,codigo_versao,f1712aba4e,,nao_extraido
+pdfs/diarios/D16_diario_FACET-SNP-270_2024.2_02_.pdf,qtd_alunos_sem_total_faltas,0,,nao_extraido
+pdfs/diarios/D16_diario_FACET-SNP-270_2024.2_02_.pdf,qtd_alunos_sem_nota,0,,nao_extraido
+pdfs/diarios/D16_diario_FACET-SNP-270_2024.2_02_.pdf,qtd_aulas_sem_conteudo,0,,nao_extraido
+pdfs/diarios/D17_diario_FACET-SNP-289_2025.1_01_.pdf,data_emissao,11/07/2025,,nao_extraido
+pdfs/diarios/D17_diario_FACET-SNP-289_2025.1_01_.pdf,status_turma,CONSOLIDADA,,nao_extraido
+pdfs/diarios/D17_diario_FACET-SNP-289_2025.1_01_.pdf,codigo_disciplina,FACET-SNP-289,,nao_extraido
+pdfs/diarios/D17_diario_FACET-SNP-289_2025.1_01_.pdf,nome_disciplina,PROGRAMAÇÃO ORIENTADA A OBJETOS,,nao_extraido
+pdfs/diarios/D17_diario_FACET-SNP-289_2025.1_01_.pdf,creditos,4,,nao_extraido
+pdfs/diarios/D17_diario_FACET-SNP-289_2025.1_01_.pdf,carga_horaria,60,,nao_extraido
+pdfs/diarios/D17_diario_FACET-SNP-289_2025.1_01_.pdf,turma,01,,nao_extraido
+pdfs/diarios/D17_diario_FACET-SNP-289_2025.1_01_.pdf,ano_semestre,2025.1,,nao_extraido
+pdfs/diarios/D17_diario_FACET-SNP-289_2025.1_01_.pdf,horario,6N123,,nao_extraido
+pdfs/diarios/D17_diario_FACET-SNP-289_2025.1_01_.pdf,matricula_docente,211412939,,nao_extraido
+pdfs/diarios/D17_diario_FACET-SNP-289_2025.1_01_.pdf,docente,VINÍCIUS OLIVEIRA DE SOUZA,,nao_extraido
+pdfs/diarios/D17_diario_FACET-SNP-289_2025.1_01_.pdf,codigo_verificacao,f5f21df8a1,,nao_extraido
+pdfs/diarios/D17_diario_FACET-SNP-289_2025.1_01_.pdf,codigo_versao,6409f71806,,nao_extraido
+pdfs/diarios/D17_diario_FACET-SNP-289_2025.1_01_.pdf,qtd_alunos_sem_total_faltas,0,,nao_extraido
+pdfs/diarios/D17_diario_FACET-SNP-289_2025.1_01_.pdf,qtd_alunos_sem_nota,0,,nao_extraido
+pdfs/diarios/D17_diario_FACET-SNP-289_2025.1_01_.pdf,qtd_aulas_sem_conteudo,0,,nao_extraido
+pdfs/diarios/D18_diario_FACET-SNP-340_2024.1_01_.pdf,data_emissao,30/06/2024,,nao_extraido
+pdfs/diarios/D18_diario_FACET-SNP-340_2024.1_01_.pdf,status_turma,CONSOLIDADA,,nao_extraido
+pdfs/diarios/D18_diario_FACET-SNP-340_2024.1_01_.pdf,codigo_disciplina,FACET-SNP-340,,nao_extraido
+pdfs/diarios/D18_diario_FACET-SNP-340_2024.1_01_.pdf,nome_disciplina,SISTEMAS OPERACIONAIS,,nao_extraido
+pdfs/diarios/D18_diario_FACET-SNP-340_2024.1_01_.pdf,creditos,4,,nao_extraido
+pdfs/diarios/D18_diario_FACET-SNP-340_2024.1_01_.pdf,carga_horaria,60,,nao_extraido
+pdfs/diarios/D18_diario_FACET-SNP-340_2024.1_01_.pdf,turma,01,,nao_extraido
+pdfs/diarios/D18_diario_FACET-SNP-340_2024.1_01_.pdf,ano_semestre,2024.1,,nao_extraido
+pdfs/diarios/D18_diario_FACET-SNP-340_2024.1_01_.pdf,horario,4N1234,,nao_extraido
+pdfs/diarios/D18_diario_FACET-SNP-340_2024.1_01_.pdf,matricula_docente,176664552,,nao_extraido
+pdfs/diarios/D18_diario_FACET-SNP-340_2024.1_01_.pdf,docente,PEDRO BARBOSA DE OLIVEIRA,,nao_extraido
+pdfs/diarios/D18_diario_FACET-SNP-340_2024.1_01_.pdf,codigo_verificacao,e8edac8d7d,,nao_extraido
+pdfs/diarios/D18_diario_FACET-SNP-340_2024.1_01_.pdf,codigo_versao,b6edf01c44,,nao_extraido
+pdfs/diarios/D18_diario_FACET-SNP-340_2024.1_01_.pdf,qtd_alunos_sem_total_faltas,0,,nao_extraido
+pdfs/diarios/D18_diario_FACET-SNP-340_2024.1_01_.pdf,qtd_alunos_sem_nota,0,,nao_extraido
+pdfs/diarios/D18_diario_FACET-SNP-340_2024.1_01_.pdf,qtd_aulas_sem_conteudo,0,,nao_extraido
+pdfs/diarios/D19_diario_FACET-SNP-226_2024.2_02_.pdf,data_emissao,32/12/2025,,nao_extraido
+pdfs/diarios/D19_diario_FACET-SNP-226_2024.2_02_.pdf,status_turma,CONSOLIDADA,,nao_extraido
+pdfs/diarios/D19_diario_FACET-SNP-226_2024.2_02_.pdf,codigo_disciplina,FACET-SNP-226,,nao_extraido
+pdfs/diarios/D19_diario_FACET-SNP-226_2024.2_02_.pdf,nome_disciplina,BANCO DE DADOS I,,nao_extraido
+pdfs/diarios/D19_diario_FACET-SNP-226_2024.2_02_.pdf,creditos,4,,nao_extraido
+pdfs/diarios/D19_diario_FACET-SNP-226_2024.2_02_.pdf,carga_horaria,60,,nao_extraido
+pdfs/diarios/D19_diario_FACET-SNP-226_2024.2_02_.pdf,turma,02,,nao_extraido
+pdfs/diarios/D19_diario_FACET-SNP-226_2024.2_02_.pdf,ano_semestre,2024.2,,nao_extraido
+pdfs/diarios/D19_diario_FACET-SNP-226_2024.2_02_.pdf,horario,3T123,,nao_extraido
+pdfs/diarios/D19_diario_FACET-SNP-226_2024.2_02_.pdf,matricula_docente,156082543,,nao_extraido
+pdfs/diarios/D19_diario_FACET-SNP-226_2024.2_02_.pdf,docente,TIAGO CAMPOS DE OLIVEIRA,,nao_extraido
+pdfs/diarios/D19_diario_FACET-SNP-226_2024.2_02_.pdf,codigo_verificacao,f4146fccf4,,nao_extraido
+pdfs/diarios/D19_diario_FACET-SNP-226_2024.2_02_.pdf,codigo_versao,65a5c03de6,,nao_extraido
+pdfs/diarios/D19_diario_FACET-SNP-226_2024.2_02_.pdf,qtd_alunos_sem_total_faltas,0,,nao_extraido
+pdfs/diarios/D19_diario_FACET-SNP-226_2024.2_02_.pdf,qtd_alunos_sem_nota,0,,nao_extraido
+pdfs/diarios/D19_diario_FACET-SNP-226_2024.2_02_.pdf,qtd_aulas_sem_conteudo,0,,nao_extraido
+pdfs/diarios/D20_diario_FACET-SNP-277_2025.2_01_.pdf,data_emissao,27/11/2025,,nao_extraido
+pdfs/diarios/D20_diario_FACET-SNP-277_2025.2_01_.pdf,status_turma,CONSOLIDADA,,nao_extraido
+pdfs/diarios/D20_diario_FACET-SNP-277_2025.2_01_.pdf,codigo_disciplina,FACET-SNP-277,,nao_extraido
+pdfs/diarios/D20_diario_FACET-SNP-277_2025.2_01_.pdf,nome_disciplina,BANCO DE DADOS I,,nao_extraido
+pdfs/diarios/D20_diario_FACET-SNP-277_2025.2_01_.pdf,creditos,4,,nao_extraido
+pdfs/diarios/D20_diario_FACET-SNP-277_2025.2_01_.pdf,carga_horaria,60,,nao_extraido
+pdfs/diarios/D20_diario_FACET-SNP-277_2025.2_01_.pdf,turma,01,,nao_extraido
+pdfs/diarios/D20_diario_FACET-SNP-277_2025.2_01_.pdf,ano_semestre,2025.2,,nao_extraido
+pdfs/diarios/D20_diario_FACET-SNP-277_2025.2_01_.pdf,horario,3N1234,,nao_extraido
+pdfs/diarios/D20_diario_FACET-SNP-277_2025.2_01_.pdf,matricula_docente,385377441,,nao_extraido
+pdfs/diarios/D20_diario_FACET-SNP-277_2025.2_01_.pdf,docente,ANA NASCIMENTO DE OLIVEIRA,,nao_extraido
+pdfs/diarios/D20_diario_FACET-SNP-277_2025.2_01_.pdf,codigo_verificacao,b218af5b86,,nao_extraido
+pdfs/diarios/D20_diario_FACET-SNP-277_2025.2_01_.pdf,codigo_versao,,,ausente_ok
+pdfs/diarios/D20_diario_FACET-SNP-277_2025.2_01_.pdf,qtd_alunos_sem_total_faltas,0,,nao_extraido
+pdfs/diarios/D20_diario_FACET-SNP-277_2025.2_01_.pdf,qtd_alunos_sem_nota,0,,nao_extraido
+pdfs/diarios/D20_diario_FACET-SNP-277_2025.2_01_.pdf,qtd_aulas_sem_conteudo,0,,nao_extraido
+pdfs/diarios/D21_diario_FACET-SNP-228_2025.2_02_.pdf,data_emissao,02/12/2025,,nao_extraido
+pdfs/diarios/D21_diario_FACET-SNP-228_2025.2_02_.pdf,status_turma,CONSOLIDADA,,nao_extraido
+pdfs/diarios/D21_diario_FACET-SNP-228_2025.2_02_.pdf,codigo_disciplina,FACET-SNP-228,,nao_extraido
+pdfs/diarios/D21_diario_FACET-SNP-228_2025.2_02_.pdf,nome_disciplina,,,ausente_ok
+pdfs/diarios/D21_diario_FACET-SNP-228_2025.2_02_.pdf,creditos,2,,nao_extraido
+pdfs/diarios/D21_diario_FACET-SNP-228_2025.2_02_.pdf,carga_horaria,30,,nao_extraido
+pdfs/diarios/D21_diario_FACET-SNP-228_2025.2_02_.pdf,turma,02,,nao_extraido
+pdfs/diarios/D21_diario_FACET-SNP-228_2025.2_02_.pdf,ano_semestre,2025.2,,nao_extraido
+pdfs/diarios/D21_diario_FACET-SNP-228_2025.2_02_.pdf,horario,4T12,,nao_extraido
+pdfs/diarios/D21_diario_FACET-SNP-228_2025.2_02_.pdf,matricula_docente,159080411,,nao_extraido
+pdfs/diarios/D21_diario_FACET-SNP-228_2025.2_02_.pdf,docente,NICOLAS PINTO DE OLIVEIRA,,nao_extraido
+pdfs/diarios/D21_diario_FACET-SNP-228_2025.2_02_.pdf,codigo_verificacao,cd2b91e3e8,,nao_extraido
+pdfs/diarios/D21_diario_FACET-SNP-228_2025.2_02_.pdf,codigo_versao,a4bba99153,,nao_extraido
+pdfs/diarios/D21_diario_FACET-SNP-228_2025.2_02_.pdf,qtd_alunos_sem_total_faltas,0,,nao_extraido
+pdfs/diarios/D21_diario_FACET-SNP-228_2025.2_02_.pdf,qtd_alunos_sem_nota,0,,nao_extraido
+pdfs/diarios/D21_diario_FACET-SNP-228_2025.2_02_.pdf,qtd_aulas_sem_conteudo,2,,nao_extraido
+pdfs/diarios/D22_diario_FACET-SNP-311_2025.2_01_.pdf,data_emissao,05/12/2025,,nao_extraido
+pdfs/diarios/D22_diario_FACET-SNP-311_2025.2_01_.pdf,status_turma,CONSOLIDADA,,nao_extraido
+pdfs/diarios/D22_diario_FACET-SNP-311_2025.2_01_.pdf,codigo_disciplina,FACET-SNP-311,,nao_extraido
+pdfs/diarios/D22_diario_FACET-SNP-311_2025.2_01_.pdf,nome_disciplina,,,ausente_ok
+pdfs/diarios/D22_diario_FACET-SNP-311_2025.2_01_.pdf,creditos,6,,nao_extraido
+pdfs/diarios/D22_diario_FACET-SNP-311_2025.2_01_.pdf,carga_horaria,90,,nao_extraido
+pdfs/diarios/D22_diario_FACET-SNP-311_2025.2_01_.pdf,turma,01,,nao_extraido
+pdfs/diarios/D22_diario_FACET-SNP-311_2025.2_01_.pdf,ano_semestre,2025.2,,nao_extraido
+pdfs/diarios/D22_diario_FACET-SNP-311_2025.2_01_.pdf,horario,6M1234,,nao_extraido
+pdfs/diarios/D22_diario_FACET-SNP-311_2025.2_01_.pdf,matricula_docente,266756392,,nao_extraido
+pdfs/diarios/D22_diario_FACET-SNP-311_2025.2_01_.pdf,docente,ARTHUR FERREIRA DIAS,,nao_extraido
+pdfs/diarios/D22_diario_FACET-SNP-311_2025.2_01_.pdf,codigo_verificacao,a04bbb0b0c,,nao_extraido
+pdfs/diarios/D22_diario_FACET-SNP-311_2025.2_01_.pdf,codigo_versao,7c3a5e8caf,,nao_extraido
+pdfs/diarios/D22_diario_FACET-SNP-311_2025.2_01_.pdf,qtd_alunos_sem_total_faltas,0,,nao_extraido
+pdfs/diarios/D22_diario_FACET-SNP-311_2025.2_01_.pdf,qtd_alunos_sem_nota,0,,nao_extraido
+pdfs/diarios/D22_diario_FACET-SNP-311_2025.2_01_.pdf,qtd_aulas_sem_conteudo,0,,nao_extraido
+pdfs/diarios/D23_diario_FACET-SNP-256_2024.1_01_.pdf,data_emissao,06/07/2024,,nao_extraido
+pdfs/diarios/D23_diario_FACET-SNP-256_2024.1_01_.pdf,status_turma,CONSOLIDADA,,nao_extraido
+pdfs/diarios/D23_diario_FACET-SNP-256_2024.1_01_.pdf,codigo_disciplina,FACET-SNP-256,,nao_extraido
+pdfs/diarios/D23_diario_FACET-SNP-256_2024.1_01_.pdf,nome_disciplina,PROGRAMAÇÃO ORIENTADA A OBJETOS,,nao_extraido
+pdfs/diarios/D23_diario_FACET-SNP-256_2024.1_01_.pdf,creditos,4,,nao_extraido
+pdfs/diarios/D23_diario_FACET-SNP-256_2024.1_01_.pdf,carga_horaria,60,,nao_extraido
+pdfs/diarios/D23_diario_FACET-SNP-256_2024.1_01_.pdf,turma,01,,nao_extraido
+pdfs/diarios/D23_diario_FACET-SNP-256_2024.1_01_.pdf,ano_semestre,2024.1,,nao_extraido
+pdfs/diarios/D23_diario_FACET-SNP-256_2024.1_01_.pdf,horario,2N1234,,nao_extraido
+pdfs/diarios/D23_diario_FACET-SNP-256_2024.1_01_.pdf,matricula_docente,187357981,,nao_extraido
+pdfs/diarios/D23_diario_FACET-SNP-256_2024.1_01_.pdf,docente,NICOLAS BARBOSA DA SILVA,,nao_extraido
+pdfs/diarios/D23_diario_FACET-SNP-256_2024.1_01_.pdf,codigo_verificacao,f965388e5b,,nao_extraido
+pdfs/diarios/D23_diario_FACET-SNP-256_2024.1_01_.pdf,codigo_versao,655992b4f4,,nao_extraido
+pdfs/diarios/D23_diario_FACET-SNP-256_2024.1_01_.pdf,qtd_alunos_sem_total_faltas,0,,nao_extraido
+pdfs/diarios/D23_diario_FACET-SNP-256_2024.1_01_.pdf,qtd_alunos_sem_nota,0,,nao_extraido
+pdfs/diarios/D23_diario_FACET-SNP-256_2024.1_01_.pdf,qtd_aulas_sem_conteudo,0,,nao_extraido
+pdfs/diarios/D24_diario_FACET-SNP-216_2025.2_01_.pdf,data_emissao,12/12/2025,,nao_extraido
+pdfs/diarios/D24_diario_FACET-SNP-216_2025.2_01_.pdf,status_turma,CONSOLIDADA,,nao_extraido
+pdfs/diarios/D24_diario_FACET-SNP-216_2025.2_01_.pdf,codigo_disciplina,FACET-SNP-216,,nao_extraido
+pdfs/diarios/D24_diario_FACET-SNP-216_2025.2_01_.pdf,nome_disciplina,COMPUTAÇÃO GRÁFICA,,nao_extraido
+pdfs/diarios/D24_diario_FACET-SNP-216_2025.2_01_.pdf,creditos,6,,nao_extraido
+pdfs/diarios/D24_diario_FACET-SNP-216_2025.2_01_.pdf,carga_horaria,90,,nao_extraido
+pdfs/diarios/D24_diario_FACET-SNP-216_2025.2_01_.pdf,turma,01,,nao_extraido
+pdfs/diarios/D24_diario_FACET-SNP-216_2025.2_01_.pdf,ano_semestre,2025.2,,nao_extraido
+pdfs/diarios/D24_diario_FACET-SNP-216_2025.2_01_.pdf,horario,2N1234,,nao_extraido
+pdfs/diarios/D24_diario_FACET-SNP-216_2025.2_01_.pdf,matricula_docente,269681900,,nao_extraido
+pdfs/diarios/D24_diario_FACET-SNP-216_2025.2_01_.pdf,docente,TALITA XAVIER DE OLIVEIRA,,nao_extraido
+pdfs/diarios/D24_diario_FACET-SNP-216_2025.2_01_.pdf,codigo_verificacao,c7a5d897b4,,nao_extraido
+pdfs/diarios/D24_diario_FACET-SNP-216_2025.2_01_.pdf,codigo_versao,aacfd57e4b,,nao_extraido
+pdfs/diarios/D24_diario_FACET-SNP-216_2025.2_01_.pdf,qtd_alunos_sem_total_faltas,0,,nao_extraido
+pdfs/diarios/D24_diario_FACET-SNP-216_2025.2_01_.pdf,qtd_alunos_sem_nota,0,,nao_extraido
+pdfs/diarios/D24_diario_FACET-SNP-216_2025.2_01_.pdf,qtd_aulas_sem_conteudo,2,,nao_extraido
+pdfs/diarios/D25_diario_FACET-SNP-318_2025.2_02_.pdf,data_emissao,04/12/2025,,nao_extraido
+pdfs/diarios/D25_diario_FACET-SNP-318_2025.2_02_.pdf,status_turma,CONSOLIDADA,,nao_extraido
+pdfs/diarios/D25_diario_FACET-SNP-318_2025.2_02_.pdf,codigo_disciplina,FACET-SNP-318,,nao_extraido
+pdfs/diarios/D25_diario_FACET-SNP-318_2025.2_02_.pdf,nome_disciplina,ESTRUTURA DE DADOS II,,nao_extraido
+pdfs/diarios/D25_diario_FACET-SNP-318_2025.2_02_.pdf,creditos,4,,nao_extraido
+pdfs/diarios/D25_diario_FACET-SNP-318_2025.2_02_.pdf,carga_horaria,60,,nao_extraido
+pdfs/diarios/D25_diario_FACET-SNP-318_2025.2_02_.pdf,turma,02,,nao_extraido
+pdfs/diarios/D25_diario_FACET-SNP-318_2025.2_02_.pdf,ano_semestre,2025.2,,nao_extraido
+pdfs/diarios/D25_diario_FACET-SNP-318_2025.2_02_.pdf,horario,4N1234,,nao_extraido
+pdfs/diarios/D25_diario_FACET-SNP-318_2025.2_02_.pdf,matricula_docente,309331809,,nao_extraido
+pdfs/diarios/D25_diario_FACET-SNP-318_2025.2_02_.pdf,docente,YASMIN FREITAS MOREIRA,,nao_extraido
+pdfs/diarios/D25_diario_FACET-SNP-318_2025.2_02_.pdf,codigo_verificacao,8e35dbc7e9,,nao_extraido
+pdfs/diarios/D25_diario_FACET-SNP-318_2025.2_02_.pdf,codigo_versao,07e378b5e6,,nao_extraido
+pdfs/diarios/D25_diario_FACET-SNP-318_2025.2_02_.pdf,qtd_alunos_sem_total_faltas,0,,nao_extraido
+pdfs/diarios/D25_diario_FACET-SNP-318_2025.2_02_.pdf,qtd_alunos_sem_nota,0,,nao_extraido
+pdfs/diarios/D25_diario_FACET-SNP-318_2025.2_02_.pdf,qtd_aulas_sem_conteudo,0,,nao_extraido
